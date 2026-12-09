@@ -75,6 +75,11 @@ final class ScrapedMenu extends SourcePluginBase {
         $parent = $id;
       }
     }
+    // Une page peut figurer dans plusieurs fils d'Ariane à des profondeurs
+    // différentes : la profondeur utile est celle de l'arbre final.
+    foreach ($items as $id => $item) {
+      $items[$id]['depth'] = $this->depthOf($id, $items);
+    }
     // Parents avant enfants, puis ordre d'apparition.
     uasort($items, static fn(array $a, array $b): int => [
       $a['depth'],
@@ -86,6 +91,26 @@ final class ScrapedMenu extends SourcePluginBase {
       $b['weight'],
     ]);
     return new \ArrayIterator(array_values($items));
+  }
+
+  /**
+   * Profondeur d'une entrée dans l'arbre final, en suivant ses parents.
+   *
+   * @param string $id
+   *   Identifiant de l'entrée.
+   * @param array<string, array<string, mixed>> $items
+   *   Toutes les entrées, indexées par identifiant.
+   */
+  private function depthOf(string $id, array $items): int {
+    $depth = 0;
+    $seen = [$id => TRUE];
+    $parent = (string) $items[$id]['parent'];
+    while ($parent !== '' && isset($items[$parent]) && !isset($seen[$parent])) {
+      $seen[$parent] = TRUE;
+      $depth++;
+      $parent = (string) $items[$parent]['parent'];
+    }
+    return $depth;
   }
 
   /**

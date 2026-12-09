@@ -205,7 +205,10 @@ final class ScrapedPageParser {
       }
       $suffix = $infos !== [] ? ' (' . implode(', ', array_reverse($infos)) . ')' : '';
       $href = htmlspecialchars($this->normalizeHref($download->getAttribute('href') ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8');
-      return '<p><a href="' . $href . '">' . htmlspecialchars($label . $suffix, ENT_NOQUOTES | ENT_HTML5, 'UTF-8') . '</a></p>';
+      $link = '<p><a href="' . $href . '">' . htmlspecialchars($label . $suffix, ENT_NOQUOTES | ENT_HTML5, 'UTF-8') . '</a></p>';
+      // Descriptif éventuel du document, sous le lien.
+      $description = $element->querySelector('.document__description');
+      return $link . ($description !== NULL ? $this->cleanChildren($description) : '');
     }
 
     $video = NULL;
@@ -245,9 +248,14 @@ final class ScrapedPageParser {
     $link = $this->slideLink($card);
     if ($link === NULL) {
       $title = $card->querySelector('.slide-title');
+      $subtitle = $card->querySelector('.slide-subtitle');
       $lead = $card->querySelector('.slide-lead');
       if ($title !== NULL) {
         $this->buffer .= '<h3>' . htmlspecialchars($this->plainText($title), ENT_NOQUOTES | ENT_HTML5, 'UTF-8') . '</h3>';
+      }
+      // Fonction ou service de la personne (« Secteur Jeunesse »…).
+      if ($subtitle !== NULL && $this->plainText($subtitle) !== '') {
+        $this->buffer .= '<p>' . htmlspecialchars($this->plainText($subtitle), ENT_NOQUOTES | ENT_HTML5, 'UTF-8') . '</p>';
       }
       if ($lead !== NULL) {
         $this->buffer .= $this->cleanChildren($lead);

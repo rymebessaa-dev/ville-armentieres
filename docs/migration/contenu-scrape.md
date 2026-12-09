@@ -59,8 +59,11 @@ orphelin (INV-4).
 
 | Motif | Exemples | Reprise prévue |
 |---|---|---|
+| Contenu non public | Le site actuel affiche sa page de connexion (contenu dépublié ou réservé) | À vérifier dans la base D10 : supprimer ou reprendre |
 | Page d'accueil | `homepage`, `page-daccueil` | Reconstruite avec le design (E10) |
-| Formulaire | `nous-contacter`, `formulaire-de-demande-dacte-de-naissance` | Démarches et formulaires (E04) |
+| Formulaire | `nous-contacter`, `deposer-votre-candidature`, `formulaire-de-demande-dacte-de-naissance` | Démarches et formulaires (E04) |
+
+La liste exacte : `ddev drush migrate:messages scraped_node_page`.
 
 ## Limites connues
 

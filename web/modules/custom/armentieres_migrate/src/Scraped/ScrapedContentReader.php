@@ -74,10 +74,16 @@ final class ScrapedContentReader {
    *   Le motif d'exclusion, ou NULL si la page est importée.
    */
   public static function exclusionReason(array $data): ?string {
+    $html = (string) ($data['body_html'] ?? '');
+    // Le site actuel renvoie vers sa page de connexion pour un contenu non
+    // public (dépublié ou réservé) : rien à reprendre par le scraping.
+    if (str_contains($html, 'js-form-item-pass')) {
+      return 'Contenu non public (page de connexion) : à vérifier dans la base D10.';
+    }
     if (empty($data['breadcrumb'])) {
       return "Page d'accueil : reconstruite avec le design (E10).";
     }
-    if (str_contains((string) ($data['body_html'] ?? ''), '<form')) {
+    if (str_contains($html, '<form')) {
       return 'Formulaire : repris avec les démarches (E04).';
     }
     return NULL;

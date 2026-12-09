@@ -122,6 +122,7 @@ final class ScrapedPageParserTest extends UnitTestCase {
       . '</ul>'
       . '<div class="widget-personnes"><h2>Le Maire</h2><ul class="slides">'
       . '<li class="slide-item card"><div class="card-body" style="background-image: url(x.jpg)"></div>'
+      . '<div class="slide-subtitle"><span class="slide-cat">Direction</span></div>'
       . '<h3 class="slide-title"> Jean DUPONT </h3><div class="slide-lead"><p><strong>Maire</strong></p></div>'
       . '<button class="showMore">Lire la suite</button></li></ul>'
       . '<p class="btn btn-primary" data-end-slider="">Fin du carousel</p></div>'
@@ -133,6 +134,7 @@ final class ScrapedPageParserTest extends UnitTestCase {
     ], $result['components'][0]['links']);
     $this->assertSame('text', $result['components'][1]['type']);
     $this->assertStringContainsString('<h3>Jean DUPONT</h3>', $result['components'][1]['text']);
+    $this->assertStringContainsString('<p>Direction</p>', $result['components'][1]['text']);
     $this->assertStringContainsString('<strong>Maire</strong>', $result['components'][1]['text']);
     $this->assertStringNotContainsString('Fin du carousel', $result['components'][1]['text']);
     $this->assertSame(1, $result['dropped']['image']);
@@ -146,6 +148,7 @@ final class ScrapedPageParserTest extends UnitTestCase {
       '<div class="a-edito"><h2>Ordre du jour</h2><div class="embedded-entity" data-entity-type="media">'
       . '<div class="rte-item document module"><img src="/thumb.jpg" alt=""/>'
       . '<h3 class="document__title">Ordre du jour du 19 mai</h3>'
+      . '<div class="document__description"><p>Document à remettre à l’enseignant.</p></div>'
       . '<a class="document__link btn" download="" href="/download/file/2944?key=abc">Télécharger</a>'
       . '<p class="document__infos"><span class="document__infos__size">Taille : 304.17 Ko</span>'
       . '<span class="document__infos__type">Extension du fichier : pdf</span>'
@@ -153,6 +156,7 @@ final class ScrapedPageParserTest extends UnitTestCase {
     );
     $text = $result['components'][0]['text'];
     $this->assertStringContainsString('<a href="/download/file/2944?key=abc">Ordre du jour du 19 mai (pdf, 304.17 Ko)</a>', $text);
+    $this->assertStringContainsString('<p>Document à remettre à l’enseignant.</p>', $text);
     $this->assertStringNotContainsString('Publié le', $text);
     $this->assertSame(['document' => 1], $result['dropped']);
   }
