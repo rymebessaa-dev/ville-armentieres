@@ -1,0 +1,40 @@
+{
+  "url": "https://www.ville-armentieres.fr/contact-presse",
+  "slug": "contact-presse",
+  "title": "Contact presse | Ville d'Armentières",
+  "h1": "Contact presse",
+  "meta_description": "",
+  "og_image": "",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Espace presse",
+      "href": "https://www.ville-armentieres.fr/espace-presse"
+    },
+    {
+      "text": "Contact presse"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Vous souhaitez rencontrer le Maire, un(e) Élu(e), un technicien de la Ville concernant un sujet précis ? Nous vous expliquons comment faire. </p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>La marche à suivre</h2>\n<p>L'ensemble des demandes de la presse est centralisé par la Direction de la Communication, directement rattachée au Cabinet de Monsieur le Maire, Jean-Michel Monpays. </p>\n<p>Vous êtes journaliste et vous souhaitez interviewer/rencontrer un(e) Élu(e), un(e) technicien(ne) municipal(e) sur un sujet d'actualité, un projet ? Nous vous invitons à contacter Laureen Duflos, chargée des relations presse, au numéro de téléphone ci-dessous. Elle répondra à votre demande dans les plus brefs délais. </p>\n</div>\n<div class=\"highlight module shadow highlight__has-icon\">\n<h2 class=\"highlight__head text-icon mb-4\">\n<i aria-hidden=\"true\">\n<img alt=\"\" src=\"/sites/default/files/2022-11/icone_contact.svg\"/>\n</i>\n<span class=\"mb-0 highlight__head__text\">Contact</span>\n</h2>\n<div class=\"highlight__content\"><h3>Laureen Duflos</h3><p>Directrice du service communication<br/>\n57, rue Paul Bert<br/>\n59280 Armentières</p><p>Téléphone : <a href=\"tel:0361762105\">03 61 76 21 05</a><br/><span class=\"spamspan\"><span class=\"u\">lduflos</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">ville-armentieres<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (Envoyer un mail)</span></span></p></div>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Vous souhaitez rencontrer le Maire, un(e) Élu(e), un technicien de la Ville concernant un sujet précis ? Nous vous expliquons comment faire.\nLa marche à suivre\nL'ensemble des demandes de la presse est centralisé par la Direction de la Communication, directement rattachée au Cabinet de Monsieur le Maire, Jean-Michel Monpays.\nVous êtes journaliste et vous souhaitez interviewer/rencontrer un(e) Élu(e), un(e) technicien(ne) municipal(e) sur un sujet d'actualité, un projet ? Nous vous invitons à contacter Laureen Duflos, chargée des relations presse, au numéro de téléphone ci-dessous. Elle répondra à votre demande dans les plus brefs délais.\nContact\nLaureen Duflos\nDirectrice du service communication\n57, rue Paul Bert\n59280 Armentières\nTéléphone :\n03 61 76 21 05\nlduflos\nville-armentieres\n[point]\nfr\n(Envoyer un mail)",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2022-11/icone_contact.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "tel:0361762105",
+      "text": "03 61 76 21 05"
+    }
+  ],
+  "scraped_at": "2026-12-09T13:13:36"
+}

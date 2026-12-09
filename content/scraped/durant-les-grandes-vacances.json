@@ -1,0 +1,52 @@
+{
+  "url": "https://www.ville-armentieres.fr/durant-les-grandes-vacances",
+  "slug": "durant-les-grandes-vacances",
+  "title": "Durant les grandes vacances | Ville d'Armentières",
+  "h1": "Durant les grandes vacances",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-10/centre%20a%C3%A9r%C3%A9%202.jpg?itok=xvpQfufJ",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Famille",
+      "href": "https://www.ville-armentieres.fr/famille"
+    },
+    {
+      "text": "L'enfance",
+      "href": "https://www.ville-armentieres.fr/lenfance"
+    },
+    {
+      "text": "Les temps d'accueil extrascolaire",
+      "href": "https://www.ville-armentieres.fr/les-temps-daccueil-extrascolaire"
+    },
+    {
+      "text": "Durant les grandes vacances"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>La Ville met en place des accueils de loisirs, appelés également \"centres aérés\" durant les grandes vacances scolaires, ouverts en priorité aux Armentiérois(es). </p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>En juillet</h2>\n<ul>\n<li><span>3 centres traditionnels dédiés aux jeux sont ouverts pour les maternels et les élémentaires</span></li>\n<li><span>1 centre sportif</span></li>\n<li><span>1 centre créatif est proposé aux adolescents</span><br/>\n\t </li>\n</ul>\n<h2><span>En août</span></h2>\n<ul>\n<li><span>2 centres traditionnels dédiés aux jeux sont ouverts pour les maternels et les élémentaires</span></li>\n<li><span>1 centre sportif-créatif-ado</span><br/>\n\t </li>\n</ul>\n<h2>Les séjours</h2>\n<p><span>Plusieurs séjours sont également organisés durant la période estivale. En tente ou en location, les enfants profitent d'un moment de dépaysement où les activités sportives et la nature sont au cœur du projet.</span><br/>\n </p>\n<h2 id=\"h2-6\">Inscriptions</h2>\n<p>Les inscriptions sont à effectuer obligatoirement au Guichet unique, situé au rez-de-chaussée de l'Hôtel de Ville.</p>\n</div>\n<div class=\"highlight module shadow highlight__has-icon\"><h2 class=\"highlight__head text-icon mb-4\"><i aria-hidden=\"true\"><img alt=\"\" src=\"/sites/default/files/2022-10/icone_contact_20.svg\"/></i><span class=\"mb-0 highlight__head__text\">Contact</span></h2><div class=\"highlight__content\"><h3>Service Temps de l'enfant</h3><p>Cité culturelle - Trait d'union - ​​​​​​​2è étage<br/>\n57, rue Paul Bert<br/>\n59280 Armentières </p><p><strong>Horaires d'ouverture :</strong><br/>\nDu lundi au vendredi, de 8h30 à 12h et de 13h30 à 18h</p><p>Téléphone : <a href=\"tel:03%2061%2076%2020%2044\">03 61 76 20 44</a><br/><span class=\"spamspan\"><span class=\"u\">clsh</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">ville-armentieres<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (Contacter le service par e-mail)</span></span></p></div></div>\n</div>\n</div>\n</article>",
+  "body_text": "La Ville met en place des accueils de loisirs, appelés également \"centres aérés\" durant les grandes vacances scolaires, ouverts en priorité aux Armentiérois(es).\nEn juillet\n3 centres traditionnels dédiés aux jeux sont ouverts pour les maternels et les élémentaires\n1 centre sportif\n1 centre créatif est proposé aux adolescents\nEn août\n2 centres traditionnels dédiés aux jeux sont ouverts pour les maternels et les élémentaires\n1 centre sportif-créatif-ado\nLes séjours\nPlusieurs séjours sont également organisés durant la période estivale. En tente ou en location, les enfants profitent d'un moment de dépaysement où les activités sportives et la nature sont au cœur du projet.\nInscriptions\nLes inscriptions sont à effectuer obligatoirement au Guichet unique, situé au rez-de-chaussée de l'Hôtel de Ville.\nContact\nService Temps de l'enfant\nCité culturelle - Trait d'union - ​​​​​​​2è étage\n57, rue Paul Bert\n59280 Armentières\nHoraires d'ouverture :\nDu lundi au vendredi, de 8h30 à 12h et de 13h30 à 18h\nTéléphone :\n03 61 76 20 44\nclsh\nville-armentieres\n[point]\nfr\n(Contacter le service par e-mail)",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2022-10/icone_contact_20.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "tel:03%2061%2076%2020%2044",
+      "text": "03 61 76 20 44"
+    }
+  ],
+  "scraped_at": "2026-12-09T12:39:09"
+}

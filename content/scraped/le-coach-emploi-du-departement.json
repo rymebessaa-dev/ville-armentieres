@@ -1,0 +1,40 @@
+{
+  "url": "https://www.ville-armentieres.fr/le-coach-emploi-du-departement",
+  "slug": "le-coach-emploi-du-departement",
+  "title": "Le coach emploi du Département  | Ville d'Armentières",
+  "h1": "Le coach emploi du Département",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-11/candidature.jpg?itok=g2ylaOBo",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Le coach emploi du Département"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p><span><span>Le coach emploi accompagne par un coaching actif de 3 mois les locataires du RSA entrant dans le dispositif. </span></span></p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>Ses missions</h2>\n<p><span><span>Il mène un coaching renforcé en proposant aux usagers les outils nécessaires à leur recherche d'emploi. Il mobilise un réseau des différents acteurs de l'insertion professionnelle et lutte contre la précarité des personnes parfois déjà fragilisées.</span></span><br/>\n </p>\n<h2>Les permanences</h2>\n<p>Permanences à la cité sociale tous les mardis sur <a href=\"tel:03 61 76 12 60\">rendez-vous</a>.</p>\n</div>\n<div class=\"highlight module shadow highlight__has-icon\"><h2 class=\"highlight__head text-icon mb-4\"><i aria-hidden=\"true\"><img alt=\"\" src=\"/sites/default/files/2022-07/icone_contact_5.svg\"/></i><span class=\"mb-0 highlight__head__text\">Contact</span></h2><div class=\"highlight__content\"><h3>Cité sociale 'Trait d'union'</h3><p>57 rue Paul Bert<br/>\n59280 Armentières</p><p><strong>Horaires d'ouverture :</strong><br/>\nDu lundi au vendredi, de 8h30 à 12h et de 13h30 à 16h30</p><p>Téléphone : <a href=\"tel:03%2061%2076%2012%2060\">03 61 76 12 60</a><br/>\nou <span class=\"spamspan\"><span class=\"u\">traitdunion</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">ville-armentieres<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (contacter le service par mail)</span></span></p></div></div>\n</div>\n</div>\n</article>",
+  "body_text": "Le coach emploi accompagne par un coaching actif de 3 mois les locataires du RSA entrant dans le dispositif.\nSes missions\nIl mène un coaching renforcé en proposant aux usagers les outils nécessaires à leur recherche d'emploi. Il mobilise un réseau des différents acteurs de l'insertion professionnelle et lutte contre la précarité des personnes parfois déjà fragilisées.\nLes permanences\nPermanences à la cité sociale tous les mardis sur\nrendez-vous\n.\nContact\nCité sociale 'Trait d'union'\n57 rue Paul Bert\n59280 Armentières\nHoraires d'ouverture :\nDu lundi au vendredi, de 8h30 à 12h et de 13h30 à 16h30\nTéléphone :\n03 61 76 12 60\nou\ntraitdunion\nville-armentieres\n[point]\nfr\n(contacter le service par mail)",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2022-07/icone_contact_5.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "tel:03 61 76 12 60",
+      "text": "rendez-vous"
+    },
+    {
+      "href": "tel:03%2061%2076%2012%2060",
+      "text": "03 61 76 12 60"
+    }
+  ],
+  "scraped_at": "2026-12-09T13:14:18"
+}

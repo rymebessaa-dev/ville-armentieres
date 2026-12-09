@@ -1,0 +1,39 @@
+{
+  "url": "https://www.ville-armentieres.fr/les-edifices",
+  "slug": "les-edifices",
+  "title": "Les édifices | Ville d'Armentières",
+  "h1": "Les édifices",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-10/9_3%20Fi%2015630.jpg?itok=PSuKGzA-",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "Découvrir Armentières",
+      "href": "https://www.ville-armentieres.fr/decouvrir-armentieres"
+    },
+    {
+      "text": "Découvrir l'histoire de la Ville",
+      "href": "https://www.ville-armentieres.fr/decouvrir-lhistoire-de-la-ville"
+    },
+    {
+      "text": "Les édifices"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Découvrez l'histoire de bâtiments emblématiques d'Armentières en vidéo avec Valentine et Camille...</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>L'hôtel de ville</h2>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"5f96a8bb-01e5-4a87-ac50-79a12c6265e9\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>L'hôtel de ville</h3>\n</div>\n<div class=\"media-content-video\" id=\"5947\"></div>\n</div>\n</div>\n</div>\n</div>\n<p> </p>\n<h2>La piscine municipale</h2>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"6bdd9a3d-e110-4b4f-8f42-50d6b32b9f6a\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>La piscine municipale</h3>\n</div>\n<div class=\"media-content-video\" id=\"5948\"></div>\n</div>\n</div>\n</div>\n</div>\n<p> </p>\n<h2>Le Vivat</h2>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"6df93cdd-75e2-4980-bb84-1b2cdff09ce6\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>Le Vivat</h3>\n</div>\n<div class=\"media-content-video\" id=\"5949\"></div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"gallery-links module shadow overflow\">\n<h2 class=\"text-icon\">\n<i aria-hidden=\"true\" data-icon=\"link\"></i>\n<span>Et bien d'autres encore...</span>\n</h2>\n<ul class=\"links__list\">\n<li class=\"links__list__item\">\n<a href=\"https://www.youtube.com/playlist?list=PL4VyJDkiAjtEpiStL26PmWEYFfYuHiyBZ\" target=\"_blank\" title=\"Les autres bâtiments sont à retrouver ici. - Nouvelle fenêtre\">\n<span>Les autres bâtiments sont à retrouver ici.</span>\n<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Découvrez l'histoire de bâtiments emblématiques d'Armentières en vidéo avec Valentine et Camille...\nL'hôtel de ville\nL'hôtel de ville\nLa piscine municipale\nLa piscine municipale\nLe Vivat\nLe Vivat\nEt bien d'autres encore...\nLes autres bâtiments sont à retrouver ici.",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://www.youtube.com/playlist?list=PL4VyJDkiAjtEpiStL26PmWEYFfYuHiyBZ",
+      "text": "Les autres bâtiments sont à retrouver ici."
+    }
+  ],
+  "scraped_at": "2026-12-09T13:37:29"
+}
