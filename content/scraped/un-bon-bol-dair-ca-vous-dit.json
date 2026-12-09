@@ -1,0 +1,35 @@
+{
+  "url": "https://www.ville-armentieres.fr/un-bon-bol-dair-ca-vous-dit",
+  "slug": "un-bon-bol-dair-ca-vous-dit",
+  "title": "Un bon bol d'air, ça vous dit ? | Ville d'Armentières",
+  "h1": "Un bon bol d'air, ça vous dit ?",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2025-04/dji_0039.jpg?itok=6a8BTB4g",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Actualités de l'Intranet",
+      "href": "https://www.ville-armentieres.fr/actualites-de-lintranet"
+    },
+    {
+      "text": "Un bon bol d'air, ça vous dit ?"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Dans le cadre des actions en faveur du compostage et du jardinage zéro déchet, le Service Nature en Ville vous propose une balade à la découverte de la biodiversité. </p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<p>Venez découvrir notre nature urbaine à l'occasion d'une balade au départ de la salle Paoline Ekambi au Complexe sportif Léo Lagrange. Sur un parcours de 7km, vous pourrez explorer la diversité de la faune et la flore de notre Ville.</p>\n<p>mardi 30 juin - <strong>rdv 8h45</strong> sous le préau de la salle Paoline Ekambi au complexe sportif Léo Lagrange - <strong>départ 9h précises</strong> - retour 12h - parcours d'environ<strong> 7 km</strong> - prévoir de l'eau et une tenue adaptée en fonction de la météo.</p>\n<h2>S'inscrire</h2>\n<p>Pour s'inscrire <a href=\"https://formulaires.mesdemarches.ville-armentieres.fr/inscription-a-la-balade-nature/\">cliquez ici</a></p>\n<p> </p>\n</div>\n</div>\n<div class=\"col-sm-12 col-lg-9 offset-lg-3\">\n<a aria-label=\"Retour à la liste\" class=\"back-to-list\" href=\"/actualites-de-lintranet\" rel=\"back\" title=\"Un bon bol d'air, ça vous dit ?\">\n<span class=\"sr-only\">Retour à la liste</span>\n      Retour à la liste\n      <i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</article>",
+  "body_text": "Dans le cadre des actions en faveur du compostage et du jardinage zéro déchet, le Service Nature en Ville vous propose une balade à la découverte de la biodiversité.\nVenez découvrir notre nature urbaine à l'occasion d'une balade au départ de la salle Paoline Ekambi au Complexe sportif Léo Lagrange. Sur un parcours de 7km, vous pourrez explorer la diversité de la faune et la flore de notre Ville.\nmardi 30 juin -\nrdv 8h45\nsous le préau de la salle Paoline Ekambi au complexe sportif Léo Lagrange -\ndépart 9h précises\n- retour 12h - parcours d'environ\n7 km\n- prévoir de l'eau et une tenue adaptée en fonction de la météo.\nS'inscrire\nPour s'inscrire\ncliquez ici\nRetour à la liste\nRetour à la liste",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://formulaires.mesdemarches.ville-armentieres.fr/inscription-a-la-balade-nature/",
+      "text": "cliquez ici"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/actualites-de-lintranet",
+      "text": "Retour à la listeRetour à la liste"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:02:18"
+}

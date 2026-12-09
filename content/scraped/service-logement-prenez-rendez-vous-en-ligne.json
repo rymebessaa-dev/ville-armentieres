@@ -1,0 +1,35 @@
+{
+  "url": "https://www.ville-armentieres.fr/service-logement-prenez-rendez-vous-en-ligne",
+  "slug": "service-logement-prenez-rendez-vous-en-ligne",
+  "title": "Service logement : prenez rendez-vous en ligne | Ville d'Armentières",
+  "h1": "Service logement : prenez rendez-vous en ligne",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2023-10/dsc_2179.jpg?itok=JNQ4kZhV",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Actualités",
+      "href": "https://www.ville-armentieres.fr/actualites"
+    },
+    {
+      "text": "Service logement : prenez rendez-vous en ligne"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Les rendez-vous avec le Service logement de la Ville se font désormais aussi en ligne, via le portail des démarches.</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<p>Après avoir renseigné vos coordonnées et choisi le créneau qui vous convient, vous pourrez sélectionner le motif de votre rendez-vous : création, renouvellement ou mise à jour d’un dossier de demande de logement. Une démarche simple et pratique pour faciliter vos projets !</p>\n</div>\n<div class=\"call-to-action\">\n<a class=\"btn btn-primary\" href=\"https://formulaires.mesdemarches.ville-armentieres.fr/service-logement/prise-de-rdv-avec-le-service-logement/\" target=\"_blank\" title=\"Prendre un rendez-vous - Nouvelle fenêtre\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tPrendre un rendez-vous\n\t\t\t\t\t\t\t</a>\n</div>\n</div>\n<div class=\"col-sm-12 col-lg-9 offset-lg-3\">\n<a aria-label=\"Retour à la liste\" class=\"back-to-list\" href=\"/actualites\" rel=\"back\" title=\"Service logement : prenez rendez-vous en ligne\">\n<span class=\"sr-only\">Retour à la liste</span>\n      Retour à la liste\n      <i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</article>",
+  "body_text": "Les rendez-vous avec le Service logement de la Ville se font désormais aussi en ligne, via le portail des démarches.\nAprès avoir renseigné vos coordonnées et choisi le créneau qui vous convient, vous pourrez sélectionner le motif de votre rendez-vous : création, renouvellement ou mise à jour d’un dossier de demande de logement. Une démarche simple et pratique pour faciliter vos projets !\nPrendre un rendez-vous\nRetour à la liste\nRetour à la liste",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://formulaires.mesdemarches.ville-armentieres.fr/service-logement/prise-de-rdv-avec-le-service-logement/",
+      "text": "Prendre un rendez-vous"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/actualites",
+      "text": "Retour à la listeRetour à la liste"
+    }
+  ],
+  "scraped_at": "2026-12-09T14:56:36"
+}
