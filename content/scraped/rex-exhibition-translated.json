@@ -1,0 +1,22 @@
+{
+  "url": "https://www.ville-armentieres.fr/rex-exhibition-translated",
+  "slug": "rex-exhibition-translated",
+  "title": "ReX exhibition translated | Ville d'Armentières",
+  "h1": "ReX exhibition translated",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2023-12/capture10.jpg?itok=vzgvNjSn",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "ReX exhibition translated"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p lang=\"en-US\">Some local students from the middle school Desrousseaux from Armentières have worked on the First World War in Armentières and the role played by British troops locally during the conflict.</p>\n<p lang=\"en-US\">They translated some of the texts on the displays of the museum and then, recorded them.</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"be9b6248-17c2-4882-8eb0-0ed0e25e31e9\" data-langcode=\"fr\">\n<div class=\"rte-item audio module shadow\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"audio\"></i>\n</div>\n<h3 data-js-audio-title=\"\" id=\"audio_9250\">1st panel</h3>\n</div>\n<div class=\"media-content-audio\"><audio class=\"audio-player\" controls=\"\"><source src=\"/sites/default/files/2025-08/Panneau%201%20les%20alli%C3%A9s.mp3\" type=\"audio/mpeg\"/></audio></div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"a-edito col-12 field-content\">\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"930b041c-d492-422f-9dc0-0d811719b7de\" data-langcode=\"fr\">\n<div class=\"rte-item audio module shadow\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"audio\"></i>\n</div>\n<h3 data-js-audio-title=\"\" id=\"audio_9251\">2nd panel</h3>\n</div>\n<div class=\"media-content-audio\"><audio class=\"audio-player\" controls=\"\"><source src=\"/sites/default/files/2025-08/panneau%202%20melle%20from.mp3\" type=\"audio/mpeg\"/></audio></div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Some local students from the middle school Desrousseaux from Armentières have worked on the First World War in Armentières and the role played by British troops locally during the conflict.\nThey translated some of the texts on the displays of the museum and then, recorded them.\n1st panel\n2nd panel",
+  "images": [],
+  "internal_links": [],
+  "scraped_at": "2026-12-09T14:29:28"
+}
