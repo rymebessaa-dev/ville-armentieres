@@ -1,0 +1,19 @@
+{
+  "url": "https://www.ville-armentieres.fr/des-seances-de-depistage-pour-les-agents",
+  "slug": "des-seances-de-depistage-pour-les-agents",
+  "title": "Se connecter | Ville d'Armentières",
+  "h1": "Se connecter",
+  "meta_description": "",
+  "og_image": "",
+  "breadcrumb": [],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-intranet-content\">\n<h3 class=\"user-form__title\">Les champs suivis de <span>*</span> sont obligatoires</h3>\n<form accept-charset=\"UTF-8\" action=\"/antibot\" class=\"user-login-form antibot\" data-action=\"/user/login?destination=des-seances-de-depistage-pour-les-agents\" data-drupal-selector=\"user-login-form\" id=\"user-login-form\" method=\"post\">\n<noscript>\n<div class=\"antibot-no-js antibot-message antibot-message-warning\">You must have JavaScript enabled to use this form.</div>\n</noscript>\n<div class=\"form-group js-form-item form__group js-form-type-textfield form__type-textfield js-form-item-name form__item-name\">\n<label class=\"js-form-required form-required\" for=\"edit-name\">Nom d'utilisateur</label>\n<div class=\"form__field\">\n<input aria-required=\"true\" autocapitalize=\"none\" autocomplete=\"name\" autocorrect=\"none\" autofocus=\"autofocus\" class=\"form-text required form-control form-control-lg\" data-drupal-selector=\"edit-name\" id=\"edit-name\" maxlength=\"60\" name=\"name\" required=\"required\" spellcheck=\"false\" type=\"text\" value=\"\"/>\n</div>\n</div>\n<div class=\"form-group js-form-item form__group js-form-type-password form__type-password js-form-item-pass form__item-pass\">\n<label class=\"js-form-required form-required\" for=\"edit-pass\">Mot de passe</label>\n<div class=\"form__field\">\n<input aria-required=\"true\" autocomplete=\"current-password\" class=\"form-text required form-control form-control-lg\" data-drupal-selector=\"edit-pass\" id=\"edit-pass\" maxlength=\"128\" name=\"pass\" required=\"required\" type=\"password\"/>\n</div>\n</div>\n<input class=\"form-control form-control-lg\" data-drupal-selector=\"form-bny2fthp3kzd3u-1pfsr4okipp1dsbjnqrzd5bipdbc\" name=\"form_build_id\" type=\"hidden\" value=\"form-bny2fThp3KzD3u_1PfSr4OKIPp1dSBjnqrzD5BIpdbc\"/>\n<input class=\"form-control form-control-lg\" data-drupal-selector=\"edit-user-login-form\" name=\"form_id\" type=\"hidden\" value=\"user_login_form\"/>\n<input class=\"form-control form-control-lg\" data-drupal-selector=\"edit-antibot-key\" name=\"antibot_key\" type=\"hidden\" value=\"\"/>\n<div class=\"form-group js-form-item form__group js-form-type-item form__type-item js-form-item-reset form__item-reset form-no-label\" id=\"edit-reset\">\n<div class=\"form__field\">\n<a href=\"/user/password\">Mot de passe oublié ?</a>\n</div>\n</div>\n<div class=\"form-actions js-form-wrapper form-wrapper\" data-drupal-selector=\"edit-actions\" id=\"edit-actions\">\n<input class=\"button js-form-submit form-submit btn btn-primary submit\" data-drupal-selector=\"edit-submit\" id=\"edit-submit\" name=\"op\" type=\"submit\" value=\"Se connecter\"/>\n</div>\n</form>\n</div>\n</div>\n</main>",
+  "body_text": "Les champs suivis de\n*\nsont obligatoires\nYou must have JavaScript enabled to use this form.\nNom d'utilisateur\nMot de passe\nMot de passe oublié ?",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/user/password",
+      "text": "Mot de passe oublié ?"
+    }
+  ],
+  "scraped_at": "2026-12-09T14:36:15"
+}
