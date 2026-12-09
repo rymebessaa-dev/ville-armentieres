@@ -1,0 +1,44 @@
+{
+  "url": "https://www.ville-armentieres.fr/concert-melting-sax-0",
+  "slug": "concert-melting-sax-0",
+  "title": "Concert Melting Sax | Ville d'Armentières",
+  "h1": "Concert Melting Sax",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2025-03/melting_sax_fou.jpg?itok=w18JFF_M",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Actualités",
+      "href": "https://www.ville-armentieres.fr/actualites"
+    },
+    {
+      "text": "Concert Melting Sax"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>L'ensemble de saxophones des élèves de 3è cycle \"Melting Sax\" vous invite à un voyage musical inoubliable. </p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<p>Sous la direction de leurs professeurs Frédérique Basquin et Grégory Letombe, l'ensemble de saxophones \"Melting Sax\" du Conservatoire de Lille et les élèves de l'École supérieure de musique et de danse des Hauts de France vous emmènent à un voyage musical mêlant danse et musique. </p>\n<p> </p>\n<h2>Présentation</h2>\n<p>C’est à un fabuleux voyage musical que vous invitent les 14 saxophonistes du Conservatoire de Lille en route pour la professionnalisation. Véritable mélange de styles et d’influences, du classique au jazz, de la musique contemporaine vers des œuvres originales. Un rendez-vous immanquable pour les amateurs de musique mais aussi une belle découverte pour celles et ceux qui souhaitent passer une belle soirée musicale seul ou en famille. </p>\n<p>Rendez-vous au salon d'honneur de l'hôtel de Ville le vendredi 28 mars à 19h.</p>\n<h2>Inscriptions</h2>\n<p>Vous aurez la chance d'assister gratuitement à ce concert en vous inscrivant au préalable, au <a href=\"tel:03%2061%2076%2008%2047\">03 61 76 08 47</a> ou <span class=\"spamspan\"><span class=\"u\">culture</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">ville-armentieres<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (culture[at]ville-armentieres[dot]fr)</span></span></p>\n<p> </p>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"e1db5745-99e9-43e1-9966-66f428da6138\" data-langcode=\"fr\">\n<div class=\"rte-item module image\">\n<figure class=\"figure\" data-src-full=\"https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2025-03/affiche_melting_sax.png?itok=WtTu0Egu\" role=\"figure\">\n<button class=\"open-figure-modal\"><img alt=\"\" height=\"1025\" loading=\"lazy\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/entity_embed_media_image/public/2025-03/affiche_melting_sax.png?itok=WBfphGpT\" typeof=\"foaf:Image\" width=\"725\"/><span class=\"sr-only\">Zoom sur l'image</span></button> </figure>\n</div>\n</div>\n</div>\n</div>\n<div class=\"col-sm-12 col-lg-9 offset-lg-3\">\n<a aria-label=\"Retour à la liste\" class=\"back-to-list\" href=\"/actualites\" rel=\"back\" title=\"Concert Melting Sax\">\n<span class=\"sr-only\">Retour à la liste</span>\n      Retour à la liste\n      <i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</article>",
+  "body_text": "L'ensemble de saxophones des élèves de 3è cycle \"Melting Sax\" vous invite à un voyage musical inoubliable.\nSous la direction de leurs professeurs Frédérique Basquin et Grégory Letombe, l'ensemble de saxophones \"Melting Sax\" du Conservatoire de Lille et les élèves de l'École supérieure de musique et de danse des Hauts de France vous emmènent à un voyage musical mêlant danse et musique.\nPrésentation\nC’est à un fabuleux voyage musical que vous invitent les 14 saxophonistes du Conservatoire de Lille en route pour la professionnalisation. Véritable mélange de styles et d’influences, du classique au jazz, de la musique contemporaine vers des œuvres originales. Un rendez-vous immanquable pour les amateurs de musique mais aussi une belle découverte pour celles et ceux qui souhaitent passer une belle soirée musicale seul ou en famille.\nRendez-vous au salon d'honneur de l'hôtel de Ville le vendredi 28 mars à 19h.\nInscriptions\nVous aurez la chance d'assister gratuitement à ce concert en vous inscrivant au préalable, au\n03 61 76 08 47\nou\nculture\nville-armentieres\n[point]\nfr\n(culture[at]ville-armentieres[dot]fr)\nZoom sur l'image\nRetour à la liste\nRetour à la liste",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/entity_embed_media_image/public/2025-03/affiche_melting_sax.png?itok=WBfphGpT",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "tel:03%2061%2076%2008%2047",
+      "text": "03 61 76 08 47"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/actualites",
+      "text": "Retour à la listeRetour à la liste"
+    }
+  ],
+  "scraped_at": "2026-12-09T13:56:06"
+}
