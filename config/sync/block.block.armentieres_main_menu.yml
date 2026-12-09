@@ -1,4 +1,4 @@
-uuid: ed03e2f6-aeee-44eb-81ba-28e9fa6d8293
+uuid: 546a31cd-4726-41fc-b450-c26ce378986d
 langcode: fr
 status: true
 dependencies:
@@ -7,11 +7,9 @@ dependencies:
   module:
     - system
   theme:
-    - olivero
-_core:
-  default_config_hash: KWAiziL39uEzmOJEql_wbUP2RtqGceL3WM2CfxhMelE
-id: olivero_main_menu
-theme: olivero
+    - armentieres
+id: armentieres_main_menu
+theme: armentieres
 region: primary_menu
 weight: 0
 provider: null

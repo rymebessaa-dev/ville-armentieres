@@ -1,22 +1,20 @@
-uuid: 57e7eefb-ce53-4589-b657-0448882f9070
+uuid: 4b196feb-b8a4-438b-a50f-d863db6ad2f1
 langcode: fr
 status: true
 dependencies:
   module:
     - system
   theme:
-    - olivero
-_core:
-  default_config_hash: BZ5tpW7H8X4PVGRm3MImTIHd2tN0eF7zOtp4SpRYUA0
-id: olivero_messages
-theme: olivero
+    - armentieres
+id: armentieres_messages
+theme: armentieres
 region: highlighted
-weight: -5
+weight: 0
 provider: null
 plugin: system_messages_block
 settings:
   id: system_messages_block
-  label: 'Messages de statut'
+  label: Messages
   label_display: '0'
   provider: system
 visibility: {  }

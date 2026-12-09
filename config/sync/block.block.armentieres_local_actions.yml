@@ -1,0 +1,18 @@
+uuid: 5db5f3d1-c7ea-4eae-973e-e8db5c3d17b3
+langcode: fr
+status: true
+dependencies:
+  theme:
+    - armentieres
+id: armentieres_local_actions
+theme: armentieres
+region: content
+weight: -9
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: Actions
+  label_display: '0'
+  provider: core
+visibility: {  }
