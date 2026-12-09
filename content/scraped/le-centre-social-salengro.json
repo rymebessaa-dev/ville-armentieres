@@ -1,0 +1,56 @@
+{
+  "url": "https://www.ville-armentieres.fr/le-centre-social-salengro",
+  "slug": "le-centre-social-salengro",
+  "title": "Le Centre social Salengro | Ville d'Armentières",
+  "h1": "Le Centre social Salengro",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/salengro.jpg?itok=oGH5BkSC",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "Transition numérique",
+      "href": "https://www.ville-armentieres.fr/transition-numerique"
+    },
+    {
+      "text": "Partenaires du territoire",
+      "href": "https://www.ville-armentieres.fr/partenaires-du-territoire"
+    },
+    {
+      "text": "Le Centre social Salengro"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Situé rue Jean-Baptiste Lebas, le Centre social Salengro met à disposition de son public un espace informatique numérique.</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>Conditions d’accès</h2>\n<ul>\n<li>Tout public</li>\n<li>Gratuit (certaines activités payantes selon quotient familial– adhésion possible 6 € par famille/an)<br/>\n\t </li>\n</ul>\n<h2>Accès libre à du matériel informatique</h2>\n<ul>\n<li><span>Matériel informatique connecté à internet</span></li>\n<li><span>Imprimante</span></li>\n<li><span>Scanner</span><br/>\n\t </li>\n</ul>\n<h2>Médiation &amp; Ateliers </h2>\n<p>Les <a href=\"/des-conseillers-numeriques-pour-vous-aider\" title=\"conseillers numériques\">conseillers numériques</a> de la Ville d’Armentières tiennent des permanences gratuites tous les mardi matin, de 10h30 à 12h. Ils animent également des ateliers sur place :<em><strong> </strong></em>pour consulter <a href=\"/les-ateliers-collectifs\" title=\"la liste des ateliers\">la liste des ateliers</a> et les modalités d’inscription.</p>\n</div>\n<div class=\"highlight module shadow highlight__has-icon\"><h2 class=\"highlight__head text-icon mb-4\"><i aria-hidden=\"true\"><img alt=\"\" src=\"/sites/default/files/2022-10/icone_contact_33.svg\"/></i><span class=\"mb-0 highlight__head__text\">Contact</span></h2><div class=\"highlight__content\"><h3><span>Centre social Salengro</span></h3><p><span>28b, rue Jean-Baptiste Lebas<br/>\n59280 Armentières</span></p><p><span><strong>Horaires d'ouverture :</strong><br/>\nLe lundi, de 13h30 à 17h<br/>\nDu mardi au vendredi, de 9h à 12h et de 13h30 à 17h30</span></p><p><span>Téléphone : </span><a href=\"tel:03%2074%2049%2017%2005%20\"><span>03 74 49 17 05 </span></a><br/><span class=\"spamspan\"><span class=\"u\">contact</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">centresocialsalengro<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (Conacter par mail)</span></span><br/>\n </p></div></div>\n</div>\n</div>\n</article>",
+  "body_text": "Situé rue Jean-Baptiste Lebas, le Centre social Salengro met à disposition de son public un espace informatique numérique.\nConditions d’accès\nTout public\nGratuit (certaines activités payantes selon quotient familial– adhésion possible 6 € par famille/an)\nAccès libre à du matériel informatique\nMatériel informatique connecté à internet\nImprimante\nScanner\nMédiation & Ateliers\nLes\nconseillers numériques\nde la Ville d’Armentières tiennent des permanences gratuites tous les mardi matin, de 10h30 à 12h. Ils animent également des ateliers sur place :\npour consulter\nla liste des ateliers\net les modalités d’inscription.\nContact\nCentre social Salengro\n28b, rue Jean-Baptiste Lebas\n59280 Armentières\nHoraires d'ouverture :\nLe lundi, de 13h30 à 17h\nDu mardi au vendredi, de 9h à 12h et de 13h30 à 17h30\nTéléphone :\n03 74 49 17 05\ncontact\ncentresocialsalengro\n[point]\nfr\n(Conacter par mail)",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2022-10/icone_contact_33.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/des-conseillers-numeriques-pour-vous-aider",
+      "text": "conseillers numériques"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-ateliers-collectifs",
+      "text": "la liste des ateliers"
+    },
+    {
+      "href": "tel:03%2074%2049%2017%2005%20",
+      "text": "03 74 49 17 05"
+    }
+  ],
+  "scraped_at": "2026-12-09T12:24:59"
+}
