@@ -1,0 +1,18 @@
+# Fins de ligne normalisées en LF (équipe sous Windows/WSL, macOS et Linux)
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
+
+# Fichiers lock : pas de diff ligne à ligne dans les PR
+composer.lock -diff linguist-generated
+package-lock.json -diff linguist-generated

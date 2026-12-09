@@ -1,0 +1,47 @@
+# --- Dépendances gérées par Composer ---------------------------------------
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+/recipes/*
+!/recipes/README.txt
+!/recipes/custom/
+
+# --- Fichiers générés / sensibles -------------------------------------------
+/web/sites/*/files/
+/web/sites/*/private/
+/web/sites/*/settings.local.php
+/web/sites/*/services.local.yml
+/web/sites/simpletest/
+/private/*
+!/private/.gitkeep
+.env
+.env.*
+!.env.example
+
+# --- Dumps et sauvegardes (ne jamais versionner de données) -----------------
+*.sql
+*.sql.gz
+*.mysql
+*.sqlite
+/dumps/
+/backups/
+
+# --- Front --------------------------------------------------------------------
+node_modules/
+/web/themes/custom/*/dist/
+
+# --- Outils / cache ---------------------------------------------------------
+/.phpunit.cache/
+.phpcs-cache
+.phpstan-cache/
+
+# --- IDE / OS ---------------------------------------------------------------
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+.DS_Store
+Thumbs.db
