@@ -181,6 +181,24 @@ final class ScrapedPageParserTest extends UnitTestCase {
   }
 
   /**
+   * Iframes : YouTube en lien « watch », autre service en lien titré.
+   */
+  public function testIframesBecomeLinks(): void {
+    $result = $this->parser->parse(
+      '<div class="a-edito"><p>Intro</p>'
+      . '<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ?rel=0" width="560"></iframe>'
+      . '<div class="a-iframe rte-item"><iframe src="https://saasweb.arpege.fr/armentieres/Resultats?idtos=185" '
+      . 'title="Résultats électoraux"></iframe></div>'
+      . '<a class="back-to-list" href="/actualites"><span class="sr-only">Retour</span> Retour à la liste</a></div>'
+    );
+    $text = $result['components'][0]['text'];
+    $this->assertStringContainsString('<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Voir la vidéo</a>', $text);
+    $this->assertStringContainsString('<a href="https://saasweb.arpege.fr/armentieres/Resultats?idtos=185">Résultats électoraux</a>', $text);
+    $this->assertStringNotContainsString('Retour à la liste', $text);
+    $this->assertSame(['video' => 1, 'embed' => 1], $result['dropped']);
+  }
+
+  /**
    * Un fichier audio intégré devient un lien d'écoute.
    */
   public function testEmbeddedAudioBecomesLink(): void {

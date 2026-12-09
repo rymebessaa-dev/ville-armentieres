@@ -47,7 +47,6 @@ final class ScrapedPageParser {
     'picture' => 'image',
     'figure' => 'image',
     'svg' => 'icon',
-    'iframe' => 'video',
     'video' => 'video',
     'form' => 'form',
     'button' => 'ui',
@@ -211,15 +210,12 @@ final class ScrapedPageParser {
       return $link . ($description !== NULL ? $this->cleanChildren($description) : '');
     }
 
-    $video = NULL;
     $iframe = $element->querySelector('iframe[src]');
     if ($iframe !== NULL) {
-      $video = $iframe->getAttribute('src');
+      return $this->iframeLink($iframe);
     }
-    else {
-      $anchor = $element->querySelector('a[href*="youtu"], a[href*="vimeo"], a[href*="dailymotion"]');
-      $video = $anchor?->getAttribute('href');
-    }
+    $anchor = $element->querySelector('a[href*="youtu"], a[href*="vimeo"], a[href*="dailymotion"]');
+    $video = $anchor?->getAttribute('href');
     if ($video !== NULL && $video !== '') {
       $this->drop('video');
       $href = htmlspecialchars($this->normalizeHref($video), ENT_QUOTES | ENT_HTML5, 'UTF-8');
@@ -260,6 +256,29 @@ final class ScrapedPageParser {
     // (crédit, cote d'archive…).
     $this->drop('image');
     return $this->caption($element);
+  }
+
+  /**
+   * Lien vers le contenu d'une iframe.
+   *
+   * Une vidéo YouTube intégrée devient un lien « watch », le format attendu
+   * par le média « vidéo distante » de Drupal lors de la reprise des médias.
+   */
+  private function iframeLink(Element $iframe): string {
+    $src = trim((string) $iframe->getAttribute('src'));
+    if ($src === '') {
+      $this->drop('embed');
+      return '';
+    }
+    if (preg_match('#youtube(?:-nocookie)?\.com/embed/([\w-]{6,})#', $src, $matches)) {
+      $this->drop('video');
+      return '<p><a href="https://www.youtube.com/watch?v=' . $matches[1] . '">Voir la vidéo</a></p>';
+    }
+    $this->drop('embed');
+    $title = trim((string) $iframe->getAttribute('title'));
+    $label = $title !== '' ? $title : 'Voir le contenu';
+    $href = htmlspecialchars($this->normalizeHref($src), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+    return '<p><a href="' . $href . '">' . htmlspecialchars($label, ENT_NOQUOTES | ENT_HTML5, 'UTF-8') . '</a></p>';
   }
 
   /**
@@ -442,6 +461,10 @@ final class ScrapedPageParser {
     $tag = strtolower($node->localName);
     $classes = ' ' . ($node->getAttribute('class') ?? '') . ' ';
 
+    // Contenu intégré (vidéo YouTube, service externe) : lien vers le contenu.
+    if ($tag === 'iframe') {
+      return $this->iframeLink($node);
+    }
     if (isset(self::DROPPED_TAGS[$tag])) {
       $this->drop(self::DROPPED_TAGS[$tag]);
       return '';
@@ -454,8 +477,10 @@ final class ScrapedPageParser {
     if (str_contains($classes, ' spamspan ')) {
       return $this->spamspan($node);
     }
-    // Textes techniques du thème actuel (lecteurs d'écran, carrousels).
+    // Textes et liens techniques du thème actuel (lecteurs d'écran,
+    // carrousels, retour à la liste des actualités).
     if (str_contains($classes, ' sr-only ') || str_contains($classes, ' visually-hidden ')
+      || str_contains($classes, ' back-to-list ')
       || $node->hasAttribute('data-end-slider') || $node->hasAttribute('data-skip-slider')) {
       return '';
     }
