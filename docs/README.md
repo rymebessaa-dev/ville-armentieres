@@ -6,6 +6,7 @@
 | `docs/stories/` | Stories détaillées issues du découpage des épics |
 | `docs/adr/` | Décisions d'architecture (Architecture Decision Records) |
 | `docs/migration/` | Tableau de correspondance ancien site → nouveau modèle, inventaire des contenus |
+| [`socle-modules.md`](socle-modules.md) | Modules contrib du socle et leur configuration |
 
 ## Roadmap
 
