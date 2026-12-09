@@ -1,0 +1,60 @@
+{
+  "url": "https://www.ville-armentieres.fr/patrimoine-et-tourisme",
+  "slug": "patrimoine-et-tourisme",
+  "title": "Patrimoine et tourisme | Ville d'Armentières",
+  "h1": "Patrimoine et tourisme",
+  "meta_description": "Notre ville dispose d'un riche patrimoine (culturel, architectural...) qui fait d'elle la Cité de la toile... Partez à sa découverte. ",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/interieur_usine_10%20copy_0.jpg?itok=qaa7Vlgd",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "Patrimoine et tourisme"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Notre ville dispose d'un riche patrimoine (culturel, architectural...) qui fait d'elle la Cité de la toile... Partez à sa découverte. </p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-04/1C7A3494-2.jpg?h=d8f8f801&amp;itok=113Q5b3p\"/>\n<div class=\"teaser__content__part\">\n<h2>Les archives municipales</h2>\n<p data-dot=\"3\"> Le Service des archives participe à la constitution de la mémoire de la ville et à sa diffusion. Les archivistes ont ainsi quatre missions essentielles : collecter, classer, constituer et... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/les-archives-municipales-0\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/9_3%20Fi%2015630.jpg?h=b3d36cbe&amp;itok=Y8sugEZk\"/>\n<div class=\"teaser__content__part\">\n<h2>L'histoire des édifices armentiérois</h2>\n<p data-dot=\"3\"> Découvrez l'histoire de plusieurs bâtiments municipaux grâce aux recherches des archivistes de la Ville... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/lhistoire-des-edifices-armentierois\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/123A5864%20%2B%20copy.jpg?h=30bbee58&amp;itok=aPMhCp-P\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>L'office de tourisme de l'armentiérois </span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tVotre Office de Tourisme situé au ReX, du nom de l'ancien cinéma emblématique d'Armentières qui cessa son activité en 1997, se trouve à la croisée des chemins, entre Métropole Lilloise et...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/loffice-de-tourisme-de-larmentierois\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-07/img_0189.jpg?h=a141e9ea&amp;itok=WwHBbmri\"/>\n<div class=\"teaser__content__part\">\n<h2>Balades urbaines</h2>\n<p data-dot=\"3\"> Historiques, culturelles, sportives... Plusieurs balades urbaines invitent le public à découvrir Armentières à pied ou à vélo ! </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/balades-urbaines\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Notre ville dispose d'un riche patrimoine (culturel, architectural...) qui fait d'elle la Cité de la toile... Partez à sa découverte.\nLes archives municipales\nLe Service des archives participe à la constitution de la mémoire de la ville et à sa diffusion. Les archivistes ont ainsi quatre missions essentielles : collecter, classer, constituer et...\nLire la suite\nL'histoire des édifices armentiérois\nDécouvrez l'histoire de plusieurs bâtiments municipaux grâce aux recherches des archivistes de la Ville...\nLire la suite\nL'office de tourisme de l'armentiérois\nVotre Office de Tourisme situé au ReX, du nom de l'ancien cinéma emblématique d'Armentières qui cessa son activité en 1997, se trouve à la croisée des chemins, entre Métropole Lilloise et...\nLire la suite\nBalades urbaines\nHistoriques, culturelles, sportives... Plusieurs balades urbaines invitent le public à découvrir Armentières à pied ou à vélo !\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-04/1C7A3494-2.jpg?h=d8f8f801&itok=113Q5b3p",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/9_3%20Fi%2015630.jpg?h=b3d36cbe&itok=Y8sugEZk",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/123A5864%20%2B%20copy.jpg?h=30bbee58&itok=aPMhCp-P",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-07/img_0189.jpg?h=a141e9ea&itok=WwHBbmri",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/les-archives-municipales-0",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/lhistoire-des-edifices-armentierois",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/loffice-de-tourisme-de-larmentierois",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/balades-urbaines",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:23:42"
+}

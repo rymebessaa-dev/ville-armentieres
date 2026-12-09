@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/lenfance",
+  "slug": "lenfance",
+  "title": "L'enfance | Ville d'Armentières",
+  "h1": "L'enfance",
+  "meta_description": "La Ville emploie des animateurs assurant la garde des enfants lors des temps de garderies, de repas, de petites et grandes vacances.",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-07/123A2460.jpg?itok=AqicEhbD",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Famille",
+      "href": "https://www.ville-armentieres.fr/famille"
+    },
+    {
+      "text": "L'enfance"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>La Ville emploie des animateurs assurant la garde des enfants lors des temps de garderies, de repas, de petites et grandes vacances.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/enfant.jpg?h=45e92543&amp;itok=oL1z1qen\"/>\n<div class=\"teaser__content__part\">\n<h2>Les temps d'accueil périscolaire</h2>\n<p data-dot=\"3\"> Les accueils périscolaires sont de véritables lieux de vie et de socialisation, situés à l'articulation des différents temps de vie (familial et scolaire). </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/les-temps-daccueil-periscolaire\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/centre%20a%C3%A9r%C3%A9.jpg?h=f8119602&amp;itok=-aiq071k\"/>\n<div class=\"teaser__content__part\">\n<h2>Les temps d'accueil extrascolaire</h2>\n<p data-dot=\"3\"> Les centres de loisirs de la ville d’Armentières accueillent les enfants scolarisés, âgés de 2 ans 1/2 -3 ans jusqu'à 11 ans, ou 14 ans selon la période. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/les-temps-daccueil-extrascolaire\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "La Ville emploie des animateurs assurant la garde des enfants lors des temps de garderies, de repas, de petites et grandes vacances.\nLes temps d'accueil périscolaire\nLes accueils périscolaires sont de véritables lieux de vie et de socialisation, situés à l'articulation des différents temps de vie (familial et scolaire).\nLire la suite\nLes temps d'accueil extrascolaire\nLes centres de loisirs de la ville d’Armentières accueillent les enfants scolarisés, âgés de 2 ans 1/2 -3 ans jusqu'à 11 ans, ou 14 ans selon la période.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/enfant.jpg?h=45e92543&itok=oL1z1qen",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/centre%20a%C3%A9r%C3%A9.jpg?h=f8119602&itok=-aiq071k",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/les-temps-daccueil-periscolaire",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-temps-daccueil-extrascolaire",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:25:29"
+}

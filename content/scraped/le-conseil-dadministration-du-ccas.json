@@ -1,0 +1,44 @@
+{
+  "url": "https://www.ville-armentieres.fr/le-conseil-dadministration-du-ccas",
+  "slug": "le-conseil-dadministration-du-ccas",
+  "title": "Le conseil d'administration du CCAS | Ville d'Armentières",
+  "h1": "Le conseil d'administration du CCAS",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/mission%20locale%202.jpg?itok=lVrAllpY",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Solidaire et sociale",
+      "href": "https://www.ville-armentieres.fr/solidaire-et-sociale"
+    },
+    {
+      "text": "Le CCAS",
+      "href": "https://www.ville-armentieres.fr/le-ccas"
+    },
+    {
+      "text": "Le conseil d'administration du CCAS"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/actes.jpg?h=5fce77a7&amp;itok=eGrUG3t3\"/>\n<div class=\"teaser__content__part\">\n<h2>Délibérations du CCAS</h2>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/deliberations-du-ccas\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Délibérations du CCAS\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/actes.jpg?h=5fce77a7&itok=eGrUG3t3",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/deliberations-du-ccas",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:37:08"
+}

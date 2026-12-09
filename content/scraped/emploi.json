@@ -1,0 +1,68 @@
+{
+  "url": "https://www.ville-armentieres.fr/emploi",
+  "slug": "emploi",
+  "title": "Emploi | Ville d'Armentières",
+  "h1": "Emploi",
+  "meta_description": "Offres d'emploi, agences d'intérim, candidatures... Parcourez cette rubrique si vous cherchez des informations liées à l'emploi.",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-07/123A7899.jpg?itok=-BXfOrIS",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Emploi"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Offres d'emploi, agences d'intérim, candidatures... Parcourez cette rubrique si vous cherchez des informations liées à l'emploi.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/Sans%20titre-2.jpg?h=697b4cdb&amp;itok=Z9OV3iCy\"/>\n<div class=\"teaser__content__part\">\n<h2>La Ville recrute</h2>\n<p data-dot=\"3\"> Armentières compte plus de 25 000  habitants et près de 400 agents permanents qui agissent au quotidien pour offrir aux Armentiérois(es) un Service public communal de qualité. Vous... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/la-ville-recrute\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/Sans%20titre-3.jpg?h=6394f573&amp;itok=8q2LCR9z\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les agences d'intérim d'Armentières</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tRetrouvez dans cette rubrique la liste de agences d'intérim implantées à Armentières.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-agences-dinterim-darmentieres-0\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/emploi%202.jpg?h=d1cb525d&amp;itok=0gydqi0h\"/>\n<div class=\"teaser__content__part\">\n<h2>Les acteurs du territoire</h2>\n<p data-dot=\"3\"> Armentières dispose de nombreux partenaires économiques sur son territoire qui peuvent vous aider dans votre vie professionnelle. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/les-acteurs-du-territoire\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-10/depositphotos_719834216_xl.jpg?h=5bed02c4&amp;itok=ZrV2zrHv\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Guide de l'insertion professionnelle à destination des femmes</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tGuide de l’ensemble des services qui peuvent aider les femmes dans leurs démarches, qu’elles soient directement liées à la recherche d’emploi ou de formation ou qu’elles soient liées à des...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/guide-de-linsertion-professionnelle-destination-des-femmes\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-03/1c7a5650_large_-_copie_0.jpg?h=ea95bb15&amp;itok=88I_oIjS\"/>\n<div class=\"teaser__content__part\">\n<h2>Tissage des solidarités</h2>\n<p data-dot=\"3\"> Le Tissage des solidarités est un lieu d'accueil, d'écoute et d'accompagnement pour les habitants d'Armentières éloignés de l'emploi.  </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/tissage-des-solidarites\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Offres d'emploi, agences d'intérim, candidatures... Parcourez cette rubrique si vous cherchez des informations liées à l'emploi.\nLa Ville recrute\nArmentières compte plus de 25 000  habitants et près de 400 agents permanents qui agissent au quotidien pour offrir aux Armentiérois(es) un Service public communal de qualité. Vous...\nLire la suite\nLes agences d'intérim d'Armentières\nRetrouvez dans cette rubrique la liste de agences d'intérim implantées à Armentières.\nLire la suite\nLes acteurs du territoire\nArmentières dispose de nombreux partenaires économiques sur son territoire qui peuvent vous aider dans votre vie professionnelle.\nLire la suite\nGuide de l'insertion professionnelle à destination des femmes\nGuide de l’ensemble des services qui peuvent aider les femmes dans leurs démarches, qu’elles soient directement liées à la recherche d’emploi ou de formation ou qu’elles soient liées à des...\nLire la suite\nTissage des solidarités\nLe Tissage des solidarités est un lieu d'accueil, d'écoute et d'accompagnement pour les habitants d'Armentières éloignés de l'emploi.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/Sans%20titre-2.jpg?h=697b4cdb&itok=Z9OV3iCy",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/Sans%20titre-3.jpg?h=6394f573&itok=8q2LCR9z",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/emploi%202.jpg?h=d1cb525d&itok=0gydqi0h",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-10/depositphotos_719834216_xl.jpg?h=5bed02c4&itok=ZrV2zrHv",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-03/1c7a5650_large_-_copie_0.jpg?h=ea95bb15&itok=88I_oIjS",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/la-ville-recrute",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-agences-dinterim-darmentieres-0",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-acteurs-du-territoire",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/guide-de-linsertion-professionnelle-destination-des-femmes",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/tissage-des-solidarites",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:19:47"
+}

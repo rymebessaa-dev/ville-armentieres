@@ -1,0 +1,34 @@
+{
+  "url": "https://www.ville-armentieres.fr/tribunes-politiques-2020",
+  "slug": "tribunes-politiques-2020",
+  "title": "Tribunes politiques 2020 | Ville d'Armentières",
+  "h1": "Tribunes politiques 2020",
+  "meta_description": "Expressions politiques des différents groupes du Conseil municipal diffusées dans le Journal d'Armentières.",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-11/IMG_9930.jpg?itok=lhW204kk",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Votre mairie",
+      "href": "https://www.ville-armentieres.fr/votre-mairie"
+    },
+    {
+      "text": "Expressions politiques",
+      "href": "https://www.ville-armentieres.fr/expressions-politiques"
+    },
+    {
+      "text": "Tribunes politiques 2020"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Expressions politiques des différents groupes du Conseil municipal diffusées dans le Journal d'Armentières.</p>\n</div>\n<div class=\"rubrique row\">\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Expressions politiques des différents groupes du Conseil municipal diffusées dans le Journal d'Armentières.",
+  "images": [],
+  "internal_links": [],
+  "scraped_at": "2026-12-09T15:34:41"
+}

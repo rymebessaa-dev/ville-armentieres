@@ -1,0 +1,36 @@
+{
+  "url": "https://www.ville-armentieres.fr/jeux-paralympiques",
+  "slug": "jeux-paralympiques",
+  "title": "Jeux paralympiques | Ville d'Armentières",
+  "h1": "Jeux paralympiques",
+  "meta_description": "Pas moins de 4 400 athlètes pour 549 épreuves sont attendus lors de cet événement planétaire que sont les Jeux Paralympiques. ",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2024-07/depositphotos_183666862_xl.jpg?itok=7bTWGhxf",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "JO 2024",
+      "href": "https://www.ville-armentieres.fr/jo-2024"
+    },
+    {
+      "text": "Jeux paralympiques"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Pas moins de 4 400 athlètes pour 549 épreuves sont attendus lors de cet événement planétaire que sont les Jeux Paralympiques. </p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/mediatheque.jpg?h=10dd9dbe&amp;itok=Bnvj33Z8\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les jeux paralympiques en direct de la Médiathèque</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tSuivez en direct de la Médiathèque les épreuves des Jeux paralympiques du 28 août au 8 septembre.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-jeux-paralympiques-en-direct-de-la-mediatheque\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Pas moins de 4 400 athlètes pour 549 épreuves sont attendus lors de cet événement planétaire que sont les Jeux Paralympiques.\nLes jeux paralympiques en direct de la Médiathèque\nSuivez en direct de la Médiathèque les épreuves des Jeux paralympiques du 28 août au 8 septembre.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/mediatheque.jpg?h=10dd9dbe&itok=Bnvj33Z8",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/les-jeux-paralympiques-en-direct-de-la-mediatheque",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:41:49"
+}

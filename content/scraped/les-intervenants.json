@@ -1,0 +1,104 @@
+{
+  "url": "https://www.ville-armentieres.fr/les-intervenants",
+  "slug": "les-intervenants",
+  "title": "Les intervenants | Ville d'Armentières",
+  "h1": "Les intervenants",
+  "meta_description": "Plusieurs professionnels reçoivent les Armentiérois pour leur problématiques liées aux droits.",
+  "og_image": "",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Point Justice",
+      "href": "https://www.ville-armentieres.fr/point-justice-0"
+    },
+    {
+      "text": "Les intervenants"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Plusieurs professionnels reçoivent les Armentiérois pour leur problématiques liées aux droits.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/adil.jpg?h=d1cb525d&amp;itok=ia7qgWaN\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>L’agence départementale d’information sur le logement </span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tVous pouvez solliciter l'ADIL pour toutes questions relatives au logement.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/lagence-departementale-dinformation-sur-le-logement\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/AVIAM.jpg?h=d1cb525d&amp;itok=X6DNdxOT\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>L’association intercommunale d’aide aux victimes et de médiation </span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tVous êtes victime d'une infraction pénale ? L'AIAVM peut vous accompagner dans vos démarches. \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/lassociation-intercommunale-daide-aux-victimes-et-de-mediation\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/avocat.jpg?h=82caa1de&amp;itok=iPd4s5rB\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les avocats</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tAu Point Justice d'Armentières, vous avez la possibilité de prendre un rendez-vous avec un avocat.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-avocats\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/defenseur%20droit.png?h=d1cb525d&amp;itok=aPS0enS7\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le délégué du défenseur des droits</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe délégué du défenseur des droits tient des permanences au sein du Point Justice de la Ville.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-delegue-du-defenseur-des-droits\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/conciliateur-de-justice.jpg?h=d1cb525d&amp;itok=fgPFwSvY\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les conciliateurs de justice</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe conciliateur de justice est un auxiliaire de justice bénévole. Son rôle est de trouver une solution amiable à un différend entre une ou plusieurs parties, qu'elles aient ou non déjà saisi un juge.\r...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-conciliateurs-de-justice\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/huissier_0.jpg?h=d1cb525d&amp;itok=PWVJMU0x\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>L’huissier de justice </span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tL’huissier de justice est l’auxiliaire de justice dont les tâches sont les plus diversifiées. Ces dernières peuvent être classées selon qu’elles sont exercées à titre de monopole, en sa qualité d...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/lhuissier-de-justice\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/m%C3%A9diation%20famille.jpg?h=d1cb525d&amp;itok=LYm-GagG\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>La médiation familiale</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tVous avez un différend familial (séparation, divorce, autorité parentale..), vous êtes en rupture de liens avec votre famille, vous avez un conflit successoral ? La médiation familiale peut vous...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/la-mediation-familiale\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/notaire.jpg?h=d1cb525d&amp;itok=OTp7LrBm\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le notaire </span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe notaire est un juriste investi d’une mission d’autorité publique qui prépare des contrats sous la forme authentique pour le compte de ses clients. Il exerce ses fonctions dans un cadre...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-notaire\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/cidff.jpg?h=d1cb525d&amp;itok=2mPXHtwS\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le centre d’information sur les droits des femmes et des familles </span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe CIDFF Nord/Territoires fait partie du réseau des CIDFF - Centres d'information sur les droits des femmes et des familles.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-centre-dinformation-sur-les-droits-des-femmes-et-des-familles\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Plusieurs professionnels reçoivent les Armentiérois pour leur problématiques liées aux droits.\nL’agence départementale d’information sur le logement\nVous pouvez solliciter l'ADIL pour toutes questions relatives au logement.\nLire la suite\nL’association intercommunale d’aide aux victimes et de médiation\nVous êtes victime d'une infraction pénale ? L'AIAVM peut vous accompagner dans vos démarches.\nLire la suite\nLes avocats\nAu Point Justice d'Armentières, vous avez la possibilité de prendre un rendez-vous avec un avocat.\nLire la suite\nLe délégué du défenseur des droits\nLe délégué du défenseur des droits tient des permanences au sein du Point Justice de la Ville.\nLire la suite\nLes conciliateurs de justice\nLe conciliateur de justice est un auxiliaire de justice bénévole. Son rôle est de trouver une solution amiable à un différend entre une ou plusieurs parties, qu'elles aient ou non déjà saisi un juge.\r...\nLire la suite\nL’huissier de justice\nL’huissier de justice est l’auxiliaire de justice dont les tâches sont les plus diversifiées. Ces dernières peuvent être classées selon qu’elles sont exercées à titre de monopole, en sa qualité d...\nLire la suite\nLa médiation familiale\nVous avez un différend familial (séparation, divorce, autorité parentale..), vous êtes en rupture de liens avec votre famille, vous avez un conflit successoral ? La médiation familiale peut vous...\nLire la suite\nLe notaire\nLe notaire est un juriste investi d’une mission d’autorité publique qui prépare des contrats sous la forme authentique pour le compte de ses clients. Il exerce ses fonctions dans un cadre...\nLire la suite\nLe centre d’information sur les droits des femmes et des familles\nLe CIDFF Nord/Territoires fait partie du réseau des CIDFF - Centres d'information sur les droits des femmes et des familles.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/adil.jpg?h=d1cb525d&itok=ia7qgWaN",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/AVIAM.jpg?h=d1cb525d&itok=X6DNdxOT",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/avocat.jpg?h=82caa1de&itok=iPd4s5rB",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/defenseur%20droit.png?h=d1cb525d&itok=aPS0enS7",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/conciliateur-de-justice.jpg?h=d1cb525d&itok=fgPFwSvY",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/huissier_0.jpg?h=d1cb525d&itok=PWVJMU0x",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/m%C3%A9diation%20famille.jpg?h=d1cb525d&itok=LYm-GagG",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/notaire.jpg?h=d1cb525d&itok=OTp7LrBm",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/cidff.jpg?h=d1cb525d&itok=2mPXHtwS",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/lagence-departementale-dinformation-sur-le-logement",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/lassociation-intercommunale-daide-aux-victimes-et-de-mediation",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-avocats",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-delegue-du-defenseur-des-droits",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-conciliateurs-de-justice",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/lhuissier-de-justice",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-mediation-familiale",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-notaire",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-centre-dinformation-sur-les-droits-des-femmes-et-des-familles",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:28:42"
+}

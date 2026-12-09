@@ -1,0 +1,56 @@
+{
+  "url": "https://www.ville-armentieres.fr/deliberations-du-ccas",
+  "slug": "deliberations-du-ccas",
+  "title": "Délibérations du CCAS | Ville d'Armentières",
+  "h1": "Délibérations du CCAS",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-11/actes.jpg?itok=CmAjNXhB",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Solidaire et sociale",
+      "href": "https://www.ville-armentieres.fr/solidaire-et-sociale"
+    },
+    {
+      "text": "Le CCAS",
+      "href": "https://www.ville-armentieres.fr/le-ccas"
+    },
+    {
+      "text": "Le conseil d'administration du CCAS",
+      "href": "https://www.ville-armentieres.fr/le-conseil-dadministration-du-ccas"
+    },
+    {
+      "text": "Délibérations du CCAS"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/default-images/img-vide-modulo_0.png?itok=McHe-6Zs\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Délibérations et annexes du conseil d'administration du CCAS 2023</span>\n</h2>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/deliberations-et-annexes-du-conseil-dadministration-du-ccas-2023\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/default-images/img-vide-modulo_0.png?itok=McHe-6Zs\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Délibérations et annexes du conseil d'administration du CCAS 2024</span>\n</h2>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/deliberations-et-annexes-du-conseil-dadministration-du-ccas-2024\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Délibérations et annexes du conseil d'administration du CCAS 2023\nLire la suite\nDélibérations et annexes du conseil d'administration du CCAS 2024\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/default-images/img-vide-modulo_0.png?itok=McHe-6Zs",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/default-images/img-vide-modulo_0.png?itok=McHe-6Zs",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/deliberations-et-annexes-du-conseil-dadministration-du-ccas-2023",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/deliberations-et-annexes-du-conseil-dadministration-du-ccas-2024",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:37:19"
+}

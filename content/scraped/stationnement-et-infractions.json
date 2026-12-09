@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/stationnement-et-infractions",
+  "slug": "stationnement-et-infractions",
+  "title": "Stationnement et infractions | Ville d'Armentières",
+  "h1": "Stationnement et infractions",
+  "meta_description": "Des outils numériques existent pour gérer votre stationnement à distance et régler vos infractions",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/123A6249-2%20copy.jpg?itok=TcwgJCBv",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Outils numériques",
+      "href": "https://www.ville-armentieres.fr/outils-numeriques"
+    },
+    {
+      "text": "Stationnement et infractions"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Des outils numériques existent pour gérer votre stationnement à distance et régler vos infractions</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/1C7A0365%20copy.jpg?h=3044c84f&amp;itok=j0h9PGyC\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Flowbird pour gérer votre stationnement en Ville</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tFlowbird est une application qui vous permet de payer votre stationnement, à distance et sans frais supplémentaires, avec votre smartphone ou depuis votre ordinateur.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/flowbird-pour-gerer-votre-stationnement-en-ville\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/1C7A0353%20copy%202.jpg?h=be52f567&amp;itok=mXn2MQF7\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Contester mon infraction au stationnement</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLa Ville vous met à disposition une possibilité de contester une amende pour infraction au stationnement sur son territoire.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/contester-mon-infraction-au-stationnement\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Des outils numériques existent pour gérer votre stationnement à distance et régler vos infractions\nFlowbird pour gérer votre stationnement en Ville\nFlowbird est une application qui vous permet de payer votre stationnement, à distance et sans frais supplémentaires, avec votre smartphone ou depuis votre ordinateur.\nLire la suite\nContester mon infraction au stationnement\nLa Ville vous met à disposition une possibilité de contester une amende pour infraction au stationnement sur son territoire.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/1C7A0365%20copy.jpg?h=3044c84f&itok=j0h9PGyC",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/1C7A0353%20copy%202.jpg?h=be52f567&itok=mXn2MQF7",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/flowbird-pour-gerer-votre-stationnement-en-ville",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/contester-mon-infraction-au-stationnement",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:31:56"
+}

@@ -1,0 +1,92 @@
+{
+  "url": "https://www.ville-armentieres.fr/votre-mairie",
+  "slug": "votre-mairie",
+  "title": "Votre mairie | Ville d'Armentières",
+  "h1": "Votre mairie",
+  "meta_description": "Découvrez le fonctionnement, le budget, les marchés publics et les Élus de la Ville. ",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-07/DSC_6682.jpg?itok=PkeE07x6",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Votre mairie"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Découvrez le fonctionnement, le budget, les marchés publics et les Élus de la Ville. </p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-04/1c7a1983_0.jpg?h=01fc8ea8&amp;itok=nS7BFPZ6\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les Élus municipaux</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLes électeurs français et européens inscrits sur les listes électorales élisent les Conseillers municipaux qui, à leur tour, élisent le Maire.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-elus-municipaux\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/PXL_20210701_172716466~2.jpg?h=a68554c6&amp;itok=oRHZ1mxj\"/>\n<div class=\"teaser__content__part\">\n<h2>Conseil municipal</h2>\n<p data-dot=\"3\"> Les membres du Conseil municipal se réunissent tous les trimestres. Parcourez dans cette rubrique les comptes-rendus des dernières séances ainsi que les délibérations. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/conseil-municipal\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/expression.jpg?h=cf1db637&amp;itok=LxqjM1Hn\"/>\n<div class=\"teaser__content__part\">\n<h2>Expressions politiques</h2>\n<p data-dot=\"3\"> Retrouvez dans cette rubrique, les expressions politiques des différents groupes du Conseil municipal, diffusées dans le Journal d'Armentières. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/expressions-politiques\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/actes.jpg?h=5fce77a7&amp;itok=eGrUG3t3\"/>\n<div class=\"teaser__content__part\">\n<h2>Actes administratifs</h2>\n<p data-dot=\"3\"> Conformément à l’ordonnance portant réforme des règles de publicité, d’entrée en vigueur et de conservation des actes pris par les collectivités territoriales et leurs groupements, vous trouverez... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/actes-administratifs\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/budget.jpg?h=90fe6285&amp;itok=c5Nz8OPn\"/>\n<div class=\"teaser__content__part\">\n<h2>Le budget communal</h2>\n<p data-dot=\"3\"> La Ville vote chaque année, au mois de mars, son budget, permettant aux Services municipaux d'engager les projets d'une année. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/le-budget-communal\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/March%C3%A9s%20publics%20copy.jpg?h=30bbee58&amp;itok=Sb8PzAMh\"/>\n<div class=\"teaser__content__part\">\n<h2>Les marchés publics</h2>\n<p data-dot=\"3\"> Les marchés publics font l’objet d’une publicité préalable et d’une procédure de mise en concurrence conformément aux exigences du Code de la commande publique. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/les-marches-publics\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-10/jm_monpays_0.jpg?h=3e3ec530&amp;itok=zbIGQm4a\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Jean-Michel Monpays</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tD’animateur à directeur d’école ; de Conseiller municipal à Adjoint au Maire… Jean-Michel Monpays est devenu le 29 septembre dernier Maire d’Armentières. Rencontre.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/jean-michel-monpays\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-12/Beffroi%20%282%29.jpg?h=40688f28&amp;itok=AbN7XQv9\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>L'affichage libre</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tConformément à la loi en vigueur, la Ville met à disposition des citoyens des espaces d'affichage libre.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/laffichage-libre\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Découvrez le fonctionnement, le budget, les marchés publics et les Élus de la Ville.\nLes Élus municipaux\nLes électeurs français et européens inscrits sur les listes électorales élisent les Conseillers municipaux qui, à leur tour, élisent le Maire.\nLire la suite\nConseil municipal\nLes membres du Conseil municipal se réunissent tous les trimestres. Parcourez dans cette rubrique les comptes-rendus des dernières séances ainsi que les délibérations.\nLire la suite\nExpressions politiques\nRetrouvez dans cette rubrique, les expressions politiques des différents groupes du Conseil municipal, diffusées dans le Journal d'Armentières.\nLire la suite\nActes administratifs\nConformément à l’ordonnance portant réforme des règles de publicité, d’entrée en vigueur et de conservation des actes pris par les collectivités territoriales et leurs groupements, vous trouverez...\nLire la suite\nLe budget communal\nLa Ville vote chaque année, au mois de mars, son budget, permettant aux Services municipaux d'engager les projets d'une année.\nLire la suite\nLes marchés publics\nLes marchés publics font l’objet d’une publicité préalable et d’une procédure de mise en concurrence conformément aux exigences du Code de la commande publique.\nLire la suite\nJean-Michel Monpays\nD’animateur à directeur d’école ; de Conseiller municipal à Adjoint au Maire… Jean-Michel Monpays est devenu le 29 septembre dernier Maire d’Armentières. Rencontre.\nLire la suite\nL'affichage libre\nConformément à la loi en vigueur, la Ville met à disposition des citoyens des espaces d'affichage libre.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-04/1c7a1983_0.jpg?h=01fc8ea8&itok=nS7BFPZ6",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/PXL_20210701_172716466~2.jpg?h=a68554c6&itok=oRHZ1mxj",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/expression.jpg?h=cf1db637&itok=LxqjM1Hn",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/actes.jpg?h=5fce77a7&itok=eGrUG3t3",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/budget.jpg?h=90fe6285&itok=c5Nz8OPn",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/March%C3%A9s%20publics%20copy.jpg?h=30bbee58&itok=Sb8PzAMh",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-10/jm_monpays_0.jpg?h=3e3ec530&itok=zbIGQm4a",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-12/Beffroi%20%282%29.jpg?h=40688f28&itok=AbN7XQv9",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/les-elus-municipaux",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/conseil-municipal",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/expressions-politiques",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/actes-administratifs",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-budget-communal",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-marches-publics",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/jean-michel-monpays",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/laffichage-libre",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:22:18"
+}
