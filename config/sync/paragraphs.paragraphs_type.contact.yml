@@ -1,0 +1,10 @@
+uuid: 27e2f85d-0152-4c2b-8082-e9374c4f3548
+langcode: fr
+status: true
+dependencies: {  }
+id: contact
+label: Contact
+icon_uuid: null
+icon_default: null
+description: "Encart de coordonnées d'un service : adresse, horaires, téléphone, e-mail."
+behavior_plugins: {  }

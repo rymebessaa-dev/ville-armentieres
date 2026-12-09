@@ -1,0 +1,10 @@
+uuid: 61bda26e-f96c-4b3a-8d9a-52bbb56a2b3a
+langcode: fr
+status: true
+dependencies: {  }
+id: links
+label: 'Liste de liens'
+icon_uuid: null
+icon_default: null
+description: "Liste de liens vers d'autres pages (« À lire également »)."
+behavior_plugins: {  }

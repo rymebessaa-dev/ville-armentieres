@@ -1,0 +1,10 @@
+uuid: 73a65c0a-7d3d-4177-8cc8-a6bf4699ecc9
+langcode: fr
+status: true
+dependencies: {  }
+id: text
+label: Texte
+icon_uuid: null
+icon_default: null
+description: 'Texte riche : titres, paragraphes, listes, liens.'
+behavior_plugins: {  }

@@ -1,0 +1,24 @@
+uuid: b0e25117-8ea7-4677-8a27-168ee4259b17
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_text
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.contact
+  module:
+    - text
+id: paragraph.contact.field_text
+field_name: field_text
+entity_type: paragraph
+bundle: contact
+label: Coordonnées
+description: 'Adresse, horaires, téléphone, e-mail.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long
