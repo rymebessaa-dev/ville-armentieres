@@ -108,8 +108,9 @@ jobs:
 
       - name: Vérifier que le site répond
         run: |
-          php -S 127.0.0.1:8080 -t web web/.ht.router.php > /dev/null 2>&1 &
+          # Drupal résout ses chemins relatifs depuis web/ : on lance le serveur depuis ce dossier.
+          (cd web && php -S 127.0.0.1:8080 .ht.router.php > ../php-server.log 2>&1 &)
           sleep 3
           code=$(curl -s -o /dev/null -w '%{http_code}' http://localhost:8080/user/login)
           echo "HTTP $code"
-          test "$code" = "200"
+          if [ "$code" != "200" ]; then tail -20 php-server.log; exit 1; fi
