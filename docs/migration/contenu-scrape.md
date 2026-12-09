@@ -59,7 +59,7 @@ orphelin (INV-4).
 
 | Motif | Exemples | Reprise prévue |
 |---|---|---|
-| Contenu non public | Le site actuel affiche sa page de connexion (contenu dépublié ou réservé) | À vérifier dans la base D10 : supprimer ou reprendre |
+| Contenu non public | Le site actuel affiche une page de connexion : pages de l'**intranet des agents** (redirection vers `intranet.ville-armentieres.fr`, ex. `comprendre-ma-fiche-de-paie`) ou contenus dépubliés | Hors site public : pas de reprise. Le scraper peut ignorer les URL qui redirigent vers l'intranet |
 | Page d'accueil | `homepage`, `page-daccueil` | Reconstruite avec le design (E10) |
 | Formulaire | `nous-contacter`, `deposer-votre-candidature`, `formulaire-de-demande-dacte-de-naissance` | Démarches et formulaires (E04) |
 
