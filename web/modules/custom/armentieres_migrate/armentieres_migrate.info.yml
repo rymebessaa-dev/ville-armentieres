@@ -1,0 +1,12 @@
+name: 'Armentières — Migration'
+type: module
+description: 'Reprise des contenus du site actuel : contenu scrapé, puis base Drupal 10.'
+package: 'Ville d''Armentières'
+core_version_requirement: ^11
+dependencies:
+  - drupal:menu_link_content
+  - drupal:migrate
+  - drupal:node
+  - migrate_plus:migrate_plus
+  - migrate_tools:migrate_tools
+  - paragraphs:paragraphs
