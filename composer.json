@@ -129,11 +129,13 @@
         "lint": [
             "@phpcs",
             "@phpstan"
-        ]
+        ],
+        "test": "phpunit -c web/core web/modules/custom"
     },
     "scripts-descriptions": {
         "phpcs": "Standards de code Drupal sur le code custom",
         "phpstan": "Analyse statique du code custom",
-        "lint": "PHPCS + PHPStan"
+        "lint": "PHPCS + PHPStan",
+        "test": "Tests unitaires du code custom"
     }
 }

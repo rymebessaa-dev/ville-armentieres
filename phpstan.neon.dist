@@ -7,5 +7,3 @@ parameters:
   excludePaths:
     - '*/node_modules/*'
   tmpDir: .phpstan-cache
-  drupal:
-    drupal_root: web
