@@ -1,0 +1,43 @@
+{
+  "url": "https://www.ville-armentieres.fr/interfaces",
+  "slug": "interfaces",
+  "title": "Interfaces  | Ville d'Armentières",
+  "h1": "Interfaces",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-07/IMG_9113%20copie.jpg?itok=pfleHdC4",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Solidaire et sociale",
+      "href": "https://www.ville-armentieres.fr/solidaire-et-sociale"
+    },
+    {
+      "text": "Le CCAS",
+      "href": "https://www.ville-armentieres.fr/le-ccas"
+    },
+    {
+      "text": "Les partenaires du CCAS",
+      "href": "https://www.ville-armentieres.fr/les-partenaires-du-ccas"
+    },
+    {
+      "text": "Interfaces"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p><span>Interfaces est une association qui travaille en collaboration étroite avec les services publics, les relais et les prescripteurs du territoire. </span></p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2><span>Ses missions</span></h2>\n<p><span>Elle intervient dans quatre secteurs d'activité : les actions de service civique, la médiation sociale et économique, le conseil habitat et énergie et les ateliers collectifs. </span><span>C’est à travers ces axes que les médiateurs d’Interfaces répondent aux différentes questions relatives à l'habitat, l'énergie, le budget et l’accès aux droits sociaux.</span><br/>\n </p>\n<h2><span>Les permanences</span></h2>\n<p>Présence du bus dans la cité sociale et culturelle, 1 fois par mois.<br/>\n </p>\n<h2>Plus d'informations</h2>\n</div>\n<div class=\"call-to-action\">\n<a class=\"btn btn-primary\" href=\"https://interfaces-nord.fr/\" target=\"_blank\" title=\"Site de l'association - Nouvelle fenêtre\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tSite de l'association\n\t\t\t\t\t\t\t</a>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Interfaces est une association qui travaille en collaboration étroite avec les services publics, les relais et les prescripteurs du territoire.\nSes missions\nElle intervient dans quatre secteurs d'activité : les actions de service civique, la médiation sociale et économique, le conseil habitat et énergie et les ateliers collectifs.\nC’est à travers ces axes que les médiateurs d’Interfaces répondent aux différentes questions relatives à l'habitat, l'énergie, le budget et l’accès aux droits sociaux.\nLes permanences\nPrésence du bus dans la cité sociale et culturelle, 1 fois par mois.\nPlus d'informations\nSite de l'association",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://interfaces-nord.fr/",
+      "text": "Site de l'association"
+    }
+  ],
+  "scraped_at": "2026-12-09T13:14:07"
+}

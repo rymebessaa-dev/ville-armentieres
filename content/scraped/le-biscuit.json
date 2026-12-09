@@ -1,0 +1,39 @@
+{
+  "url": "https://www.ville-armentieres.fr/le-biscuit",
+  "slug": "le-biscuit",
+  "title": "Le biscuit | Ville d'Armentières",
+  "h1": "Le biscuit",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2023-05/nieulles.jpg?itok=TZl_V0L_",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Fête des Nieulles",
+      "href": "https://www.ville-armentieres.fr/fete-des-nieulles"
+    },
+    {
+      "text": "Son histoire",
+      "href": "https://www.ville-armentieres.fr/son-histoire"
+    },
+    {
+      "text": "Le biscuit"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Les petits biscuits ronds appelés \"les Nieulles\" font partie intégrante de la fête traditionnelle à Armentières. Découvrez les origines de ces gâteaux qui chaque année sont jetés de l'hôtel de Ville...</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>L'origine du biscuit</h2>\n<p><span><span>Aussi orthographié « nieule », la nieulle est à l’origine une sorte d’oublie. L’oublie est un biscuit rond, mince et léger cuit entre 2 plaques de fer, s’apparentant à une hostie. Les oublies font leur apparition au Moyen Âge et sont fabriquées <span>par les « oublayeurs » dont la corporation voit le jour en 1270. </span><span>Les oublayeurs</span><span> sont à peu de choses près les</span><span> ancêtres de nos pâtissiers.</span></span></span></p>\n<p><span><span><span>Contrairement à l’hostie utilisée lors des messes, l’oublie n’est pas consacrée. Elle est servie lors des repas, vendue par les oublayeurs à la sortie des églises ou jetée lors des fêtes civiles et religieuses. C’est un biscuit très populaire et apprécié.</span></span></span></p>\n<p><span><span>En 1938, lors de la renaissance de la fête des Nieulles, les biscuits ne sont plus fabriqués depuis longtemps et les autorités locales prévoient de les remplacer par des nic-nac. L’idée ne convainc pas les organisateurs de la fête. Les boulangers de la ville se réunissent alors afin de créer une pâtisserie locale et spéciale, dont la recette perdure encore aujourd’hui.</span></span><br/>\n </p>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"9c707ac8-12b2-4c2b-87d8-28ca86bf4a1f\" data-langcode=\"fr\"> <div class=\"display-standard image-gallery\">\n<h3 id=\"gallery-3842\">Fête des Nieulles - Le biscuit</h3>\n<div class=\"image-gallery__section\">\n<p>Cet album contient 2 éléments.</p>\n<div class=\"image-gallery__section__photos\"><div class=\"media-image\" data-mid=\"3841\">\n<img alt=\"Fête des Nieulles - 1978 - Monsieur Charle\" src=\"/sites/default/files/2023-05/3%20Fi%203386.jpg\" typeof=\"foaf:Image\"/>\n</div>\n<div class=\"media-image\" data-mid=\"3840\">\n<img alt=\"Fête des Nieulles - 2014 - Recette des nieulles\" src=\"/sites/default/files/2023-05/recette_nieulles.jpg\" typeof=\"foaf:Image\"/>\n</div>\n</div>\n</div>\n<button aria-describedby=\"gallery-3842\" class=\"btn btn-primary\" data-gallery-id=\"3842\" data-link-gallery=\"\">Découvrir l'album <i aria-hidden=\"true\" data-icon=\"arrow\"></i></button>\n</div>\n</div>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Les petits biscuits ronds appelés \"les Nieulles\" font partie intégrante de la fête traditionnelle à Armentières. Découvrez les origines de ces gâteaux qui chaque année sont jetés de l'hôtel de Ville...\nL'origine du biscuit\nAussi orthographié « nieule », la nieulle est à l’origine une sorte d’oublie. L’oublie est un biscuit rond, mince et léger cuit entre 2 plaques de fer, s’apparentant à une hostie. Les oublies font leur apparition au Moyen Âge et sont fabriquées\npar les « oublayeurs » dont la corporation voit le jour en 1270.\nLes oublayeurs\nsont à peu de choses près les\nancêtres de nos pâtissiers.\nContrairement à l’hostie utilisée lors des messes, l’oublie n’est pas consacrée. Elle est servie lors des repas, vendue par les oublayeurs à la sortie des églises ou jetée lors des fêtes civiles et religieuses. C’est un biscuit très populaire et apprécié.\nEn 1938, lors de la renaissance de la fête des Nieulles, les biscuits ne sont plus fabriqués depuis longtemps et les autorités locales prévoient de les remplacer par des nic-nac. L’idée ne convainc pas les organisateurs de la fête. Les boulangers de la ville se réunissent alors afin de créer une pâtisserie locale et spéciale, dont la recette perdure encore aujourd’hui.\nFête des Nieulles - Le biscuit\nCet album contient 2 éléments.\nDécouvrir l'album",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2023-05/3%20Fi%203386.jpg",
+      "alt": "Fête des Nieulles - 1978 - Monsieur Charle"
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2023-05/recette_nieulles.jpg",
+      "alt": "Fête des Nieulles - 2014 - Recette des nieulles"
+    }
+  ],
+  "internal_links": [],
+  "scraped_at": "2026-12-09T13:20:55"
+}
