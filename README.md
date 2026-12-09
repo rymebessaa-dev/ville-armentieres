@@ -44,6 +44,8 @@ Le site est accessible sur **https://ville-armentieres.ddev.site** — `ddev dru
 | Ajouter un module | `ddev composer require drupal/<module>` puis `ddev drush en <module>` puis `ddev drush cex -y` |
 | Vider les caches | `ddev drush cr` |
 | Vérifier le code | `ddev composer lint` |
+| Lancer les tests unitaires | `ddev composer test` |
+| Importer le contenu scrapé | `ddev drush migrate:import --tag=scraped` ([détails](docs/migration/contenu-scrape.md)) |
 | Sauvegarder / restaurer sa base locale | `ddev snapshot` / `ddev snapshot restore` |
 
 ## Structure
