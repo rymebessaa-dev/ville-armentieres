@@ -1,0 +1,45 @@
+name: Story
+description: Une fonctionnalité à développer (issue d'un épic de la roadmap)
+title: "[S?.?] "
+labels: ["story"]
+body:
+  - type: dropdown
+    id: lot
+    attributes:
+      label: Lot
+      options:
+        - L0 Cadrage
+        - L1 Socle
+        - L2 Modèle de contenu
+        - L3 Migration
+        - L4 Fonctionnalités
+        - L5 Back-office
+        - L6 Design system
+        - L7 Gabarits
+        - L8 Qualité
+        - L9 Mise en production
+    validations:
+      required: true
+  - type: textarea
+    id: story
+    attributes:
+      label: Story
+      value: |
+        **En tant que** …
+        **je veux** …
+        **afin de** …
+    validations:
+      required: true
+  - type: textarea
+    id: criteres
+    attributes:
+      label: Critères d'acceptation
+      value: |
+        - [ ] …
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes techniques
+      description: Modules, champs, dépendances avec d'autres stories…

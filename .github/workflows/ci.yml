@@ -1,0 +1,115 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [dev, staging, main]
+  push:
+    branches: [dev, staging, main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  PHP_VERSION: '8.4'
+
+jobs:
+  qualite:
+    name: Qualité du code
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ env.PHP_VERSION }}
+          extensions: gd, mbstring, intl, zip
+          tools: composer:v2
+          coverage: none
+
+      - name: Cache Composer
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/composer
+          key: composer-${{ runner.os }}-${{ hashFiles('composer.lock') }}
+          restore-keys: composer-${{ runner.os }}-
+
+      - name: Valider composer.json / composer.lock
+        run: composer validate --no-check-publish
+
+      - name: Installer les dépendances
+        run: composer install --no-interaction --no-progress --prefer-dist
+
+      - name: Audit de sécurité des dépendances
+        run: composer audit --abandoned=report
+
+      - name: PHPCS (Drupal + DrupalPractice)
+        run: vendor/bin/phpcs
+
+      - name: PHPStan
+        run: vendor/bin/phpstan analyse --no-progress --memory-limit=1G
+
+  installation:
+    name: Installation depuis la configuration
+    runs-on: ubuntu-latest
+    needs: qualite
+    services:
+      mariadb:
+        image: mariadb:11.4
+        env:
+          MARIADB_DATABASE: drupal
+          MARIADB_USER: drupal
+          MARIADB_PASSWORD: drupal
+          MARIADB_ROOT_PASSWORD: root
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="healthcheck.sh --connect --innodb_initialized"
+          --health-interval=10s --health-timeout=5s --health-retries=5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ env.PHP_VERSION }}
+          extensions: gd, pdo_mysql, mbstring, intl, zip
+          tools: composer:v2
+          coverage: none
+
+      - name: Cache Composer
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/composer
+          key: composer-${{ runner.os }}-${{ hashFiles('composer.lock') }}
+          restore-keys: composer-${{ runner.os }}-
+
+      - name: Installer les dépendances
+        run: composer install --no-interaction --no-progress --prefer-dist
+
+      - name: Installer Drupal depuis config/sync
+        env:
+          DRUPAL_HASH_SALT: ci-only-not-a-secret
+        run: |
+          mkdir -p private
+          vendor/bin/drush site:install --existing-config \
+            --db-url=mysql://drupal:drupal@127.0.0.1:3306/drupal -y
+
+      - name: Vérifier qu'il n'y a pas d'écart de configuration
+        run: |
+          drift=$(vendor/bin/drush config:status --format=list 2>/dev/null | tr -d '[:space:]')
+          if [ -n "$drift" ]; then
+            vendor/bin/drush config:status
+            exit 1
+          fi
+
+      - name: Vérifier que le site répond
+        run: |
+          php -S 127.0.0.1:8080 -t web web/.ht.router.php > /dev/null 2>&1 &
+          sleep 3
+          code=$(curl -s -o /dev/null -w '%{http_code}' http://localhost:8080/user/login)
+          echo "HTTP $code"
+          test "$code" = "200"

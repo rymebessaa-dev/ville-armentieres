@@ -1,0 +1,8 @@
+# Relecteurs par défaut des Pull Requests
+*                       @rymebessaa-dev
+
+# Fichiers sensibles : socle, CI, réglages
+/.github/               @rymebessaa-dev
+/.ddev/                 @rymebessaa-dev
+/web/sites/default/     @rymebessaa-dev
+/composer.json          @rymebessaa-dev
