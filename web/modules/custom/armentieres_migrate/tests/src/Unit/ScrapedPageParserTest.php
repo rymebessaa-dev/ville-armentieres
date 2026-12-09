@@ -181,6 +181,24 @@ final class ScrapedPageParserTest extends UnitTestCase {
   }
 
   /**
+   * Un fichier audio intégré devient un lien d'écoute.
+   */
+  public function testEmbeddedAudioBecomesLink(): void {
+    $result = $this->parser->parse(
+      '<div class="a-edito"><div class="embedded-entity"><div class="rte-item audio module">'
+      . '<div class="media-content-title"><i aria-hidden="true" data-icon="audio"></i><h3 id="audio_1">1st panel</h3></div>'
+      . '<div class="media-content-audio"><audio class="audio-player" controls="">'
+      . '<source src="https://www.ville-armentieres.fr/sites/default/files/panneau%201.mp3" type="audio/mpeg"/>'
+      . '</audio></div></div></div></div>'
+    );
+    $this->assertSame(
+      '<p><a href="/sites/default/files/panneau%201.mp3">Écouter : 1st panel</a></p>',
+      $result['components'][0]['text'],
+    );
+    $this->assertSame(['audio' => 1], $result['dropped']);
+  }
+
+  /**
    * Les éléments d'interface et les images sont écartés et comptabilisés.
    */
   public function testDroppedElementsAreCounted(): void {

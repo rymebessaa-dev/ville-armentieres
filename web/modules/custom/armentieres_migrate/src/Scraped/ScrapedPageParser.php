@@ -225,6 +225,15 @@ final class ScrapedPageParser {
       $href = htmlspecialchars($this->normalizeHref($video), ENT_QUOTES | ENT_HTML5, 'UTF-8');
       return '<p><a href="' . $href . '">Voir la vidéo</a></p>';
     }
+    // Fichier audio (podcast, audioguide) : lien d'écoute vers le fichier.
+    $audio = $element->querySelector('audio source[src], audio[src]');
+    if ($audio !== NULL) {
+      $this->drop('audio');
+      $title = $element->querySelector('h3, .media-content-title');
+      $label = 'Écouter' . ($title !== NULL ? ' : ' . $this->plainText($title) : '');
+      $href = htmlspecialchars($this->normalizeHref((string) $audio->getAttribute('src')), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+      return '<p><a href="' . $href . '">' . htmlspecialchars($label, ENT_NOQUOTES | ENT_HTML5, 'UTF-8') . '</a></p>';
+    }
     // Album photo (ouvert en JavaScript) : titre et nombre d'éléments, à
     // rebrancher sur la photothèque.
     $gallery = $element->querySelector('.image-gallery');

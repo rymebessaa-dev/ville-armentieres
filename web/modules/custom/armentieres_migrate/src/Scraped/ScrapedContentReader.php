@@ -75,10 +75,11 @@ final class ScrapedContentReader {
    */
   public static function exclusionReason(array $data): ?string {
     $html = (string) ($data['body_html'] ?? '');
-    // Le site actuel renvoie vers sa page de connexion pour un contenu non
-    // public (dépublié ou réservé) : rien à reprendre par le scraping.
+    // Le site actuel renvoie vers une page de connexion pour un contenu non
+    // public : pages de l'intranet des agents (redirection vers
+    // intranet.ville-armentieres.fr) ou contenus dépubliés.
     if (str_contains($html, 'js-form-item-pass')) {
-      return 'Contenu non public (page de connexion) : à vérifier dans la base D10.';
+      return 'Contenu non public (intranet ou contenu réservé) : hors site public.';
     }
     if (empty($data['breadcrumb'])) {
       return "Page d'accueil : reconstruite avec le design (E10).";
