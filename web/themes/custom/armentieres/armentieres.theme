@@ -1,0 +1,185 @@
+<?php
+
+/**
+ * @file
+ * Fonctions de prétraitement du thème Armentières.
+ */
+
+declare(strict_types=1);
+
+use Drupal\Core\Url;
+
+/**
+ * Informations pratiques affichées dans l'en-tête et le pied de page.
+ *
+ * Reprises du site actuel et de la maquette. À rendre administrables
+ * (épic Contribution) : en attendant, elles se modifient ici.
+ *
+ * @return array<string, mixed>
+ *   Téléphone, page de contact, lieux d'accueil, réseaux sociaux et liens
+ *   d'accompagnement de l'onglet Accessibilité.
+ */
+function _armentieres_site_info(): array {
+  return [
+    'phone' => '03 61 76 21 21',
+    'phone_href' => 'tel:+33361762121',
+    // Le formulaire de contact sera repris avec les démarches (E04).
+    'contact_url' => NULL,
+    'places' => [
+      [
+        'name' => 'Hôtel de ville',
+        'address' => ['4, place du Général de Gaulle', '59280 Armentières'],
+        'hours' => [],
+        'phone' => '03 61 76 21 21',
+        'phone_href' => 'tel:+33361762121',
+      ],
+      [
+        'name' => 'Cité sociale',
+        'address' => ['57, rue Paul Bert', '59280 Armentières'],
+        'hours' => [],
+        'phone' => '03 61 76 12 60',
+        'phone_href' => 'tel:+33361761260',
+      ],
+      [
+        'name' => 'Maison Debosque',
+        'address' => ['29, rue Jean Jaurès', '59280 Armentières'],
+        'hours' => [],
+        'phone' => '03 61 76 08 40',
+        'phone_href' => 'tel:+33361760840',
+      ],
+    ],
+    'social' => [
+      ['label' => 'Facebook de la Ville', 'short' => 'f', 'url' => 'https://www.facebook.com/armentieresofficiel/'],
+      ['label' => 'Instagram de la Ville', 'short' => 'ig', 'url' => 'https://www.instagram.com/armentieres_ville/'],
+      [
+        'label' => 'YouTube de la Ville',
+        'short' => 'yt',
+        'url' => 'https://www.youtube.com/channel/UCGJgdLKSs62rCZP9VLoGl2A',
+      ],
+      ['label' => 'X (Twitter) de la Ville', 'short' => 'X', 'url' => 'https://twitter.com/Armentieresvill/'],
+      [
+        'label' => 'LinkedIn de la Ville',
+        'short' => 'in',
+        'url' => 'https://www.linkedin.com/company/ville-d-armenti%C3%A8res',
+      ],
+    ],
+    'accessibility_links' => [
+      [
+        'title' => 'Personnes sourdes ou malentendantes',
+        'description' => 'Appeler la mairie via Acceo',
+        'url' => '/contacter-la-ville-avec-acceo',
+      ],
+      [
+        'title' => 'Santé et handicap',
+        'description' => 'Aides, CCAS, accompagnement',
+        'url' => '/le-service-sante-et-handicap',
+      ],
+      [
+        'title' => "Déclaration d'accessibilité",
+        'description' => 'Notre engagement RGAA',
+        'url' => '/laccessibilite',
+      ],
+    ],
+  ];
+}
+
+/**
+ * Implements hook_preprocess_page().
+ */
+function armentieres_preprocess_page(array &$variables): void {
+  $theme_path = '/' . \Drupal::service('extension.list.theme')->getPath('armentieres');
+  $variables['front_url'] = Url::fromRoute('<front>')->toString();
+  $variables['logo_url'] = $theme_path . '/logo.svg';
+  $variables['logo_light_url'] = $theme_path . '/logo-blanc.svg';
+  $variables['site_info'] = _armentieres_site_info();
+}
+
+/**
+ * Implements hook_preprocess_paragraph__links().
+ *
+ * Prépare les liens du composant Liste de liens.
+ */
+function armentieres_preprocess_paragraph__links(array &$variables): void {
+  $links = [];
+  foreach ($variables['paragraph']->get('field_links') as $item) {
+    $url = $item->getUrl();
+    $links[] = [
+      'title' => (string) ($item->title ?: $url->toString()),
+      'url' => $url->toString(),
+      'external' => $url->isExternal(),
+    ];
+  }
+  $variables['links'] = $links;
+  $variables['list_title'] = (string) $variables['paragraph']->get('field_title')->value;
+}
+
+/**
+ * Implements hook_preprocess_menu__main().
+ *
+ * Simplifie l'arbre du menu principal pour le composant main-menu :
+ * deux niveaux, avec l'URL (ou NULL pour une rubrique sans page) et l'état
+ * actif de chaque entrée.
+ */
+function armentieres_preprocess_menu__main(array &$variables): void {
+  $info = _armentieres_site_info();
+  $variables['simple_items'] = _armentieres_simplify_menu($variables['items'] ?? [], 2);
+  $variables['front_url'] = Url::fromRoute('<front>')->toString();
+  $variables['accessibility'] = [
+    'phone' => $info['phone'],
+    'phone_href' => $info['phone_href'],
+    'links' => $info['accessibility_links'],
+  ];
+}
+
+/**
+ * Convertit des éléments de menu Drupal en tableau simple pour un composant.
+ *
+ * @param array $items
+ *   Les éléments de menu (variable « items » des gabarits menu).
+ * @param int $depth
+ *   Le nombre de niveaux à conserver.
+ *
+ * @return list<array{title: string, url: string|null, active: bool, children: array}>
+ *   Les éléments simplifiés.
+ */
+function _armentieres_simplify_menu(array $items, int $depth): array {
+  $simple = [];
+  foreach ($items as $item) {
+    $url = $item['url'] ?? NULL;
+    // Le composant affiche déjà son propre bouton Accueil.
+    if ($url instanceof Url && $url->isRouted() && $url->getRouteName() === '<front>') {
+      continue;
+    }
+    $href = NULL;
+    if ($url instanceof Url && !($url->isRouted() && $url->getRouteName() === '<nolink>')) {
+      $href = $url->toString();
+    }
+    $simple[] = [
+      'title' => (string) $item['title'],
+      'url' => $href,
+      'active' => !empty($item['in_active_trail']),
+      'children' => $depth > 1 ? _armentieres_simplify_menu($item['below'] ?? [], $depth - 1) : [],
+    ];
+  }
+  return $simple;
+}
+
+/**
+ * Implements hook_preprocess_block().
+ *
+ * Sur la page d'un contenu, le titre est affiché par le contenu lui-même
+ * (composant page-header, avec le chapô) : le bloc titre est masqué.
+ */
+function armentieres_preprocess_block(array &$variables): void {
+  if (($variables['plugin_id'] ?? '') === 'page_title_block'
+    && \Drupal::routeMatch()->getRouteName() === 'entity.node.canonical') {
+    $variables['hidden'] = TRUE;
+  }
+}
+
+/**
+ * Implements hook_preprocess_html().
+ */
+function armentieres_preprocess_html(array &$variables): void {
+  $variables['html_attributes']->setAttribute('lang', 'fr');
+}

@@ -1,0 +1,163 @@
+/**
+ * Bases : remise à zéro, typographie, liens, boutons, utilitaires.
+ * D'après la maquette d'accueil d'Ophélie Maramotti.
+ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: var(--sans);
+  color: var(--grafite);
+  background: var(--areia);
+  line-height: 1.55;
+  font-size: 1.0625rem;
+  -webkit-font-smoothing: antialiased;
+}
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+a {
+  color: inherit;
+}
+:focus-visible {
+  outline: 3px solid var(--terracota);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--titre);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+
+/* Conteneur centré */
+.wrap {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Masqué visuellement, lu par les lecteurs d'écran */
+.sr-only,
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.visually-hidden.focusable:focus {
+  position: static !important;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip: auto;
+}
+
+/* Liens d'évitement */
+.evitement a {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 100;
+  background: var(--grafite);
+  color: var(--areia);
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.evitement a:focus {
+  left: 16px;
+}
+
+/* Petit titre au-dessus d'un titre */
+.eyebrow {
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--terracota-fonce);
+}
+
+/* Lien avec flèche (« Voir tout… ») */
+.lien-fleche {
+  font-weight: 600;
+  font-size: .95rem;
+  color: var(--terracota-fonce);
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+.lien-fleche:hover {
+  color: var(--grafite);
+  text-decoration-thickness: 2.5px;
+}
+
+/* Boutons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 600 .95rem var(--sans);
+  padding: 12px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn svg {
+  flex: none;
+}
+.btn-terra {
+  background: var(--terracota);
+  color: #fff;
+}
+.btn-terra:hover {
+  background: var(--terracota-fonce);
+}
+.btn-ghost {
+  background: transparent;
+  border: 1.5px solid var(--areia-2);
+  color: var(--grafite);
+}
+.btn-ligne {
+  border: 1.5px solid var(--verde);
+  color: var(--verde);
+  background: transparent;
+}
+.btn-ligne:hover {
+  background: var(--verde);
+  color: var(--areia);
+}
+.btn-icone {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

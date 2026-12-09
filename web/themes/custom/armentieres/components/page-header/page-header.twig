@@ -1,0 +1,12 @@
+{#
+/**
+ * @file
+ * En-tête de page : titre et chapô.
+ */
+#}
+<header class="page-header colonne">
+  <h1>{{ title }}</h1>
+  {% if lead %}
+    <p class="chapo">{{ lead }}</p>
+  {% endif %}
+</header>

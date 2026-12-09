@@ -1,0 +1,34 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Menu principal
+status: stable
+description: "Onglets déroulants du menu principal, onglet Accessibilité et menu mobile (maquette : nav.principal)."
+libraryOverrides:
+  dependencies:
+    - core/drupal
+    - core/once
+props:
+  type: object
+  properties:
+    front_url:
+      type: string
+      title: "URL de l'accueil"
+    items:
+      type: array
+      title: Entrées du menu (deux niveaux)
+      items:
+        type: object
+        properties:
+          title:
+            type: string
+          url:
+            type: ['string', 'null']
+          active:
+            type: boolean
+          children:
+            type: array
+    accessibility:
+      type: object
+      title: "Paramètres de l'onglet Accessibilité"
+  required:
+    - front_url
+    - items

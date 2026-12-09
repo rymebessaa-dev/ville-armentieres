@@ -1,0 +1,59 @@
+{#
+/**
+ * @file
+ * Onglet Accessibilité (maquette : .onglet-access, #sm-access).
+ *
+ * Les réglages posent une classe sur <html> (contraste, lisible, espace,
+ * souligne, calme) ; leurs styles sont dans css/tokens.css.
+ */
+#}
+{% set reglages = [
+  {cle: 'contraste', titre: 'Contraste renforcé', aide: 'Couleurs plus foncées, texte plus net'},
+  {cle: 'lisible', titre: 'Police très lisible', aide: 'Pour les personnes malvoyantes ou dyslexiques'},
+  {cle: 'espace', titre: 'Texte plus espacé', aide: 'Lignes et mots plus écartés'},
+  {cle: 'souligne', titre: 'Souligner tous les liens', aide: 'Repérer facilement ce qui est cliquable'},
+  {cle: 'calme', titre: 'Arrêter les animations', aide: 'Une page plus calme'},
+] %}
+<button type="button" class="onglet onglet-access" aria-expanded="false" aria-controls="sm-access">
+  Accessibilité
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+</button>
+<div class="sous-menu large access" id="sm-access">
+  <div class="access-grille">
+    <div>
+      <p class="intro">Adapter l'affichage à vos besoins</p>
+      <div class="taille-menu" role="group" aria-label="Taille du texte">
+        <span>Taille du texte</span>
+        <button type="button" data-t="100" aria-pressed="true">A</button>
+        <button type="button" data-t="115" aria-pressed="false">A+</button>
+        <button type="button" data-t="130" aria-pressed="false">A++</button>
+      </div>
+      <ul class="reglages">
+        {% for reglage in reglages %}
+          <li>
+            <button type="button" class="reglage" role="switch" aria-checked="false" data-classe="{{ reglage.cle }}">
+              <span>{{ reglage.titre }}<small>{{ reglage.aide }}</small></span>
+              <span class="interrupteur" aria-hidden="true"></span>
+            </button>
+          </li>
+        {% endfor %}
+      </ul>
+      <button type="button" class="reinit">Revenir à l'affichage normal</button>
+    </div>
+    {% if links is not empty or phone %}
+      <div>
+        <p class="intro">Être accompagné</p>
+        {% if links is not empty %}
+          <ul>
+            {% for link in links %}
+              <li><a href="{{ link.url }}"><span>{{ link.title }}{% if link.description %}<small>{{ link.description }}</small>{% endif %}</span></a></li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+        {% if phone %}
+          <div class="pied"><a class="tel-access" href="{{ phone_href }}">Une question ? Appelez-nous au <strong>{{ phone }}</strong></a></div>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+</div>

@@ -1,0 +1,19 @@
+{#
+/**
+ * @file
+ * En-tête du site (maquette : header.site).
+ */
+#}
+<header class="site">
+  <div class="wrap header-in">
+    <a href="{{ front_url }}" class="marque" rel="home">
+      <img class="logo" src="{{ logo_url }}" alt="Armentières, retour à l'accueil" width="77" height="66">
+    </a>
+    {% block navigation %}{{ navigation }}{% endblock %}
+    <div class="actions">
+      <button class="btn btn-ghost btn-icone burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu" id="burger" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>

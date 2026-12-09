@@ -1,0 +1,10 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Texte
+status: experimental
+description: "Texte riche d'un contenu (composant Texte) : titres, paragraphes, listes, liens."
+props:
+  type: object
+  properties: {}
+slots:
+  content:
+    title: Texte riche

@@ -1,0 +1,19 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Barre utilitaire
+status: stable
+description: "Bandeau au-dessus de l'en-tête : téléphone de la mairie, contact, taille du texte."
+props:
+  type: object
+  properties:
+    phone:
+      type: string
+      title: Téléphone affiché
+    phone_href:
+      type: string
+      title: Lien tel:
+    contact_url:
+      type: ['string', 'null']
+      title: Lien « Nous contacter »
+  required:
+    - phone
+    - phone_href

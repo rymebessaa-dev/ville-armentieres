@@ -1,0 +1,15 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: En-tête de page
+status: experimental
+description: "Titre H1 et chapô d'une page. Pas encore de maquette de page intérieure : style déduit de l'accueil."
+props:
+  type: object
+  properties:
+    title:
+      type: string
+      title: Titre
+    lead:
+      type: ['string', 'null']
+      title: Chapô
+  required:
+    - title

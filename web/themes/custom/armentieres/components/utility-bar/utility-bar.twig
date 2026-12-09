@@ -1,0 +1,26 @@
+{#
+/**
+ * @file
+ * Barre utilitaire (maquette : .utilitaire).
+ *
+ * Les boutons de taille du texte sont synchronisés avec ceux de l'onglet
+ * Accessibilité (voir accessibility-panel.js).
+ */
+#}
+<div class="utilitaire">
+  <div class="wrap util-in">
+    <a class="tel-top" href="{{ phone_href }}">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+      <span class="sr-only">Téléphone de la mairie : </span>{{ phone }}
+    </a>
+    {% if contact_url %}
+      <a class="tel-top contact-top" href="{{ contact_url }}">Nous contacter</a>
+    {% endif %}
+    <div class="taille" role="group" aria-label="Taille du texte">
+      <span>Taille du texte</span>
+      <button type="button" data-t="100" aria-pressed="true">A</button>
+      <button type="button" data-t="115" aria-pressed="false" class="taille-plus">A+</button>
+      <button type="button" data-t="130" aria-pressed="false" class="taille-plus-plus">A++</button>
+    </div>
+  </div>
+</div>

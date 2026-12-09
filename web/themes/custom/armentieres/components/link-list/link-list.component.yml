@@ -1,0 +1,24 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Liste de liens
+status: experimental
+description: "Liste de liens vers d'autres pages (composant Liste de liens). Style des listes de l'agenda de l'accueil."
+props:
+  type: object
+  properties:
+    title:
+      type: ['string', 'null']
+      title: Titre de la liste
+    links:
+      type: array
+      title: Liens
+      items:
+        type: object
+        properties:
+          title:
+            type: string
+          url:
+            type: string
+          external:
+            type: boolean
+  required:
+    - links

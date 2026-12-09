@@ -1,0 +1,37 @@
+/* Liste de liens (lignes séparées par des filets, comme .evt-ligne de l'accueil) */
+.link-list {
+  margin: 40px 0;
+}
+.link-list__titre {
+  font-size: 1.3rem;
+  border-top: 2px solid var(--grafite);
+  padding-top: 14px;
+  margin-bottom: 8px;
+}
+.link-list ul {
+  list-style: none;
+}
+.link-list li {
+  border-bottom: 1px solid var(--areia-2);
+}
+.link-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  text-decoration: none;
+  font-weight: 600;
+}
+.link-list a svg {
+  flex: none;
+  color: var(--terracota);
+  transition: transform .15s;
+}
+.link-list a:hover span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.link-list a:hover svg {
+  transform: translateX(3px);
+}

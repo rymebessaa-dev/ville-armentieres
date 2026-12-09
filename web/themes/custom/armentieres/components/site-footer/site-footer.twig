@@ -1,0 +1,44 @@
+{#
+/**
+ * @file
+ * Pied de page (maquette : footer).
+ */
+#}
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-marque">
+        <a href="{{ front_url }}" class="marque" rel="home">
+          <img class="logo logo-pied" src="{{ logo_url }}" alt="Armentières, retour à l'accueil" width="98" height="84">
+        </a>
+        {% if social is not empty %}
+          <p>Nos réseaux sociaux</p>
+          <ul class="reseaux">
+            {% for reseau in social %}
+              <li><a href="{{ reseau.url }}" aria-label="{{ reseau.label }}">{{ reseau.short }}</a></li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+      </div>
+      {% for place in places %}
+        <div>
+          <h2>{{ place.name }}</h2>
+          <address>
+            {%- for line in place.address %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor -%}
+          </address>
+          {% if place.hours is not empty %}
+            <p class="horaires">
+              {%- for line in place.hours %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor -%}
+            </p>
+          {% endif %}
+          {% if place.phone %}
+            <a class="tel" href="{{ place.phone_href }}">{{ place.phone }}</a>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+    <div class="foot-bas">
+      {% block legal_menu %}{{ legal_menu }}{% endblock %}
+    </div>
+  </div>
+</footer>

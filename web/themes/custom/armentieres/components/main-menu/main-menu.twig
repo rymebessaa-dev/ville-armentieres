@@ -1,0 +1,51 @@
+{#
+/**
+ * @file
+ * Menu principal (maquette : nav.principal).
+ *
+ * Chaque entrée de premier niveau ouvre un sous-menu. Une rubrique qui a sa
+ * propre page (url) affiche en pied de sous-menu un lien vers cette page.
+ */
+#}
+<nav class="principal" id="menu" aria-label="Navigation principale">
+  <ul>
+    <li>
+      <a href="{{ front_url }}" class="onglet onglet-accueil" title="Accueil">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>
+        <span>Accueil</span>
+      </a>
+    </li>
+    {% for item in items %}
+      {% set id = 'sm-' ~ loop.index %}
+      <li>
+        {% if item.children is not empty %}
+          <button type="button" class="onglet{{ item.active ? ' actif' }}" aria-expanded="false" aria-controls="{{ id }}">
+            {{ item.title }}
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="sous-menu{{ item.children|length > 4 ? ' large' }}" id="{{ id }}">
+            <ul>
+              {% for child in item.children %}
+                <li>
+                  {% if child.url %}
+                    <a href="{{ child.url }}"{{ child.active ? ' aria-current="page"' }}><span>{{ child.title }}</span></a>
+                  {% else %}
+                    <span class="sans-lien">{{ child.title }}</span>
+                  {% endif %}
+                </li>
+              {% endfor %}
+            </ul>
+            {% if item.url %}
+              <div class="pied"><a href="{{ item.url }}" class="lien-fleche">Toute la rubrique {{ item.title }}</a></div>
+            {% endif %}
+          </div>
+        {% elseif item.url %}
+          <a href="{{ item.url }}" class="onglet{{ item.active ? ' actif' }}">{{ item.title }}</a>
+        {% endif %}
+      </li>
+    {% endfor %}
+    <li>
+      {{ include('armentieres:accessibility-panel', accessibility|default({}), with_context = false) }}
+    </li>
+  </ul>
+</nav>

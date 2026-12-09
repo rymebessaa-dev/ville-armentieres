@@ -1,0 +1,62 @@
+/**
+ * Variables du design (maquette d'Ophélie Maramotti, 09/12/2026).
+ * Modifier une couleur ici la change dans tout le site.
+ */
+:root {
+  --terracota: #B4552D;
+  --terracota-fonce: #97441F; /* textes fins sur fond clair (contraste AA) */
+  --areia: #F0EBE1;
+  --areia-2: #E7E0D2; /* séparateurs, fonds secondaires */
+  --verde: #3B4A3A;
+  --verde-2: #4C5E4A;
+  --grafite: #1C1E1A;
+  --blanc: #FFFDF9;
+  --texte-doux: #4A4D45;
+  --bordure-champ: #CFC6B4;
+  --peche: #F6E3D9;
+  --accent-clair: #E79A72;
+  /* Couleurs fonctionnelles (alertes), toujours avec une icône et un texte. */
+  --vigilance-jaune: #F2C14E;
+  --vigilance-orange: #E07B24;
+  --vigilance-rouge: #B3261E;
+  --alerte-fond: #FBEDE3;
+  --succes: #3E8A4F;
+  --radius: 3px;
+  --max: 1200px;
+  --texte-max: 46rem; /* largeur de lecture du contenu */
+  --titre: "Lexend", "Public Sans", system-ui, sans-serif;
+  --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ===== Modes d'affichage (onglet Accessibilité) ===== */
+html.contraste {
+  --verde: #1F2B1E;
+  --verde-2: #2A3829;
+  --terracota: #8E3814;
+  --terracota-fonce: #7A2E0F;
+  --texte-doux: #1C1E1A;
+  --areia-2: #8C8478;
+  --areia: #FBF8F2;
+}
+html.lisible body,
+html.lisible h1,
+html.lisible h2,
+html.lisible h3,
+html.lisible button,
+html.lisible input {
+  font-family: "Atkinson Hyperlegible", var(--sans) !important;
+}
+html.espace body {
+  line-height: 1.9;
+  letter-spacing: .04em;
+  word-spacing: .12em;
+}
+html.souligne a {
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+html.calme * {
+  transition: none !important;
+  animation: none !important;
+  scroll-behavior: auto !important;
+}

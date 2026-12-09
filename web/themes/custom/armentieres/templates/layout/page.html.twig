@@ -1,0 +1,37 @@
+{#
+/**
+ * @file
+ * Page : barre utilitaire, en-tête, contenu, pied de page.
+ *
+ * Variables ajoutées par armentieres_preprocess_page() : front_url, logo_url,
+ * logo_light_url, site_info.
+ */
+#}
+{{ include('armentieres:utility-bar', {
+  phone: site_info.phone,
+  phone_href: site_info.phone_href,
+  contact_url: site_info.contact_url,
+}, with_context = false) }}
+
+{% embed 'armentieres:site-header' with { front_url: front_url, logo_url: logo_url } %}
+  {% block navigation %}{{ page.primary_menu }}{% endblock %}
+{% endembed %}
+
+{% if page.highlighted %}
+  <div class="wrap messages-zone">{{ page.highlighted }}</div>
+{% endif %}
+
+<main id="contenu" class="page-contenu" tabindex="-1">
+  <div class="wrap">
+    {{ page.content }}
+  </div>
+</main>
+
+{% embed 'armentieres:site-footer' with {
+  front_url: front_url,
+  logo_url: logo_light_url,
+  places: site_info.places,
+  social: site_info.social,
+} %}
+  {% block legal_menu %}{{ page.footer }}{% endblock %}
+{% endembed %}

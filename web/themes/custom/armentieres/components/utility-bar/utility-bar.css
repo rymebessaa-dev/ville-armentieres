@@ -1,0 +1,62 @@
+/* Barre utilitaire (maquette : .utilitaire) */
+.utilitaire {
+  background: var(--areia);
+  border-bottom: 1px solid var(--areia-2);
+  font-size: .88rem;
+}
+.util-in {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 44px;
+  flex-wrap: wrap;
+}
+.util-in a.tel-top {
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  white-space: nowrap;
+}
+.taille {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.taille button {
+  font: 600 .9rem var(--sans);
+  min-width: 38px;
+  height: 32px;
+  border-radius: 6px;
+  border: 1.5px solid var(--bordure-champ);
+  background: var(--blanc);
+  cursor: pointer;
+  color: var(--grafite);
+}
+.taille button.taille-plus {
+  font-size: 1.05rem;
+}
+.taille button.taille-plus-plus {
+  font-size: 1.2rem;
+}
+.taille button:hover {
+  border-color: var(--verde);
+}
+.taille button[aria-pressed="true"] {
+  background: var(--verde);
+  border-color: var(--verde);
+  color: var(--areia);
+}
+
+@media (max-width: 600px) {
+  .util-in {
+    flex-wrap: nowrap;
+    gap: 12px;
+  }
+  .taille > span,
+  .util-in a.contact-top {
+    display: none;
+  }
+}

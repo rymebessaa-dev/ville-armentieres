@@ -1,0 +1,13 @@
+{#
+/**
+ * @file
+ * Encart contact : nom du service et coordonnées.
+ */
+#}
+<aside class="contact-card" aria-label="Contact : {{ title }}">
+  <p class="eyebrow">Contact</p>
+  <h2 class="contact-card__titre">{{ title }}</h2>
+  <div class="contact-card__texte texte">
+    {% block content %}{{ content }}{% endblock %}
+  </div>
+</aside>

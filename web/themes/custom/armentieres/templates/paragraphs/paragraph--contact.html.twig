@@ -1,0 +1,10 @@
+{#
+/**
+ * @file
+ * Composant Contact.
+ */
+#}
+{{ include('armentieres:contact-card', {
+  title: paragraph.field_title.value,
+  content: content.field_text,
+}, with_context = false) }}

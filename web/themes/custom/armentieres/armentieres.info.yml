@@ -1,0 +1,15 @@
+name: Armentières
+type: theme
+description: "Thème du site de la Ville d'Armentières, d'après la maquette d'Ophélie Maramotti."
+package: "Ville d'Armentières"
+core_version_requirement: ^11
+base theme: false
+logo: logo.svg
+libraries:
+  - armentieres/preferences
+  - armentieres/global
+regions:
+  primary_menu: 'Menu principal'
+  highlighted: 'Messages'
+  content: 'Contenu'
+  footer: 'Pied de page'

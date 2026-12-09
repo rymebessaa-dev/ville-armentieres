@@ -1,0 +1,16 @@
+/* En-tête de page (titre + chapô). Reprend le .section-head de l'accueil. */
+.page-header {
+  border-top: 2px solid var(--grafite);
+  padding-top: 18px;
+  margin-bottom: 36px;
+}
+.page-header h1 {
+  font-size: clamp(2rem, 4.2vw, 3rem);
+  font-weight: 600;
+}
+.page-header .chapo {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: var(--texte-doux);
+  margin-top: 16px;
+}

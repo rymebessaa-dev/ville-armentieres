@@ -1,0 +1,97 @@
+/* Pied de page (maquette : footer) */
+.site-footer {
+  background: var(--grafite);
+  color: #CFCBC0;
+  padding: 64px 0 28px;
+  font-size: .92rem;
+}
+.foot-top {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr;
+  gap: 32px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #34372F;
+}
+.site-footer h2 {
+  color: var(--areia);
+  font-family: var(--sans);
+  font-size: .95rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  margin-bottom: 10px;
+}
+.site-footer address {
+  font-style: normal;
+  line-height: 1.6;
+}
+.site-footer .horaires {
+  margin-top: 8px;
+}
+.site-footer .tel {
+  color: var(--areia);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 8px;
+}
+.logo-pied {
+  height: 84px;
+  width: auto;
+}
+.foot-marque p {
+  margin-top: 16px;
+  max-width: 22em;
+}
+.reseaux {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+.reseaux a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid #45493F;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  font-size: .72rem;
+  font-weight: 700;
+  color: var(--areia);
+}
+.reseaux a:hover {
+  background: var(--terracota);
+  border-color: var(--terracota);
+}
+.foot-bas {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 24px;
+  flex-wrap: wrap;
+  font-size: .82rem;
+}
+.foot-bas ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.foot-bas a {
+  text-decoration: none;
+}
+.foot-bas a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1180px) {
+  .foot-top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .foot-top {
+    grid-template-columns: 1fr;
+  }
+}

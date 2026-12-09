@@ -1,0 +1,15 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Encart contact
+status: experimental
+description: "Coordonnées d'un service (composant Contact). Style déduit des encarts de l'accueil."
+props:
+  type: object
+  properties:
+    title:
+      type: string
+      title: Nom du service ou du lieu
+  required:
+    - title
+slots:
+  content:
+    title: Coordonnées (texte riche)
