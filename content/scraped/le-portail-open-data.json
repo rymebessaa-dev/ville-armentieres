@@ -1,0 +1,39 @@
+{
+  "url": "https://www.ville-armentieres.fr/le-portail-open-data",
+  "slug": "le-portail-open-data",
+  "title": "Le portail open data | Ville d'Armentières",
+  "h1": "Le portail open data",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-10/opendata%20copy.jpg?itok=m9Z4MoQV",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Outils numériques",
+      "href": "https://www.ville-armentieres.fr/outils-numeriques"
+    },
+    {
+      "text": "Portails numériques",
+      "href": "https://www.ville-armentieres.fr/portails-numeriques"
+    },
+    {
+      "text": "Le portail open data"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p><span>Dans un souci de transparence et de modernisation de la vie publique, la Ville d’Armentières participe à l’ouverture des données publiques en mettant à disposition des jeux de données pour les ré-utilisateurs (citoyens, associations, entreprises, collectivités...) via la plateforme proposée par la MEL.</span></p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<p><span>Pour le moment, 9 jeux de données ont été publiés et marquent le début de la démarche... Mais la Ville a pour ambition d’alimenter et de mettre à jour progressivement le catalogue proposé.</span><br/>\n </p>\n<h2>Le portail open data de la MEL</h2>\n</div>\n<div class=\"call-to-action\">\n<a class=\"btn btn-primary\" href=\"https://opendata.lillemetropole.fr/page/home/\" target=\"_blank\" title=\"opendata.lillemetropole.fr - Nouvelle fenêtre\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\topendata.lillemetropole.fr\n\t\t\t\t\t\t\t</a>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Dans un souci de transparence et de modernisation de la vie publique, la Ville d’Armentières participe à l’ouverture des données publiques en mettant à disposition des jeux de données pour les ré-utilisateurs (citoyens, associations, entreprises, collectivités...) via la plateforme proposée par la MEL.\nPour le moment, 9 jeux de données ont été publiés et marquent le début de la démarche... Mais la Ville a pour ambition d’alimenter et de mettre à jour progressivement le catalogue proposé.\nLe portail open data de la MEL\nopendata.lillemetropole.fr",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://opendata.lillemetropole.fr/page/home/",
+      "text": "opendata.lillemetropole.fr"
+    }
+  ],
+  "scraped_at": "2026-12-09T12:22:55"
+}

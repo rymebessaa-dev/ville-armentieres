@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/le-club-de-loisirs-leo-lagrange",
+  "slug": "le-club-de-loisirs-leo-lagrange",
+  "title": "Le club de loisirs Léo-Lagrange | Ville d'Armentières",
+  "h1": "Le club de loisirs Léo-Lagrange",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/club%20l%C3%A9o.jpg?itok=bzjCDzu3",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "Transition numérique",
+      "href": "https://www.ville-armentieres.fr/transition-numerique"
+    },
+    {
+      "text": "Partenaires du territoire",
+      "href": "https://www.ville-armentieres.fr/partenaires-du-territoire"
+    },
+    {
+      "text": "Le club de loisirs Léo-Lagrange"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Situé rue des Chaffours, le club de loisirs Léo-Lagrange dispose d'un cyber espace, lieu d'initiation à la bureautique et de création de documents.</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2><span><span>Conditions d’accès </span></span></h2>\n<ul>\n<li><span>Participation financière demandée </span></li>\n<li><span>Tout public</span><br/>\n\t </li>\n</ul>\n<h2>Accès libre à du matériel informatique</h2>\n<ul>\n<li><span>Matériel informatique connecté à internet</span></li>\n<li><span>Imprimante</span></li>\n<li><span>Scanner</span><br/>\n\t </li>\n</ul>\n<h2>Médiation &amp; Ateliers informatiques</h2>\n<ul>\n<li><span>Initiations individuelles, la bureautique, l’internet sur réservation, inscription ou prise de rendez-vous</span></li>\n<li><span>Participation financière demandée </span></li>\n</ul>\n</div>\n<div class=\"highlight module shadow highlight__has-icon\"><h2 class=\"highlight__head text-icon mb-4\"><i aria-hidden=\"true\"><img alt=\"\" src=\"/sites/default/files/2022-10/icone_contact_35.svg\"/></i><span class=\"mb-0 highlight__head__text\">Contact</span></h2><div class=\"highlight__content\"><h3>Club de loisirs Léo-Lagrange</h3><p>82, rue des Chauffours<br/>\n59280 Armentières</p><p><strong>Horaires d'ouverture :</strong><br/>\nMardi, de 10h à 12h et de 13h30 à 19h<br/>\nMercredi, de 8h30 à 12h et de 13h30 à 19h<br/>\nJeudi, de 13h30 à 19h<br/>\nVendredi, de 8h30 à 12h et de 13h30 à 18h<br/>\nSamedi, de 8h30 à 12h<br/><em>Fermeture en période de grandes vacances</em></p><p>Téléphone : <a href=\"tel:03%2020%2077%2009%2040\">03 20 77 09 40</a><br/><span class=\"spamspan\"><span class=\"u\">cyber</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">clla<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (Contacter par mail)</span></span></p></div></div>\n</div>\n</div>\n</article>",
+  "body_text": "Situé rue des Chaffours, le club de loisirs Léo-Lagrange dispose d'un cyber espace, lieu d'initiation à la bureautique et de création de documents.\nConditions d’accès\nParticipation financière demandée\nTout public\nAccès libre à du matériel informatique\nMatériel informatique connecté à internet\nImprimante\nScanner\nMédiation & Ateliers informatiques\nInitiations individuelles, la bureautique, l’internet sur réservation, inscription ou prise de rendez-vous\nParticipation financière demandée\nContact\nClub de loisirs Léo-Lagrange\n82, rue des Chauffours\n59280 Armentières\nHoraires d'ouverture :\nMardi, de 10h à 12h et de 13h30 à 19h\nMercredi, de 8h30 à 12h et de 13h30 à 19h\nJeudi, de 13h30 à 19h\nVendredi, de 8h30 à 12h et de 13h30 à 18h\nSamedi, de 8h30 à 12h\nFermeture en période de grandes vacances\nTéléphone :\n03 20 77 09 40\ncyber\nclla\n[point]\nfr\n(Contacter par mail)",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2022-10/icone_contact_35.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "tel:03%2020%2077%2009%2040",
+      "text": "03 20 77 09 40"
+    }
+  ],
+  "scraped_at": "2026-12-09T12:25:10"
+}

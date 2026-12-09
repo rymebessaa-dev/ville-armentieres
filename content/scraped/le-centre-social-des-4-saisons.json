@@ -1,0 +1,56 @@
+{
+  "url": "https://www.ville-armentieres.fr/le-centre-social-des-4-saisons",
+  "slug": "le-centre-social-des-4-saisons",
+  "title": "Le Centre social des 4 saisons | Ville d'Armentières",
+  "h1": "Le Centre social des 4 saisons",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/4%20saisons.jpg?itok=Ed-G6x5X",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "Transition numérique",
+      "href": "https://www.ville-armentieres.fr/transition-numerique"
+    },
+    {
+      "text": "Partenaires du territoire",
+      "href": "https://www.ville-armentieres.fr/partenaires-du-territoire"
+    },
+    {
+      "text": "Le Centre social des 4 saisons"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Situé rue Joffre, le Centre social 'Les 4 saisons' met à disposition de son public un espace informatique numérique.</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>Conditions d’accès</h2>\n<ul>\n<li>Tout public</li>\n<li>Gratuit (certaines activités sont payantes – adhésion possible 10€ par famille/an 15€ pour les familles extérieures)<br/>\n\t </li>\n</ul>\n<h2>Accès libre à du matériel informatique</h2>\n<ul>\n<li>Matériel informatique connecté à internet</li>\n<li>Imprimante</li>\n<li>Scanner<br/>\n\t </li>\n</ul>\n<h2>Médiation &amp; ateliers</h2>\n<p>Les conseillers numériques de la Ville d’Armentières tiennent des permanences gratuites tous les jeudis après-midi, de 16h à 18h.</p>\n<p>Ils animent également des ateliers sur place – rendez-vous sur la <a href=\"/des-conseillers-numeriques-pour-vous-aider\" title=\"page des conseillers numériques\">page des conseillers numériques</a> pour consulter la <a href=\"/les-ateliers-collectifs\" title=\"liste des ateliers\">liste des ateliers</a> et les modalités d’inscription.</p>\n</div>\n<div class=\"highlight module shadow highlight__has-icon\"><h2 class=\"highlight__head text-icon mb-4\"><i aria-hidden=\"true\"><img alt=\"\" src=\"/sites/default/files/2022-10/icone_contact_34.svg\"/></i><span class=\"mb-0 highlight__head__text\">Contact</span></h2><div class=\"highlight__content\"><h3>Centre social 'Les 4 saisons'</h3><p>1, rue du Maréchal Joffre</p><p><strong>Horaires d'ouverture :</strong><br/>\nLe lundi, de 13h30 à18h30<br/>\nDu mardi au vendredi, de 9h à 12h30 et de 14h à 18h</p><p>Téléphone : <a href=\"tel:03%2020%2044%2036%2000\">03 20 44 36 00</a><br/><span class=\"spamspan\"><span class=\"u\">Emailcsl4s</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">nordnet<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (Contacter par mail)</span></span></p></div></div>\n</div>\n</div>\n</article>",
+  "body_text": "Situé rue Joffre, le Centre social 'Les 4 saisons' met à disposition de son public un espace informatique numérique.\nConditions d’accès\nTout public\nGratuit (certaines activités sont payantes – adhésion possible 10€ par famille/an 15€ pour les familles extérieures)\nAccès libre à du matériel informatique\nMatériel informatique connecté à internet\nImprimante\nScanner\nMédiation & ateliers\nLes conseillers numériques de la Ville d’Armentières tiennent des permanences gratuites tous les jeudis après-midi, de 16h à 18h.\nIls animent également des ateliers sur place – rendez-vous sur la\npage des conseillers numériques\npour consulter la\nliste des ateliers\net les modalités d’inscription.\nContact\nCentre social 'Les 4 saisons'\n1, rue du Maréchal Joffre\nHoraires d'ouverture :\nLe lundi, de 13h30 à18h30\nDu mardi au vendredi, de 9h à 12h30 et de 14h à 18h\nTéléphone :\n03 20 44 36 00\nEmailcsl4s\nnordnet\n[point]\nfr\n(Contacter par mail)",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2022-10/icone_contact_34.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/des-conseillers-numeriques-pour-vous-aider",
+      "text": "page des conseillers numériques"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-ateliers-collectifs",
+      "text": "liste des ateliers"
+    },
+    {
+      "href": "tel:03%2020%2044%2036%2000",
+      "text": "03 20 44 36 00"
+    }
+  ],
+  "scraped_at": "2026-12-09T12:24:47"
+}

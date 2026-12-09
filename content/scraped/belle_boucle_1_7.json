@@ -1,0 +1,47 @@
+{
+  "url": "https://www.ville-armentieres.fr/belle_boucle_1_7",
+  "slug": "belle_boucle_1_7",
+  "title": "Point d'intérêt n°7 : Parcours santé | Ville d'Armentières",
+  "h1": "Point d'intérêt n°7 : Parcours santé",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-06/bandeau_belle_boucle_6.jpg?itok=3F91G3BS",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "Patrimoine et tourisme",
+      "href": "https://www.ville-armentieres.fr/patrimoine-et-tourisme"
+    },
+    {
+      "text": "Balades urbaines",
+      "href": "https://www.ville-armentieres.fr/balades-urbaines"
+    },
+    {
+      "text": "La belle boucle #1",
+      "href": "https://www.ville-armentieres.fr/belle_boucle_1"
+    },
+    {
+      "text": "Point d'intérêt n°7 : Parcours santé"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2><span><span><span><span>Parcours santé</span></span></span></span></h2>\n<p>\n </p>\n</div>\n<div class=\"widget-default widget-crossreading slide-int module shadow\" data-slider-int=\"\">\n<h2 class=\"text-icon title mb-4\" data-slider-title=\"\">\n<i aria-hidden=\"true\" data-icon=\"pin-outlined\"></i>\n\t\t\t\tLa belle boucle #1\n\t\t\t</h2>\n<div class=\"slide-int-crossreading-container slide-int-default-container\">\n<button class=\"btn btn-primary\" data-skip-slider=\"\" tabindex=\"0\" type=\"button\">Cliquer pour passer La belle boucle #1</button>\n<div class=\"slide-int-content\">\n<ul class=\"slides row flex-nowrap list-unstyled\">\n<li class=\"slide-item card col-12 col-md-6 col-xl-5\"><div aria-label=\"\" class=\"card-body h-100\" role=\"img\" style=\"background-image:url('https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-06/La%20belle%20boucle%20%231.jpg?itok=UizfKZgp')\"><div class=\"slide-overlay\"><h3 class=\"slide-title\" data-dot=\"2\"><a class=\"stretched-link\" href=\"/belle_boucle_1_6\"><span>Point d'intérêt n°6 : Promenade du patrimoine</span></a></h3><div class=\"slide-lead\" data-dot=\"3\"><p></p></div></div></div></li><li class=\"slide-item card col-12 col-md-6 col-xl-5\"><div aria-label=\"\" class=\"card-body h-100\" role=\"img\" style=\"background-image:url('https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-06/La%20belle%20boucle%20%231.jpg?itok=UizfKZgp')\"><div class=\"slide-overlay\"><h3 class=\"slide-title\" data-dot=\"2\"><a class=\"stretched-link\" href=\"/belle_boucle_1_8\"><span>Point d'intérêt n°8 : Tronches de vie</span></a></h3><div class=\"slide-lead\" data-dot=\"3\"><p></p></div></div></div></li>\n</ul>\n<div class=\"slide-int-nav\">\n<button class=\"slide-int-prev btn btn-icon btn-primary\" data-icon=\"arrow\" tabindex=\"0\">\n<span class=\"sr-only\">Slide précédente</span>\n</button>\n<button class=\"slide-int-next btn btn-icon btn-primary\" data-icon=\"arrow\" tabindex=\"0\">\n<span class=\"sr-only\">Prochaine slide</span>\n</button>\n<div class=\"slide-int-dots\"></div>\n</div>\n</div>\n<p class=\"btn btn-primary\" data-end-slider=\"\" tabindex=\"-1\">Fin du carousel</p>\n</div>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Parcours santé\nLa belle boucle #1\nCliquer pour passer La belle boucle #1\nPoint d'intérêt n°6 : Promenade du patrimoine\nPoint d'intérêt n°8 : Tronches de vie\nSlide précédente\nProchaine slide\nFin du carousel",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/belle_boucle_1_6",
+      "text": "Point d'intérêt n°6 : Promenade du patrimoine"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/belle_boucle_1_8",
+      "text": "Point d'intérêt n°8 : Tronches de vie"
+    }
+  ],
+  "scraped_at": "2026-12-09T12:10:48"
+}

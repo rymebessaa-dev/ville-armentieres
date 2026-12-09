@@ -1,0 +1,52 @@
+{
+  "url": "https://www.ville-armentieres.fr/lagence-departementale-dinformation-sur-le-logement",
+  "slug": "lagence-departementale-dinformation-sur-le-logement",
+  "title": "L’agence départementale d’information sur le logement | Ville d'Armentières",
+  "h1": "L’agence départementale d’information sur le logement",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/adil.jpg?itok=bf0N5t2a",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Point Justice",
+      "href": "https://www.ville-armentieres.fr/point-justice-0"
+    },
+    {
+      "text": "Les intervenants",
+      "href": "https://www.ville-armentieres.fr/les-intervenants"
+    },
+    {
+      "text": "L’agence départementale d’information sur le logement"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Vous pouvez solliciter l'ADIL pour toutes questions relatives au logement.</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<p>Pour toutes les questions relatives au logement : augmentation de loyer, état des lieux, travaux à la charge du propriétaire et/ou du locataire, achat ou vente de biens immobiliers, logement indigne et insalubre, expulsion. …ainsi que les recours aux énergies renouvelables : solaire, géothermie, biomasse...</p>\n<h4>Vous souhaitez prendre un rendez-vous avec l'ADIL ?</h4>\n<p>Contactez le Point Justice d'Armentières. L’accès aux permanences se fait gratuitement et uniquement sur rendez-vous.</p>\n</div>\n<div class=\"highlight module shadow highlight__has-icon\"><h2 class=\"highlight__head text-icon mb-4\"><i aria-hidden=\"true\"><img alt=\"\" src=\"/sites/default/files/2022-10/icone_contact_23.svg\"/></i><span class=\"mb-0 highlight__head__text\">Contact</span></h2><div class=\"highlight__content\"><h3>Point Justice</h3><p><span>Maison Debosque</span><br/><span><span>29, rue Jean Jaurès</span></span><br/><span><span>59280 Armentières</span></span></p><p><strong><span><span>Horaires d'ouverture :</span></span></strong><br/>\nDu lundi au vendredi, de 8h30 à 12h et de 13h30 à 17h</p><p><a href=\"tel:03%2061%2076%2008%2052\"><span><span>03 61 76 08 52</span></span></a><br/><span><span><span class=\"spamspan\"><span class=\"u\">pointjustice</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">ville-armentieres<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (Contacter le service par e-mail)</span></span></span></span></p><ul></ul></div></div>\n<div class=\"gallery-links module shadow overflow\">\n<h2 class=\"text-icon\">\n<i aria-hidden=\"true\" data-icon=\"link\"></i>\n<span>Lien utile</span>\n</h2>\n<ul class=\"links__list\">\n<li class=\"links__list__item\">\n<a href=\"https://www.adilnord.fr/\" target=\"_blank\" title=\"Cliquez ici pour vous rendre sur le site internet de l'ADIL - Nouvelle fenêtre\">\n<span>Cliquez ici pour vous rendre sur le site internet de l'ADIL</span>\n<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Vous pouvez solliciter l'ADIL pour toutes questions relatives au logement.\nPour toutes les questions relatives au logement : augmentation de loyer, état des lieux, travaux à la charge du propriétaire et/ou du locataire, achat ou vente de biens immobiliers, logement indigne et insalubre, expulsion. …ainsi que les recours aux énergies renouvelables : solaire, géothermie, biomasse...\nVous souhaitez prendre un rendez-vous avec l'ADIL ?\nContactez le Point Justice d'Armentières. L’accès aux permanences se fait gratuitement et uniquement sur rendez-vous.\nContact\nPoint Justice\nMaison Debosque\n29, rue Jean Jaurès\n59280 Armentières\nHoraires d'ouverture :\nDu lundi au vendredi, de 8h30 à 12h et de 13h30 à 17h\n03 61 76 08 52\npointjustice\nville-armentieres\n[point]\nfr\n(Contacter le service par e-mail)\nLien utile\nCliquez ici pour vous rendre sur le site internet de l'ADIL",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2022-10/icone_contact_23.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "tel:03%2061%2076%2008%2052",
+      "text": "03 61 76 08 52"
+    },
+    {
+      "href": "https://www.adilnord.fr/",
+      "text": "Cliquez ici pour vous rendre sur le site internet de l'ADIL"
+    }
+  ],
+  "scraped_at": "2026-12-09T12:28:58"
+}
