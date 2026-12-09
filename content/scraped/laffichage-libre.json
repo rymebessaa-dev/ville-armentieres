@@ -1,0 +1,30 @@
+{
+  "url": "https://www.ville-armentieres.fr/laffichage-libre",
+  "slug": "laffichage-libre",
+  "title": "L'affichage libre | Ville d'Armentières",
+  "h1": "L'affichage libre",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2023-12/Beffroi%20%282%29.jpg?itok=kFP0xyHP",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Votre mairie",
+      "href": "https://www.ville-armentieres.fr/votre-mairie"
+    },
+    {
+      "text": "L'affichage libre"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Conformément à la loi en vigueur, la Ville met à disposition des citoyens des espaces d'affichage libre.</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<p>La Municipalité a installé 3 supports destinés à l’affichage d’opinion ainsi qu’à la publicité des manifestations associatives sans but lucratif. Ces surfaces (chaque panneau offre pratiquement 6 m²) contribuent à garantir la liberté d’expression et permettent aux associations de faire connaître leurs activités en toute légalité. Rappelons qu’il est en effet interdit d’afficher en dehors des espaces prévus à cet effet sous peine de sanctions.</p>\n<p><strong>Attention, la publicité commerciale est interdite sur ces supports.</strong></p>\n<p>\nVoici la liste et les adresses (ainsi que les coordonnées GPS) des panneaux disponibles sur la commune :</p>\n<h3>Panneau 1 (accès rue de Comines)</h3>\n<p>Parvis de la Gare<br/>\n50°40'52.0\"N 2°52'38.0\"E<br/>\n50.681115, 2.877207</p>\n<h3>Panneau 2 (accès rue des Résistants)</h3>\n<p>Entrée secondaire des Près du Hem<br/>\n50°41'40.5\"N 2°51'51.7\"E<br/>\n50.694578, 2.864365</p>\n<h3>Panneau 3 (accès rue Sadi Carnot)</h3>\n<p>Salle Carnot<br/>\n50°41'09.6\"N 2°52'48.4\"E<br/>\n50.685993, 2.880103</p>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Conformément à la loi en vigueur, la Ville met à disposition des citoyens des espaces d'affichage libre.\nLa Municipalité a installé 3 supports destinés à l’affichage d’opinion ainsi qu’à la publicité des manifestations associatives sans but lucratif. Ces surfaces (chaque panneau offre pratiquement 6 m²) contribuent à garantir la liberté d’expression et permettent aux associations de faire connaître leurs activités en toute légalité. Rappelons qu’il est en effet interdit d’afficher en dehors des espaces prévus à cet effet sous peine de sanctions.\nAttention, la publicité commerciale est interdite sur ces supports.\nVoici la liste et les adresses (ainsi que les coordonnées GPS) des panneaux disponibles sur la commune :\nPanneau 1 (accès rue de Comines)\nParvis de la Gare\n50°40'52.0\"N 2°52'38.0\"E\n50.681115, 2.877207\nPanneau 2 (accès rue des Résistants)\nEntrée secondaire des Près du Hem\n50°41'40.5\"N 2°51'51.7\"E\n50.694578, 2.864365\nPanneau 3 (accès rue Sadi Carnot)\nSalle Carnot\n50°41'09.6\"N 2°52'48.4\"E\n50.685993, 2.880103",
+  "images": [],
+  "internal_links": [],
+  "scraped_at": "2026-12-09T14:44:46"
+}
