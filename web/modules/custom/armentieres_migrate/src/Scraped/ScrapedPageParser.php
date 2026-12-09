@@ -225,6 +225,19 @@ final class ScrapedPageParser {
       $href = htmlspecialchars($this->normalizeHref($video), ENT_QUOTES | ENT_HTML5, 'UTF-8');
       return '<p><a href="' . $href . '">Voir la vidéo</a></p>';
     }
+    // Album photo (ouvert en JavaScript) : titre et nombre d'éléments, à
+    // rebrancher sur la photothèque.
+    $gallery = $element->querySelector('.image-gallery');
+    if ($gallery !== NULL) {
+      $this->drop('gallery');
+      $title = $gallery->querySelector('h2, h3');
+      $count = $gallery->querySelector('.image-gallery__section > p');
+      $label = $title !== NULL ? $this->plainText($title) : 'sans titre';
+      if ($count !== NULL && preg_match('/(\d+)/', $this->plainText($count), $matches)) {
+        $label .= ' (' . $matches[1] . ' éléments)';
+      }
+      return '<p>Album photo : ' . htmlspecialchars($label, ENT_NOQUOTES | ENT_HTML5, 'UTF-8') . '</p>';
+    }
     // Vidéo chargée en JavaScript par le thème actuel : on garde son titre.
     if ($element->querySelector('.media-content-video, .video') !== NULL) {
       $this->drop('video');
@@ -234,8 +247,28 @@ final class ScrapedPageParser {
         : '';
     }
 
+    // Image : écartée (reprise en média), mais sa légende est du contenu
+    // (crédit, cote d'archive…).
     $this->drop('image');
-    return '';
+    return $this->caption($element);
+  }
+
+  /**
+   * Légende d'une image intégrée, en paragraphe italique.
+   */
+  private function caption(Element $element): string {
+    $caption = '';
+    $figcaption = $element->querySelector('figcaption');
+    if ($figcaption !== NULL) {
+      $caption = $this->plainText($figcaption);
+    }
+    if ($caption === '') {
+      $figure = $element->querySelector('figure[aria-label]');
+      $caption = $figure !== NULL ? trim((string) $figure->getAttribute('aria-label')) : '';
+    }
+    return $caption !== ''
+      ? '<p><em>' . htmlspecialchars($caption, ENT_NOQUOTES | ENT_HTML5, 'UTF-8') . '</em></p>'
+      : '';
   }
 
   /**

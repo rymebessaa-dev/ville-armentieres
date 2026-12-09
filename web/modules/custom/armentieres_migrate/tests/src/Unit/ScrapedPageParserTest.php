@@ -162,6 +162,25 @@ final class ScrapedPageParserTest extends UnitTestCase {
   }
 
   /**
+   * Image intégrée : légende conservée ; album photo : titre et taille.
+   */
+  public function testImageCaptionAndGallery(): void {
+    $result = $this->parser->parse(
+      '<div class="a-edito"><div class="embedded-entity" data-entity-type="media"><div class="rte-item image">'
+      . '<figure aria-label="Inauguration, Archives municipales, 3 Fi 11077" class="figure"><img src="a.jpg" alt=""/></figure>'
+      . '</div></div>'
+      . '<div class="embedded-entity"><div class="display-standard image-gallery"><h3>Conseil du 29 septembre</h3>'
+      . '<div class="image-gallery__section"><p>Cet album contient 58 éléments.</p>'
+      . '<div class="image-gallery__section__photos"><img src="b.jpg"/></div></div>'
+      . '<button class="btn" data-link-gallery="">Découvrir l\'album</button></div></div></div>'
+    );
+    $text = $result['components'][0]['text'];
+    $this->assertStringContainsString('<p><em>Inauguration, Archives municipales, 3 Fi 11077</em></p>', $text);
+    $this->assertStringContainsString('<p>Album photo : Conseil du 29 septembre (58 éléments)</p>', $text);
+    $this->assertSame(['image' => 1, 'gallery' => 1], $result['dropped']);
+  }
+
+  /**
    * Les éléments d'interface et les images sont écartés et comptabilisés.
    */
   public function testDroppedElementsAreCounted(): void {
