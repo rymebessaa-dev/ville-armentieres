@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+
+## Description: Installe le projet de zéro : dépendances + site depuis config/sync
+## Usage: setup
+## Example: "ddev setup"
+
+set -euo pipefail
+
+ddev start
+ddev composer install --no-interaction
+mkdir -p private
+ddev drush site:install --existing-config --account-name=admin --account-pass=admin -y
+ddev drush cache:rebuild
+echo
+echo "Site prêt : https://${DDEV_HOSTNAME:-ville-armentieres.ddev.site}"
+ddev drush user:login

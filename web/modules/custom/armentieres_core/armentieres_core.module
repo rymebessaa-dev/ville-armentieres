@@ -1,0 +1,11 @@
+<?php
+
+/**
+ * @file
+ * Fonctionnalités transverses du site de la Ville d'Armentières.
+ *
+ * Les nouveaux hooks sont à implémenter en attributs #[Hook] dans
+ * src/Hook/ (Drupal 11), ce fichier ne sert qu'au point d'entrée historique.
+ */
+
+declare(strict_types=1);

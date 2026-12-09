@@ -1,0 +1,5 @@
+name: 'Armentières — Core'
+type: module
+description: 'Fonctionnalités transverses du site de la Ville d''Armentières.'
+package: 'Ville d''Armentières'
+core_version_requirement: ^11
