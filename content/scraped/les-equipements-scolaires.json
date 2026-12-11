@@ -1,0 +1,60 @@
+{
+  "url": "https://www.ville-armentieres.fr/les-equipements-scolaires",
+  "slug": "les-equipements-scolaires",
+  "title": "Les équipements scolaires | Ville d'Armentières",
+  "h1": "Les équipements scolaires",
+  "meta_description": "De l’école maternelle à l’enseignement supérieur, le territoire armentiérois accueille de nombreuses écoles avec plus de 10 000 élèves de la maternelle à la terminale.",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/cartable.jpg?itok=l1Torjtt",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Famille",
+      "href": "https://www.ville-armentieres.fr/famille"
+    },
+    {
+      "text": "La vie à l'école",
+      "href": "https://www.ville-armentieres.fr/la-vie-lecole"
+    },
+    {
+      "text": "Les équipements scolaires"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p><span><span>De l’école maternelle à l’enseignement supérieur, le territoire armentiérois accueille de nombreuses écoles avec plus de 10 000 élèves de la maternelle à la terminale.</span></span></p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/DJI_0892%20copy.jpg?h=514522d5&amp;itok=UmQ8Lg8V\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les écoles primaires</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tListe des écoles primaires publiques et privées implantées à Armentières.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-ecoles-primaires\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/jean%20rostand.jpg?h=a2e48959&amp;itok=mBWGTQ3x\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les collèges</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tListe des collèges publics et privés implantés à Armentières.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-colleges\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/1C7A0599%20copy%202.jpg?h=573177d4&amp;itok=wl1EWgoq\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les lycées</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tListe des lycées publics et privés implantés à Armentières.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-lycees\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "De l’école maternelle à l’enseignement supérieur, le territoire armentiérois accueille de nombreuses écoles avec plus de 10 000 élèves de la maternelle à la terminale.\nLes écoles primaires\nListe des écoles primaires publiques et privées implantées à Armentières.\nLire la suite\nLes collèges\nListe des collèges publics et privés implantés à Armentières.\nLire la suite\nLes lycées\nListe des lycées publics et privés implantés à Armentières.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/DJI_0892%20copy.jpg?h=514522d5&itok=UmQ8Lg8V",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/jean%20rostand.jpg?h=a2e48959&itok=mBWGTQ3x",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/1C7A0599%20copy%202.jpg?h=573177d4&itok=wl1EWgoq",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/les-ecoles-primaires",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-colleges",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-lycees",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:26:05"
+}

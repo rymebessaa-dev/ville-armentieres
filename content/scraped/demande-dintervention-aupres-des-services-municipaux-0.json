@@ -1,0 +1,44 @@
+{
+  "url": "https://www.ville-armentieres.fr/demande-dintervention-aupres-des-services-municipaux-0",
+  "slug": "demande-dintervention-aupres-des-services-municipaux-0",
+  "title": "Demande d'intervention auprès des services municipaux | Ville d'Armentières",
+  "h1": "Demande d'intervention auprès des services municipaux",
+  "meta_description": "",
+  "og_image": "",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Liste des démarches",
+      "href": "https://www.ville-armentieres.fr/liste-des-demarches"
+    },
+    {
+      "text": "Demande d'intervention auprès des services municipaux"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div class=\"demarche-view\" id=\"block-demarche-full\">\n<div class=\"demarche\">\n<div class=\"demarche__box\">\n<div class=\"demarche__box--profil\">\n<span>Profils</span>\n<ul><li>Tout public</li></ul>\n</div>\n<div class=\"demarche__box--process-demat\">\n<span>Processus dématérialisé</span>\n<a class=\"btn btn-primary button--federation-rdv\" href=\"https://formulaires.mesdemarches.ville-armentieres.fr/demarches-signalement/signaler-probleme-voie-publique/?cancelurl=https%3A//mesdemarches.ville-armentieres.fr/\" target=\"_blank\" title=\"Demande d'intervention auprès des services municipaux - Nouvelle fenêtre\">Effectuer votre demande en ligne</a>\n</div>\n<div class=\"demarche__box--process-demarches\">\n<span>Type de processus</span>\n<ul><li>Processus dématérialisé</li></ul>\n</div>\n</div>\n</div>\n<h2>Description de la démarche</h2>\n<h3> </h3><h3>Demande d'intervention auprès des services municipaux</h3><p>Vous avez constaté un nid de poule sur la chaussée ? Un lampadaire public défaillant ? Ou encore un dépôt sauvage ? Prévenez les Services municipaux qui pourront intervenir dans les plus brefs délais.<br/>\n </p><h3>Service Proximité</h3><p>29, rue Jean Jaurès<br/>\n59280 Armentières</p><p>Horaires d'ouverture :<br/>\nDu lundi au vendredi, de 8h30 à 12h et de 13h30 à 17h</p><p>Téléphone : <a href=\"tel:03%2061%2076%2008%2040\">03 61 76 08 40</a><br/><span class=\"spamspan\"><span class=\"u\">proximite</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">ville-armentieres<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (Écrire au service Proximité)</span></span></p><p> </p>\n<h2>Liens</h2>\n<div class=\"gallery-links module shadow overflow\"><ul class=\"links__list\"><li class=\"links__list__item\"><a href=\"https://formulaires.mesdemarches.ville-armentieres.fr/demarches-signalement/signaler-probleme-voie-publique/?cancelurl=https%3A//mesdemarches.ville-armentieres.fr/\" target=\"_blank\" title=\"Effectuer votre demande en ligne - Nouvelle fenêtre\"><span>Effectuer votre demande en ligne</span><i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></li></ul></div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Profils\nTout public\nProcessus dématérialisé\nEffectuer votre demande en ligne\nType de processus\nProcessus dématérialisé\nDescription de la démarche\nDemande d'intervention auprès des services municipaux\nVous avez constaté un nid de poule sur la chaussée ? Un lampadaire public défaillant ? Ou encore un dépôt sauvage ? Prévenez les Services municipaux qui pourront intervenir dans les plus brefs délais.\nService Proximité\n29, rue Jean Jaurès\n59280 Armentières\nHoraires d'ouverture :\nDu lundi au vendredi, de 8h30 à 12h et de 13h30 à 17h\nTéléphone :\n03 61 76 08 40\nproximite\nville-armentieres\n[point]\nfr\n(Écrire au service Proximité)\nLiens\nEffectuer votre demande en ligne",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://formulaires.mesdemarches.ville-armentieres.fr/demarches-signalement/signaler-probleme-voie-publique/?cancelurl=https%3A//mesdemarches.ville-armentieres.fr/",
+      "text": "Effectuer votre demande en ligne"
+    },
+    {
+      "href": "tel:03%2061%2076%2008%2040",
+      "text": "03 61 76 08 40"
+    },
+    {
+      "href": "https://formulaires.mesdemarches.ville-armentieres.fr/demarches-signalement/signaler-probleme-voie-publique/?cancelurl=https%3A//mesdemarches.ville-armentieres.fr/",
+      "text": "Effectuer votre demande en ligne"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:49:31"
+}

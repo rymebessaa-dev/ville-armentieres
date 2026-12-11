@@ -1,0 +1,40 @@
+{
+  "url": "https://www.ville-armentieres.fr/passeport",
+  "slug": "passeport",
+  "title": "Passeport | Ville d'Armentières",
+  "h1": "Passeport",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-07/IMG_6761.JPG?itok=0HI5P4u0",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Les démarches - État-civil",
+      "href": "https://www.ville-armentieres.fr/les-demarches-etat-civil"
+    },
+    {
+      "text": "Passeport"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div class=\"demarche-view\" id=\"block-demarche-full\">\n<div class=\"demarche\">\n<div class=\"demarche__box\">\n<div class=\"demarche__box--category\">\n<span>Catégories</span>\n<ul><li>État-civil</li></ul>\n</div>\n<div class=\"demarche__box--profil\">\n<span>Profils</span>\n<ul><li>Citoyen</li></ul>\n</div>\n<div class=\"demarche__box--process-location\">\n<span class=\"demarche__box--process-location\">Emplacement</span>\n<p>Le lieu de la demande ne dépend pas du domicile : vous pouvez vous rendre <strong>dans n'importe quelle mairie</strong>, à condition qu'elle soit équipée d'une station d'enregistrement.</p>\n</div>\n</div>\n</div>\n<h2>Description de la démarche</h2>\n<h3> </h3><h3>Passeport</h3><p>Pour enregistrer une demande de passeport biométrique, il faut se rendre dans une mairie équipée d’un dispositif de recueil avec les justificatifs nécessaires. Les documents dépendent de la situation : majeur ou mineur, première demande ou renouvellement.... Dans tous les cas, il faut fournir une photo, un justificatif de domicile et un timbre fiscal. Les délais de fabrication par la préfecture dépendent du lieu et de la période. Les délais pour obtenir un rendez-vous en mairie pour l’enregistrement de la demande sont variables d’une mairie équipée de dispositifs de recueils à l’autre et atteignent environ 10 jours en mairie d’Armentières.</p><p>En France, il coûte 86 € pour un majeur, 42 euros pour un mineur de 15 ans à la veille des 18 ans, 17 euros pour un mineur de moins de 15 ans.<br/>\nLe passeport est valable 10 ans pour les majeurs et 5 ans car l’usager était mineur au moment de la demande.</p><p> </p><h3>Service Population et Réglementation</h3><p>Rez-de-chaussée de l'Hôtel de Ville<br/>\n4, Place du général de Gaulle<br/>\n59280 Armentières</p><p><strong>Horaires d'ouverture :</strong><br/>\nDu mardi au vendredi, de 8h30 à 12h et de 13h30 à 18h<br/>\nLe samedi, de 8h30 à 12h</p><p>Téléphone : <a href=\"tel:+33361762121\">03 61 76 21 21</a><br/><span class=\"spamspan\"><span class=\"u\">etatcivil</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">ville-armentieres<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (Contacter le service par e-mail)</span></span></p><p> </p>\n<h2>Liens</h2>\n<div class=\"gallery-links module shadow overflow\"><ul class=\"links__list\"><li class=\"links__list__item\"><a href=\"https://formulaires.mesdemarches.ville-armentieres.fr/etat-civil/rendez_vous_cni-passeport/?cancelurl=https%3A//mesdemarches.ville-armentieres.fr/\" target=\"_blank\" title=\"Lien pour rendez-vous pour un passeport ou pièce d'identité - Nouvelle fenêtre\"><span>Lien pour rendez-vous pour un passeport ou pièce d'identité</span><i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></li></ul></div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Catégories\nÉtat-civil\nProfils\nCitoyen\nEmplacement\nLe lieu de la demande ne dépend pas du domicile : vous pouvez vous rendre\ndans n'importe quelle mairie\n, à condition qu'elle soit équipée d'une station d'enregistrement.\nDescription de la démarche\nPasseport\nPour enregistrer une demande de passeport biométrique, il faut se rendre dans une mairie équipée d’un dispositif de recueil avec les justificatifs nécessaires. Les documents dépendent de la situation : majeur ou mineur, première demande ou renouvellement.... Dans tous les cas, il faut fournir une photo, un justificatif de domicile et un timbre fiscal. Les délais de fabrication par la préfecture dépendent du lieu et de la période. Les délais pour obtenir un rendez-vous en mairie pour l’enregistrement de la demande sont variables d’une mairie équipée de dispositifs de recueils à l’autre et atteignent environ 10 jours en mairie d’Armentières.\nEn France, il coûte 86 € pour un majeur, 42 euros pour un mineur de 15 ans à la veille des 18 ans, 17 euros pour un mineur de moins de 15 ans.\nLe passeport est valable 10 ans pour les majeurs et 5 ans car l’usager était mineur au moment de la demande.\nService Population et Réglementation\nRez-de-chaussée de l'Hôtel de Ville\n4, Place du général de Gaulle\n59280 Armentières\nHoraires d'ouverture :\nDu mardi au vendredi, de 8h30 à 12h et de 13h30 à 18h\nLe samedi, de 8h30 à 12h\nTéléphone :\n03 61 76 21 21\netatcivil\nville-armentieres\n[point]\nfr\n(Contacter le service par e-mail)\nLiens\nLien pour rendez-vous pour un passeport ou pièce d'identité",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "tel:+33361762121",
+      "text": "03 61 76 21 21"
+    },
+    {
+      "href": "https://formulaires.mesdemarches.ville-armentieres.fr/etat-civil/rendez_vous_cni-passeport/?cancelurl=https%3A//mesdemarches.ville-armentieres.fr/",
+      "text": "Lien pour rendez-vous pour un passeport ou pièce d'identité"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:48:30"
+}

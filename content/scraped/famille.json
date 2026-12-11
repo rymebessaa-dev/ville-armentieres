@@ -1,0 +1,76 @@
+{
+  "url": "https://www.ville-armentieres.fr/famille",
+  "slug": "famille",
+  "title": "Famille | Ville d'Armentières",
+  "h1": "Famille",
+  "meta_description": "Crèches, écoles, centres aérés, restauration collective... Cette rubrique est dédiée aux démarches familiales.",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-07/123A8779.jpg?itok=hP52iCZa",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Famille"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Crèches, écoles, centres aérés, restauration collective... Cette rubrique est dédiée aux démarches familiales.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/DSC_4828%20copy.jpg?h=62c27c7e&amp;itok=N1t0vMN4\"/>\n<div class=\"teaser__content__part\">\n<h2>Le guichet unique</h2>\n<p data-dot=\"3\"> Pour faciliter la réalisation des démarches administratives des familles, la Ville a ouvert en 2011 un Guichet unique, permettant de centraliser en un lieu unique l'ensemble de leurs demandes. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/le-guichet-unique-0\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-07/1c7a6962.jpg?h=cc7c6036&amp;itok=7ujG7JX2\"/>\n<div class=\"teaser__content__part\">\n<h2>Service petite enfance</h2>\n<p data-dot=\"3\"> Parfois, chercher une solution de garde pour son enfant peut ressembler à un véritable parcours du combattant. Vous êtes parents d’un jeune enfant (0-3 ans), futurs parents ou futures familles... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/service-petite-enfance\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A2460.jpg?h=e5aec6c8&amp;itok=3BFOZlj1\"/>\n<div class=\"teaser__content__part\">\n<h2>L'enfance</h2>\n<p data-dot=\"3\"> La Ville emploie des animateurs assurant la garde des enfants lors des temps de garderies, de repas, de petites et grandes vacances. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/lenfance\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-03/1c7a9425.jpg?h=0ed842e3&amp;itok=GxMm70NJ\"/>\n<div class=\"teaser__content__part\">\n<h2>Être jeune à Armentières</h2>\n<p data-dot=\"3\"> Pas question pour les jeunes Armentiérois(es) de s'ennuyer ! Les animateurs du Service jeunesse leur réservent des activités sur-mesure. Le Service Jeunesse est à destination de tous les jeunes dès 11... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/etre-jeune-armentieres\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/IMG_9466.JPG?h=baf94284&amp;itok=Xx-YtaYr\"/>\n<div class=\"teaser__content__part\">\n<h2>La vie à l'école</h2>\n<p data-dot=\"3\"> Inscriptions à l'école, projet éducatif, accompagnement personnalisé... Découvrez dans cette rubrique la politique de la Ville en matière d'éducation. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/la-vie-lecole\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_5979%20copy.jpg?h=57dd25d7&amp;itok=ra-5vTqi\"/>\n<div class=\"teaser__content__part\">\n<h2>La restauration municipale</h2>\n<p data-dot=\"3\"> Pour nos enfants ou nos seniors, les agents de la restauration collective préparent des milliers de repas chaque jour. Ce service regroupe également les agents d'entretien des lieux publics et... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/la-restauration-municipale-0\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Crèches, écoles, centres aérés, restauration collective... Cette rubrique est dédiée aux démarches familiales.\nLe guichet unique\nPour faciliter la réalisation des démarches administratives des familles, la Ville a ouvert en 2011 un Guichet unique, permettant de centraliser en un lieu unique l'ensemble de leurs demandes.\nLire la suite\nService petite enfance\nParfois, chercher une solution de garde pour son enfant peut ressembler à un véritable parcours du combattant. Vous êtes parents d’un jeune enfant (0-3 ans), futurs parents ou futures familles...\nLire la suite\nL'enfance\nLa Ville emploie des animateurs assurant la garde des enfants lors des temps de garderies, de repas, de petites et grandes vacances.\nLire la suite\nÊtre jeune à Armentières\nPas question pour les jeunes Armentiérois(es) de s'ennuyer ! Les animateurs du Service jeunesse leur réservent des activités sur-mesure. Le Service Jeunesse est à destination de tous les jeunes dès 11...\nLire la suite\nLa vie à l'école\nInscriptions à l'école, projet éducatif, accompagnement personnalisé... Découvrez dans cette rubrique la politique de la Ville en matière d'éducation.\nLire la suite\nLa restauration municipale\nPour nos enfants ou nos seniors, les agents de la restauration collective préparent des milliers de repas chaque jour. Ce service regroupe également les agents d'entretien des lieux publics et...\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/DSC_4828%20copy.jpg?h=62c27c7e&itok=N1t0vMN4",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-07/1c7a6962.jpg?h=cc7c6036&itok=7ujG7JX2",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A2460.jpg?h=e5aec6c8&itok=3BFOZlj1",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-03/1c7a9425.jpg?h=0ed842e3&itok=GxMm70NJ",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/IMG_9466.JPG?h=baf94284&itok=Xx-YtaYr",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_5979%20copy.jpg?h=57dd25d7&itok=ra-5vTqi",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/le-guichet-unique-0",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/service-petite-enfance",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/lenfance",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/etre-jeune-armentieres",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-vie-lecole",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-restauration-municipale-0",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:19:59"
+}

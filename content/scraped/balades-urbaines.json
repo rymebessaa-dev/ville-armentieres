@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/balades-urbaines",
+  "slug": "balades-urbaines",
+  "title": "Balades urbaines | Ville d'Armentières",
+  "h1": "Balades urbaines",
+  "meta_description": "Historiques, culturelles, sportives... Plusieurs balades urbaines invitent le public à découvrir Armentières à pied ou à vélo !",
+  "og_image": "",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "Patrimoine et tourisme",
+      "href": "https://www.ville-armentieres.fr/patrimoine-et-tourisme"
+    },
+    {
+      "text": "Balades urbaines"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Historiques, culturelles, sportives... Plusieurs balades urbaines invitent le public à découvrir Armentières à pied ou à vélo !</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-01/3fi11076.jpg?h=eebc32c3&amp;itok=ji1weVx1\"/>\n<div class=\"teaser__content__part\">\n<h2>Destins de guerre 1939-1945</h2>\n<p data-dot=\"3\"> Destins de guerre vous propose un saut dans le passé pour découvrir les hommages et les initiatives des survivant(e)s pour ne jamais oublier les résistants d'Armentières : ceux décédés lors de la... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/destins-de-guerre-1939-1945\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-09/1c7a6480_large.jpg?h=ea95bb15&amp;itok=CI5gERyK\"/>\n<div class=\"teaser__content__part\">\n<h2>Le patrimoine sauvegardé d'Armentières</h2>\n<p data-dot=\"3\"> Piscine, filature, bibliothèque... tant d'édifices témoins de l'histoire locale et de la métamorphose de notre patrimoine. Découvrez 9 photographies avant-après de ces bâtiments. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/le-patrimoine-sauvegarde-darmentieres\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Historiques, culturelles, sportives... Plusieurs balades urbaines invitent le public à découvrir Armentières à pied ou à vélo !\nDestins de guerre 1939-1945\nDestins de guerre vous propose un saut dans le passé pour découvrir les hommages et les initiatives des survivant(e)s pour ne jamais oublier les résistants d'Armentières : ceux décédés lors de la...\nLire la suite\nLe patrimoine sauvegardé d'Armentières\nPiscine, filature, bibliothèque... tant d'édifices témoins de l'histoire locale et de la métamorphose de notre patrimoine. Découvrez 9 photographies avant-après de ces bâtiments.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-01/3fi11076.jpg?h=eebc32c3&itok=ji1weVx1",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-09/1c7a6480_large.jpg?h=ea95bb15&itok=CI5gERyK",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/destins-de-guerre-1939-1945",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-patrimoine-sauvegarde-darmentieres",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:38:55"
+}

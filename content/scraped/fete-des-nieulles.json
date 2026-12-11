@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/fete-des-nieulles",
+  "slug": "fete-des-nieulles",
+  "title": "Fête des Nieulles | Ville d'Armentières",
+  "h1": "Fête des Nieulles",
+  "meta_description": "",
+  "og_image": "",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Fête des Nieulles"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-10/fete_des_nieulles_2025_6.jpg?h=ea95bb15&amp;itok=QU67r-KU\"/>\n<div class=\"teaser__content__part\">\n<h2>Fête des Nieulles 2026</h2>\n<p data-dot=\"3\"> La fête des Nieulles 2026 aura lieu les 12 et 13 septembre. Retrouvez toutes les informations sur cet événement festif de l'année. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/fete-des-nieulles-2026\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/nieulles.jpg?h=c39451b8&amp;itok=3pENXXyG\"/>\n<div class=\"teaser__content__part\">\n<h2>Les éditions précédentes</h2>\n<p data-dot=\"3\"> Focus sur les dernières éditions des Nieulles. Retrouvez l'essentiel des événements et revivez en image les plus belles séquences qui ont marqué la fête. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/les-editions-precedentes\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/3_fi_10585.jpg?h=2b97a3b0&amp;itok=4orO6T6L\"/>\n<div class=\"teaser__content__part\">\n<h2>Son histoire</h2>\n<p data-dot=\"3\"> La fête des Nieulles est la plus ancienne et la plus typique des fêtes d'Armentières. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/son-histoire\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Fête des Nieulles 2026\nLa fête des Nieulles 2026 aura lieu les 12 et 13 septembre. Retrouvez toutes les informations sur cet événement festif de l'année.\nLire la suite\nLes éditions précédentes\nFocus sur les dernières éditions des Nieulles. Retrouvez l'essentiel des événements et revivez en image les plus belles séquences qui ont marqué la fête.\nLire la suite\nSon histoire\nLa fête des Nieulles est la plus ancienne et la plus typique des fêtes d'Armentières.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-10/fete_des_nieulles_2025_6.jpg?h=ea95bb15&itok=QU67r-KU",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/nieulles.jpg?h=c39451b8&itok=3pENXXyG",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/3_fi_10585.jpg?h=2b97a3b0&itok=4orO6T6L",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/fete-des-nieulles-2026",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-editions-precedentes",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/son-histoire",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:18:34"
+}

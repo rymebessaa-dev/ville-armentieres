@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/acces-informatique-et-internet",
+  "slug": "acces-informatique-et-internet",
+  "title": "Accès informatique et internet | Ville d'Armentières",
+  "h1": "Accès informatique et internet",
+  "meta_description": "Certains lieux publics disposent d'ordinateurs libres d'accès ainsi que d'une connexion wifi. ",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-10/Depositphotos_91267458_L%20copy.jpg?itok=MWxlBs6e",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Outils numériques",
+      "href": "https://www.ville-armentieres.fr/outils-numeriques"
+    },
+    {
+      "text": "Accès informatique et internet"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Certains lieux publics disposent d'ordinateurs libres d'accès ainsi que d'une connexion wifi. </p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/bij2.jpg?h=beb6a3f0&amp;itok=DQpCnulw\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Des ordinateurs en libre service</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe Bureau Information Jeunesse (BIJ) met à disposition du public, gratuitement, deux ordinateurs connectés à internet.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/des-ordinateurs-en-libre-service\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/mediatheque.jpg?h=10dd9dbe&amp;itok=Bnvj33Z8\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>L'accès au wifi de la Médiathèque</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLa Médiathèque l'Albatros met à disposition gratuitement et facilement un wifi pouvant être utilisé sur votre matériel personnel.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/lacces-au-wifi-de-la-mediatheque\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Certains lieux publics disposent d'ordinateurs libres d'accès ainsi que d'une connexion wifi.\nDes ordinateurs en libre service\nLe Bureau Information Jeunesse (BIJ) met à disposition du public, gratuitement, deux ordinateurs connectés à internet.\nLire la suite\nL'accès au wifi de la Médiathèque\nLa Médiathèque l'Albatros met à disposition gratuitement et facilement un wifi pouvant être utilisé sur votre matériel personnel.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/bij2.jpg?h=beb6a3f0&itok=DQpCnulw",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/mediatheque.jpg?h=10dd9dbe&itok=Bnvj33Z8",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/des-ordinateurs-en-libre-service",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/lacces-au-wifi-de-la-mediatheque",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:32:19"
+}

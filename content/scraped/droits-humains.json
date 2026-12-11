@@ -1,0 +1,44 @@
+{
+  "url": "https://www.ville-armentieres.fr/droits-humains",
+  "slug": "droits-humains",
+  "title": "Droits humains | Ville d'Armentières",
+  "h1": "Droits humains",
+  "meta_description": "Créé en 2020, le Service de la démocratie participative et des droits humains mène des actions d'information et de sensibilisation afin d'éveiller les consciences et de tendre vers une égalité entre les femmes et les hommes.",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2025-04/1c7a7598_copy.jpg?itok=ZsXU-GuN",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Droits humains"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Créé en 2020, le Service de la démocratie participative et des droits humains mène des actions d'information et de sensibilisation afin d'éveiller les consciences et de tendre vers une égalité entre les femmes et les hommes.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-04/1c7a7698_copy.jpg?h=9855f42d&amp;itok=x_zUiDzp\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Égalité Femmes - Hommes</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLa Ville d'Armentières est engagée dans une politique volontariste en faveur de l'égalité femmes - hommes, que ce soit dans la vie politique, professionnelle, sociale ou sportive. Cet engagement s'est...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/egalite-femmes-hommes-0\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-04/1c7a7598_copy.jpg?h=4d741114&amp;itok=KtcklWto\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Nos actions pour l'Égalité</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLa Ville d'Armentières s'illustre par un engagement fort en faveur de l'égalité, de la solidarité et du respect des droits fondamentaux. À travers des actions variées et concrètes, elle affirme sa...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/nos-actions-pour-legalite\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Créé en 2020, le Service de la démocratie participative et des droits humains mène des actions d'information et de sensibilisation afin d'éveiller les consciences et de tendre vers une égalité entre les femmes et les hommes.\nÉgalité Femmes - Hommes\nLa Ville d'Armentières est engagée dans une politique volontariste en faveur de l'égalité femmes - hommes, que ce soit dans la vie politique, professionnelle, sociale ou sportive. Cet engagement s'est...\nLire la suite\nNos actions pour l'Égalité\nLa Ville d'Armentières s'illustre par un engagement fort en faveur de l'égalité, de la solidarité et du respect des droits fondamentaux. À travers des actions variées et concrètes, elle affirme sa...\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-04/1c7a7698_copy.jpg?h=9855f42d&itok=x_zUiDzp",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-04/1c7a7598_copy.jpg?h=4d741114&itok=KtcklWto",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/egalite-femmes-hommes-0",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/nos-actions-pour-legalite",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:45:08"
+}

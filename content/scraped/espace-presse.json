@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/espace-presse",
+  "slug": "espace-presse",
+  "title": "Espace presse | Ville d'Armentières",
+  "h1": "Espace presse",
+  "meta_description": "",
+  "og_image": "",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Espace presse"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/img_0454.jpg?h=ab9969e4&amp;itok=fxBZHGVy\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Communiqués et dossiers de presse</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tRetrouvez et téléchargez ici les communiqués et dossiers de presse publiés par la Ville d'Armentières.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/communiques-et-dossiers-de-presse\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/20221021_145926.jpg?h=1ab555d0&amp;itok=Ubv90Af3\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Contact presse</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tVous souhaitez rencontrer le Maire, un(e) Élu(e), un technicien de la Ville concernant un sujet précis ? Nous vous expliquons comment faire. \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/contact-presse\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-03/Depositphotos_202666434_S.jpg?h=82f92a78&amp;itok=GECWW0ZR\"/>\n<div class=\"teaser__content__part\">\n<h2>Kits de communication</h2>\n<p data-dot=\"3\"> Affiches, flyers, photos de profil et bannières pour les réseaux sociaux... Retrouvez nos kits de communication accessibles et téléchargeables par nos partenaires.  </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/kits-de-communication\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Communiqués et dossiers de presse\nRetrouvez et téléchargez ici les communiqués et dossiers de presse publiés par la Ville d'Armentières.\nLire la suite\nContact presse\nVous souhaitez rencontrer le Maire, un(e) Élu(e), un technicien de la Ville concernant un sujet précis ? Nous vous expliquons comment faire.\nLire la suite\nKits de communication\nAffiches, flyers, photos de profil et bannières pour les réseaux sociaux... Retrouvez nos kits de communication accessibles et téléchargeables par nos partenaires.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/img_0454.jpg?h=ab9969e4&itok=fxBZHGVy",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/20221021_145926.jpg?h=1ab555d0&itok=Ubv90Af3",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-03/Depositphotos_202666434_S.jpg?h=82f92a78&itok=GECWW0ZR",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/communiques-et-dossiers-de-presse",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/contact-presse",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/kits-de-communication",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:33:28"
+}

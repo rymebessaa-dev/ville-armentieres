@@ -1,0 +1,132 @@
+{
+  "url": "https://www.ville-armentieres.fr/les-associations-sportives",
+  "slug": "les-associations-sportives",
+  "title": "Les associations sportives | Ville d'Armentières - Liste - Page 1",
+  "h1": "Les associations sportives",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-07/04.jpg?itok=6IWnI4qM",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Animée",
+      "href": "https://www.ville-armentieres.fr/animee"
+    },
+    {
+      "text": "Sport",
+      "href": "https://www.ville-armentieres.fr/sport-0"
+    },
+    {
+      "text": "Les associations sportives"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Parcourez la liste des associations sportives d'Armentières et choisissez votre discipline ! </p>\n</div>\n<div class=\"field field--name-field-attached-view field--type-viewfield field--label-visually_hidden\"><div class=\"field__label visually-hidden\">Vue attachée</div><div class=\"field__item field__item-label-hidden\"><div class=\"views-element-container\"><div class=\"view view-list view-directory-solr view-id-directory_solr view-display-id-list_directory_solr js-view-dom-id-5b0e84136cc72f44305ecf808e39552b02f72cdad317e4cbab6cb977de2c108c actualites row mr-0 ml-0\"><div class=\"view-filters col-lg-3 col-md-4 col-sm-12\"><form accept-charset=\"UTF-8\" action=\"/les-associations-sportives\" class=\"views-exposed-form bef-exposed-form\" data-bef-auto-submit=\"\" data-bef-auto-submit-delay=\"500\" data-bef-auto-submit-full-form=\"\" data-drupal-selector=\"views-exposed-form-directory-solr-list-directory-solr\" id=\"views-exposed-form-directory-solr-list-directory-solr\" method=\"get\"><div class=\"form-group js-form-item form__group js-form-type-search-api-autocomplete form__type-search-api-autocomplete js-form-item-search-api-fulltext form__item-search-api-fulltext\"><label for=\"edit-search-api-fulltext--2\">Moteur de recherche</label><div class=\"form__field\"><input class=\"form-autocomplete form-text form-control form-control-lg\" data-autocomplete-path=\"/search_api_autocomplete/directory_solr?display=list_directory_solr&amp;arguments%5B0%5D=654&amp;filter=search_api_fulltext\" data-bef-auto-submit-exclude=\"\" data-drupal-selector=\"edit-search-api-fulltext\" data-search-api-autocomplete-search=\"directory_solr\" id=\"edit-search-api-fulltext--2\" maxlength=\"128\" name=\"search_api_fulltext\" placeholder=\"Je recherche...\" title=\"Je recherche...\" type=\"text\" value=\"\"/></div></div><input class=\"button js-form-submit form-submit btn btn-primary submit\" data-bef-auto-submit-click=\"\" data-drupal-selector=\"edit-submit-directory-solr-2\" id=\"edit-submit-directory-solr--2\" type=\"submit\" value=\"Rechercher\"/><div class=\"did-you-mean\"></div><fieldset class=\"js-form-item form-item js-form-wrapper form-wrapper\" data-drupal-selector=\"edit-field-position-wrapper\" id=\"edit-field-position-wrapper--2\"><legend><span class=\"fieldset-legend\">Autour de moi</span></legend><div class=\"fieldset-wrapper\"><input class=\"distance-component-value form-control form-control-lg\" data-drupal-selector=\"edit-field-position-value\" name=\"field_position[value]\" type=\"hidden\" value=\"\"/><div class=\"form-group js-form-item form__group js-form-type-textfield form__type-textfield js-form-item-field-position-address form__item-field-position-address\"><label for=\"edit-field-position-address--2\">Adresse de départ</label><div class=\"form__field\"><input autocomplete=\"address-line1\" class=\"distance-component-address form-text form-control form-control-lg\" data-bef-auto-submit-exclude=\"\" data-drupal-selector=\"edit-field-position-address\" id=\"edit-field-position-address--2\" maxlength=\"128\" name=\"field_position[address]\" placeholder=\"Saisissez votre point de départ\" type=\"text\" value=\"\"/></div></div><p class=\"locate-line\"> Ou </p><button class=\"locate-me btn btn-primary icon-left\" type=\"button\">Me localiser</button><fieldset class=\"field-position-distance-from-wrapper fieldgroup form-composite js-form-item form-item js-form-wrapper form-wrapper\" data-drupal-selector=\"edit-field-position-distance-from\" id=\"edit-field-position-distance-from--2--wrapper\"><legend><span class=\"fieldset-legend\">Dans un rayon de</span></legend><div class=\"fieldset-wrapper\"><div id=\"edit-field-position-distance-from--2\"><div class=\"form-group js-form-item form__group js-form-type-radio form__type-radio js-form-item-field-position-distance-from form__item-field-position-distance-from\"><div class=\"form__field\"><input checked=\"checked\" class=\"field-position-distance-from-wrapper form-radio form-control form-control-lg\" data-drupal-selector=\"edit-field-position-distance-from-1-2\" id=\"edit-field-position-distance-from-1--2\" name=\"field_position[distance][from]\" type=\"radio\" value=\"1\"/></div><label class=\"option\" for=\"edit-field-position-distance-from-1--2\">1 km</label></div><div class=\"form-group js-form-item form__group js-form-type-radio form__type-radio js-form-item-field-position-distance-from form__item-field-position-distance-from\"><div class=\"form__field\"><input class=\"field-position-distance-from-wrapper form-radio form-control form-control-lg\" data-drupal-selector=\"edit-field-position-distance-from-2-2\" id=\"edit-field-position-distance-from-2--2\" name=\"field_position[distance][from]\" type=\"radio\" value=\"2\"/></div><label class=\"option\" for=\"edit-field-position-distance-from-2--2\">2 km</label></div><div class=\"form-group js-form-item form__group js-form-type-radio form__type-radio js-form-item-field-position-distance-from form__item-field-position-distance-from\"><div class=\"form__field\"><input class=\"field-position-distance-from-wrapper form-radio form-control form-control-lg\" data-drupal-selector=\"edit-field-position-distance-from-5-2\" id=\"edit-field-position-distance-from-5--2\" name=\"field_position[distance][from]\" type=\"radio\" value=\"5\"/></div><label class=\"option\" for=\"edit-field-position-distance-from-5--2\">5 km</label></div><div class=\"form-group js-form-item form__group js-form-type-radio form__type-radio js-form-item-field-position-distance-from form__item-field-position-distance-from\"><div class=\"form__field\"><input class=\"field-position-distance-from-wrapper form-radio form-control form-control-lg\" data-drupal-selector=\"edit-field-position-distance-from-10-2\" id=\"edit-field-position-distance-from-10--2\" name=\"field_position[distance][from]\" type=\"radio\" value=\"10\"/></div><label class=\"option\" for=\"edit-field-position-distance-from-10--2\">10 km</label></div></div></div></fieldset></div></fieldset></form></div><div class=\"view-header actualites__body col-lg-9 col-md-8 pl-md-5\"><div class=\"actualites__body__view__header\"><div aria-atomic=\"true\" aria-live=\"polite\">Résultat(s) 1 à 12 sur 41 résultats</div><div class=\"switch-toggle\"><p class=\"switch-toggle__text\">Afficher sous forme de :  </p><div class=\"switch-toggle__button\"><p class=\"switch-toggle__button--selected\">Liste</p><a class=\"switch-toggle__button--not-selected\" href=\"/les-associations-sportives?view_mode=map\">Carte</a></div></div></div><div class=\"view-content actualites__body__result\"><div class=\"views-row col-lg-4 col-md-6 col-sm-6 teaser--item_list\"><div class=\"annuaire teaser module shadow\"><div class=\"actus__content teaser__content\"><img alt=\"Modelisme\" height=\"300\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-07/IMG_0624.jpg?itok=Zw7P2GcS\" typeof=\"foaf:Image\" width=\"450\"/><div class=\"teaser__content__part\"><div class=\"tags\"><p class=\"tag\"><span aria-hidden=\"true\" class=\"tag__img\" style=\"background-image: url('/sites/default/files/2020-11/sport_0.svg')\"></span><span class=\"tag__name\">\n\t\tSports\n\t</span></p></div><h2><span>Alpha Bravo Model Club (ABMC)</span></h2><p data-dot=\"3\">\n\t\t\t\tClub d'aéromodélisme : avions, planeurs, hélicoptères, maquettes, drones...</p><a class=\"annuaire__link stretched-link\" href=\"/alpha-bravo-model-club-abmc\">Lire la suite\n\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></div></div></div></div><div class=\"views-row col-lg-4 col-md-6 col-sm-6 teaser--item_list\"><div class=\"annuaire teaser module shadow\"><div class=\"actus__content teaser__content\"><img alt=\"karaté\" height=\"300\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-08/karat%C3%A9.jpg?itok=NXfcGquz\" typeof=\"foaf:Image\" width=\"450\"/><div class=\"teaser__content__part\"><div class=\"tags\"><p class=\"tag\"><span aria-hidden=\"true\" class=\"tag__img\" style=\"background-image: url('/sites/default/files/2020-11/sport_0.svg')\"></span><span class=\"tag__name\">\n\t\tSports\n\t</span></p></div><h2><span>Arts Martiaux </span></h2><p data-dot=\"3\">\n\t\t\t\tL'Ecole des Arts Martiaux propose plusieurs sessions dont le Zenway, le baby karaté, le karaté Ados et le Krav Maga.</p><a class=\"annuaire__link stretched-link\" href=\"/arts-martiaux\">Lire la suite\n\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></div></div></div></div><div class=\"views-row col-lg-4 col-md-6 col-sm-6 teaser--item_list\"><div class=\"annuaire teaser module shadow\"><div class=\"actus__content teaser__content\"><img alt=\"Association AS Fight Club - Logo\" height=\"300\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2023-09/association_as_fight_club_-_logo.png?itok=RRsMF1aD\" typeof=\"foaf:Image\" width=\"533\"/><div class=\"teaser__content__part\"><div class=\"tags\"><p class=\"tag\"><span aria-hidden=\"true\" class=\"tag__img\" style=\"background-image: url('/sites/default/files/2020-11/sport_0.svg')\"></span><span class=\"tag__name\">\n\t\tSports\n\t</span></p></div><h2><span>AS Fight Club</span></h2><p data-dot=\"3\">\n\t\t\t\tEnseignement et pratique de la boxe pieds-poings Muay Thai, Kickboxing K1</p><a class=\"annuaire__link stretched-link\" href=\"/fight-club\">Lire la suite\n\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></div></div></div></div><div class=\"views-row col-lg-4 col-md-6 col-sm-6 teaser--item_list\"><div class=\"annuaire teaser module shadow\"><div class=\"actus__content teaser__content\"><img alt=\"\" height=\"300\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-09/13512123_530822717102662_8138053409111080904_n.jpg?itok=DSuY-lKj\" typeof=\"foaf:Image\" width=\"450\"/><div class=\"teaser__content__part\"><div class=\"tags\"><p class=\"tag\"><span aria-hidden=\"true\" class=\"tag__img\" style=\"background-image: url('/sites/default/files/2020-11/sport_0.svg')\"></span><span class=\"tag__name\">\n\t\tSports\n\t</span></p></div><h2><span>Association des petits pêcheurs armentiérois</span></h2><p data-dot=\"3\">\n\t\t\t\tL'association des petits pêcheurs armentiérois organise tout au long de l'année des challenges de mars à septembre. En plus, de ses concours, l'association organise plusieurs concours en américaine.</p><a class=\"annuaire__link stretched-link\" href=\"/association-des-petits-pecheurs-armentierois\">Lire la suite\n\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></div></div></div></div><div class=\"views-row col-lg-4 col-md-6 col-sm-6 teaser--item_list\"><div class=\"annuaire teaser module shadow\"><div class=\"actus__content teaser__content\"><img alt=\"Athlétisme Club Léo Lagrange Armentières\" height=\"300\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-07/Athl%C3%A9tisme%20Club%20L%C3%A9o%20Lagrange%20Armenti%C3%A8res_0.jpg?itok=SXLYDKB0\" typeof=\"foaf:Image\" width=\"450\"/><div class=\"teaser__content__part\"><div class=\"tags\"><p class=\"tag\"><span aria-hidden=\"true\" class=\"tag__img\" style=\"background-image: url('/sites/default/files/2020-11/sport_0.svg')\"></span><span class=\"tag__name\">\n\t\tSports\n\t</span></p></div><h2><span>Athlétisme Club Léo Lagrange </span></h2><p data-dot=\"3\">\n\t\t\t\tDécouverte des disciplines de l'Athlétisme : sprint, saut, relais, haies, course hors stade, demi-fond, lancers, perche ...</p><a class=\"annuaire__link stretched-link\" href=\"/athletisme-club-leo-lagrange\">Lire la suite\n\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></div></div></div></div><div class=\"views-row col-lg-4 col-md-6 col-sm-6 teaser--item_list\"><div class=\"annuaire teaser module shadow\"><div class=\"actus__content teaser__content\"><img alt=\"aviron\" height=\"300\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-08/aviron.jpg?itok=N1yzZF7x\" typeof=\"foaf:Image\" width=\"453\"/><div class=\"teaser__content__part\"><div class=\"tags\"><p class=\"tag\"><span aria-hidden=\"true\" class=\"tag__img\" style=\"background-image: url('/sites/default/files/2020-11/sport_0.svg')\"></span><span class=\"tag__name\">\n\t\tSports\n\t</span></p></div><h2><span>Aviron club Léo-Lagrange </span></h2><p data-dot=\"3\">\n\t\t\t\tAviron en loisirs ou en compétition.</p><a class=\"annuaire__link stretched-link\" href=\"/aviron-club-leo-lagrange\">Lire la suite\n\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></div></div></div></div><div class=\"views-row col-lg-4 col-md-6 col-sm-6 teaser--item_list\"><div class=\"annuaire teaser module shadow\"><div class=\"actus__content teaser__content\"><img alt=\"Entrainement de l'équipe féminine de SOA basket\" height=\"300\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-07/SOA_basket.jpg?itok=E6rMxUH4\" typeof=\"foaf:Image\" width=\"450\"/><div class=\"teaser__content__part\"><div class=\"tags\"><p class=\"tag\"><span aria-hidden=\"true\" class=\"tag__img\" style=\"background-image: url('/sites/default/files/2020-11/sport_0.svg')\"></span><span class=\"tag__name\">\n\t\tSports\n\t</span></p></div><h2><span>Basket Ball (Sports Ouvriers Armentiérois)</span></h2><p data-dot=\"3\">\n\t\t\t\tPratique du basket-ball en loisir et en compétition dans un esprit famillial.</p><a class=\"annuaire__link stretched-link\" href=\"/basket-ball-sports-ouvriers-armentierois\">Lire la suite\n\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></div></div></div></div><div class=\"views-row col-lg-4 col-md-6 col-sm-6 teaser--item_list\"><div class=\"annuaire teaser module shadow\"><div class=\"actus__content teaser__content\"><img alt=\"\" height=\"300\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2024-11/467497393_122136152768373566_2980453150132204425_n.jpg?itok=DLW-QryX\" typeof=\"foaf:Image\" width=\"820\"/><div class=\"teaser__content__part\"><div class=\"tags\"><p class=\"tag\"><span aria-hidden=\"true\" class=\"tag__img\" style=\"background-image: url('/sites/default/files/2020-11/sport_0.svg')\"></span><span class=\"tag__name\">\n\t\tSports\n\t</span></p></div><h2><span>BMX Perfecteam</span></h2><p data-dot=\"3\">\n\t\t\t\tBMX Perfecteam agit pour la promotion et le perfectionnement de la pratique du BMX race.</p><a class=\"annuaire__link stretched-link\" href=\"/bmx-perfecteam\">Lire la suite\n\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></div></div></div></div><div class=\"views-row col-lg-4 col-md-6 col-sm-6 teaser--item_list\"><div class=\"annuaire teaser module shadow\"><div class=\"actus__content teaser__content\"><img alt=\"Boxe française savate\" height=\"300\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-08/IMG_9839%20copy%202.jpg?itok=6LYeZkn5\" typeof=\"foaf:Image\" width=\"450\"/><div class=\"teaser__content__part\"><div class=\"tags\"><p class=\"tag\"><span aria-hidden=\"true\" class=\"tag__img\" style=\"background-image: url('/sites/default/files/2020-11/sport_0.svg')\"></span><span class=\"tag__name\">\n\t\tSports\n\t</span></p></div><h2><span>Boxe Française Savate Club Léo Lagrange </span></h2><p data-dot=\"3\">\n\t\t\t\tPratique de la Boxe Français Savate\r\nNouvelle activité : Savate Forme.</p><a class=\"annuaire__link stretched-link\" href=\"/boxe-francaise-savate-club-leo-lagrange\">Lire la suite\n\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></div></div></div></div><div class=\"views-row col-lg-4 col-md-6 col-sm-6 teaser--item_list\"><div class=\"annuaire teaser module shadow\"><div class=\"actus__content teaser__content\"><img alt=\"boxe\" height=\"300\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-08/IMG_1382%20copy.jpg?itok=Gp7H2-OW\" typeof=\"foaf:Image\" width=\"450\"/><div class=\"teaser__content__part\"><div class=\"tags\"><p class=\"tag\"><span aria-hidden=\"true\" class=\"tag__img\" style=\"background-image: url('/sites/default/files/2020-11/sport_0.svg')\"></span><span class=\"tag__name\">\n\t\tSports\n\t</span></p></div><h2><span>Boxing Club</span></h2><p data-dot=\"3\">\n\t\t\t\tL'association a pour objet l'enseignement de la boxe anglaise et de ses activités cardio boxe fitness associées de 6 à 70 ans.\r\n </p><a class=\"annuaire__link stretched-link\" href=\"/boxing-club\">Lire la suite\n\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></div></div></div></div><div class=\"views-row col-lg-4 col-md-6 col-sm-6 teaser--item_list\"><div class=\"annuaire teaser module shadow\"><div class=\"actus__content teaser__content\"><img alt=\"yoseikan budo\" height=\"300\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-08/yoseikan%20copy.jpg?itok=liRjNyhb\" typeof=\"foaf:Image\" width=\"450\"/><div class=\"teaser__content__part\"><div class=\"tags\"><p class=\"tag\"><span aria-hidden=\"true\" class=\"tag__img\" style=\"background-image: url('/sites/default/files/2020-11/sport_0.svg')\"></span><span class=\"tag__name\">\n\t\tSports\n\t</span></p></div><h2><span>Budo Kwai </span></h2><p data-dot=\"3\">\n\t\t\t\tL'association regroupe 4 disciplines. Le judo, l'aïkido, le self défense, le yoseikan budo\r\n </p><a class=\"annuaire__link stretched-link\" href=\"/budo-kwai\">Lire la suite\n\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></div></div></div></div><div class=\"views-row col-lg-4 col-md-6 col-sm-6 teaser--item_list\"><div class=\"annuaire teaser module shadow\"><div class=\"actus__content teaser__content\"><img alt=\"\" height=\"300\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-10/canoe.png?itok=1-vQaEXb\" typeof=\"foaf:Image\" width=\"400\"/><div class=\"teaser__content__part\"><div class=\"tags\"><p class=\"tag\"><span aria-hidden=\"true\" class=\"tag__img\" style=\"background-image: url('/sites/default/files/2020-11/sport_0.svg')\"></span><span class=\"tag__name\">\n\t\tSports\n\t</span></p></div><h2><span>Canoë kayak </span></h2><p data-dot=\"3\">\n\t\t\t\tPratique du canoë, du kayak et des sports de pagaie en eau calme, eau vive ou en mer.</p><a class=\"annuaire__link stretched-link\" href=\"/canoe-kayak\">Lire la suite\n\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i></a></div></div></div></div></div></div></div></div></div></div>\n</div>\n</article>",
+  "body_text": "Parcourez la liste des associations sportives d'Armentières et choisissez votre discipline !\nVue attachée\nMoteur de recherche\nAutour de moi\nAdresse de départ\nOu\nMe localiser\nDans un rayon de\n1 km\n2 km\n5 km\n10 km\nRésultat(s) 1 à 12 sur 41 résultats\nAfficher sous forme de :\nListe\nCarte\nSports\nAlpha Bravo Model Club (ABMC)\nClub d'aéromodélisme : avions, planeurs, hélicoptères, maquettes, drones...\nLire la suite\nSports\nArts Martiaux\nL'Ecole des Arts Martiaux propose plusieurs sessions dont le Zenway, le baby karaté, le karaté Ados et le Krav Maga.\nLire la suite\nSports\nAS Fight Club\nEnseignement et pratique de la boxe pieds-poings Muay Thai, Kickboxing K1\nLire la suite\nSports\nAssociation des petits pêcheurs armentiérois\nL'association des petits pêcheurs armentiérois organise tout au long de l'année des challenges de mars à septembre. En plus, de ses concours, l'association organise plusieurs concours en américaine.\nLire la suite\nSports\nAthlétisme Club Léo Lagrange\nDécouverte des disciplines de l'Athlétisme : sprint, saut, relais, haies, course hors stade, demi-fond, lancers, perche ...\nLire la suite\nSports\nAviron club Léo-Lagrange\nAviron en loisirs ou en compétition.\nLire la suite\nSports\nBasket Ball (Sports Ouvriers Armentiérois)\nPratique du basket-ball en loisir et en compétition dans un esprit famillial.\nLire la suite\nSports\nBMX Perfecteam\nBMX Perfecteam agit pour la promotion et le perfectionnement de la pratique du BMX race.\nLire la suite\nSports\nBoxe Française Savate Club Léo Lagrange\nPratique de la Boxe Français Savate\r\nNouvelle activité : Savate Forme.\nLire la suite\nSports\nBoxing Club\nL'association a pour objet l'enseignement de la boxe anglaise et de ses activités cardio boxe fitness associées de 6 à 70 ans.\nLire la suite\nSports\nBudo Kwai\nL'association regroupe 4 disciplines. Le judo, l'aïkido, le self défense, le yoseikan budo\nLire la suite\nSports\nCanoë kayak\nPratique du canoë, du kayak et des sports de pagaie en eau calme, eau vive ou en mer.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-07/IMG_0624.jpg?itok=Zw7P2GcS",
+      "alt": "Modelisme"
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-08/karat%C3%A9.jpg?itok=NXfcGquz",
+      "alt": "karaté"
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2023-09/association_as_fight_club_-_logo.png?itok=RRsMF1aD",
+      "alt": "Association AS Fight Club - Logo"
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-09/13512123_530822717102662_8138053409111080904_n.jpg?itok=DSuY-lKj",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-07/Athl%C3%A9tisme%20Club%20L%C3%A9o%20Lagrange%20Armenti%C3%A8res_0.jpg?itok=SXLYDKB0",
+      "alt": "Athlétisme Club Léo Lagrange Armentières"
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-08/aviron.jpg?itok=N1yzZF7x",
+      "alt": "aviron"
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-07/SOA_basket.jpg?itok=E6rMxUH4",
+      "alt": "Entrainement de l'équipe féminine de SOA basket"
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2024-11/467497393_122136152768373566_2980453150132204425_n.jpg?itok=DLW-QryX",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-08/IMG_9839%20copy%202.jpg?itok=6LYeZkn5",
+      "alt": "Boxe française savate"
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-08/IMG_1382%20copy.jpg?itok=Gp7H2-OW",
+      "alt": "boxe"
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-08/yoseikan%20copy.jpg?itok=liRjNyhb",
+      "alt": "yoseikan budo"
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser_directory/public/2022-10/canoe.png?itok=1-vQaEXb",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/les-associations-sportives?view_mode=map",
+      "text": "Carte"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/alpha-bravo-model-club-abmc",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/arts-martiaux",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/fight-club",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/association-des-petits-pecheurs-armentierois",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/athletisme-club-leo-lagrange",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/aviron-club-leo-lagrange",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/basket-ball-sports-ouvriers-armentierois",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/bmx-perfecteam",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/boxe-francaise-savate-club-leo-lagrange",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/boxing-club",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/budo-kwai",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/canoe-kayak",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:51:23"
+}

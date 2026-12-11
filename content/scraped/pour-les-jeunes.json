@@ -1,0 +1,56 @@
+{
+  "url": "https://www.ville-armentieres.fr/pour-les-jeunes",
+  "slug": "pour-les-jeunes",
+  "title": "Pour les jeunes | Ville d'Armentières",
+  "h1": "Pour les jeunes",
+  "meta_description": "Les jeunes ont besoin d'être informés et conseillés dans leurs projets. La Ville est à leurs côtés.",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/emploi%202.jpg?itok=kAYQd3Op",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Animée",
+      "href": "https://www.ville-armentieres.fr/animee"
+    },
+    {
+      "text": "Activités extra-scolaires",
+      "href": "https://www.ville-armentieres.fr/activites-extra-scolaires"
+    },
+    {
+      "text": "Pour les jeunes"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Les jeunes ont besoin d'être informés et conseillés dans leurs projets. La Ville est à leurs côtés.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-05/1c7a2243.jpg?h=9574101a&amp;itok=C2nauu8l\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les accueils de jeunes et de loisirs</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe Service jeunesse propose toute l’année un espace de vie, de rencontres, d'accompagnement, de loisirs et de découverte (sports, culture, spectacles, sorties) ouvert aux jeunes de 11 à 25 ans en...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-accueils-de-jeunes-et-de-loisirs\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-05/1c7a3848.jpg?h=046affe6&amp;itok=lpM2j32W\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le Bureau Information Jeunesse </span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe Bureau Information Jeunesse (BIJ) est un \"GPS\" qui permet d’informer et d'orienter les jeunes dans le labyrinthe des démarches (logement, études, emploi, santé, etc.). Il propose un accompagnement...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-bureau-information-jeunesse\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-05/1c7a1510.jpg?h=9855f42d&amp;itok=w5imnxuX\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le service jeunesse</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tDécouvrez en photos les membres composant le Service jeunesse de la Ville. \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-service-jeunesse\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Les jeunes ont besoin d'être informés et conseillés dans leurs projets. La Ville est à leurs côtés.\nLes accueils de jeunes et de loisirs\nLe Service jeunesse propose toute l’année un espace de vie, de rencontres, d'accompagnement, de loisirs et de découverte (sports, culture, spectacles, sorties) ouvert aux jeunes de 11 à 25 ans en...\nLire la suite\nLe Bureau Information Jeunesse\nLe Bureau Information Jeunesse (BIJ) est un \"GPS\" qui permet d’informer et d'orienter les jeunes dans le labyrinthe des démarches (logement, études, emploi, santé, etc.). Il propose un accompagnement...\nLire la suite\nLe service jeunesse\nDécouvrez en photos les membres composant le Service jeunesse de la Ville.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-05/1c7a2243.jpg?h=9574101a&itok=C2nauu8l",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-05/1c7a3848.jpg?h=046affe6&itok=lpM2j32W",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-05/1c7a1510.jpg?h=9855f42d&itok=w5imnxuX",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/les-accueils-de-jeunes-et-de-loisirs",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-bureau-information-jeunesse",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-service-jeunesse",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:31:44"
+}

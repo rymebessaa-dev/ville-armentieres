@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/promenades-urbaines-0",
+  "slug": "promenades-urbaines-0",
+  "title": "Promenades urbaines | Ville d'Armentières",
+  "h1": "Promenades urbaines",
+  "meta_description": "Découvrez les balades urbaines à deux pas de chez vous et profitez d'un cadre bucolique en vous déplaçant à pied ou à deux roues. ",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-06/bandeau_belle_boucle_2.jpg?itok=jjHsqwzn",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Se déplacer",
+      "href": "https://www.ville-armentieres.fr/se-deplacer"
+    },
+    {
+      "text": "Promenades urbaines"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Découvrez les balades urbaines à deux pas de chez vous et profitez d'un cadre bucolique en vous déplaçant à pied ou à deux roues. </p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/v%C3%A9lo.jpg?h=2c83b766&amp;itok=CJYUnrJc\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Randos à vélo : vous avez les cartes en mains !</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tPratiquer le vélo tout en découvrant la Ville, voilà l'idée originale mise en œuvre par la Ville et l'Office de tourisme durant la période estivale.\r\n\r\n \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/randos-velo-vous-avez-les-cartes-en-mains\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-06/bandeau_belle_boucle_5.jpg?h=8162e151&amp;itok=ewoMyI72\"/>\n<div class=\"teaser__content__part\">\n<h2>La belle boucle #1</h2>\n<p data-dot=\"3\"> Un parcours ludique et artistique a été mis en place dans la Ville et praticable durant toute l'année. Cette balade est l'occasion pour les Armentiérois de découvrir ou de redécouvrir différents... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/la-belle-boucle-1-0\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Découvrez les balades urbaines à deux pas de chez vous et profitez d'un cadre bucolique en vous déplaçant à pied ou à deux roues.\nRandos à vélo : vous avez les cartes en mains !\nPratiquer le vélo tout en découvrant la Ville, voilà l'idée originale mise en œuvre par la Ville et l'Office de tourisme durant la période estivale.\nLire la suite\nLa belle boucle #1\nUn parcours ludique et artistique a été mis en place dans la Ville et praticable durant toute l'année. Cette balade est l'occasion pour les Armentiérois de découvrir ou de redécouvrir différents...\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/v%C3%A9lo.jpg?h=2c83b766&itok=CJYUnrJc",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-06/bandeau_belle_boucle_5.jpg?h=8162e151&itok=ewoMyI72",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/randos-velo-vous-avez-les-cartes-en-mains",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-belle-boucle-1-0",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:30:06"
+}

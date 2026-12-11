@@ -1,0 +1,84 @@
+{
+  "url": "https://www.ville-armentieres.fr/outils-numeriques",
+  "slug": "outils-numeriques",
+  "title": "Outils numériques | Ville d'Armentières",
+  "h1": "Outils numériques",
+  "meta_description": "Plusieurs outils numériques sont à votre disposition pour simplifier vos démarches administratives et vous accompagner au quotidien. ",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-10/Depositphotos_198142280_L%20copy.jpg?itok=xTPAFgec",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Outils numériques"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Plusieurs outils numériques sont à votre disposition pour simplifier vos démarches administratives et vous accompagner au quotidien. </p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/ordi.jpg?h=d1cb525d&amp;itok=PGLae2hq\"/>\n<div class=\"teaser__content__part\">\n<h2>Portails numériques</h2>\n<p data-dot=\"3\"> La Ville met à votre disposition plusieurs portails numériques pour faciliter vos démarches en ligne. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/portails-numeriques\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/shutterstock_644065177%20copy.jpg?h=054ca110&amp;itok=KAafSN3Y\"/>\n<div class=\"teaser__content__part\">\n<h2>Assistance numérique</h2>\n<p data-dot=\"3\"> Les Conseillers numériques France Services vous accompagnent dans toutes vos démarches, en atelier individuel ou collectif, que vous soyez un particulier, une TPE/PME, une association. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/assistance-numerique\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_1471%20copy.jpg?h=16baadef&amp;itok=4BzrX7Mu\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Connaissez-vous Acceo ?</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tBaisse d'audition ? Sourd ou malentendant ? Vous souhaitez contacter la Mairie par téléphone ? C'est possible avec Acceo.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/connaissez-vous-acceo\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/paiement%20en%20ligne.jpg?h=80871fb7&amp;itok=4IfZYOUj\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le paiement en ligne</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tAfin de simplifier votre quotidien, certaines prestations peuvent être réglées facilement en ligne.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-paiement-en-ligne\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/123A6249-2%20copy.jpg?h=6f9a23ba&amp;itok=E5MhTxDC\"/>\n<div class=\"teaser__content__part\">\n<h2>Stationnement et infractions</h2>\n<p data-dot=\"3\"> Des outils numériques existent pour gérer votre stationnement à distance et régler vos infractions </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/stationnement-et-infractions\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/fibre%201.jpg?h=06f6671c&amp;itok=TWftyuum\"/>\n<div class=\"teaser__content__part\">\n<h2>Fibre optique et antennes relais</h2>\n<p data-dot=\"3\"> Vous avez des questions sur le déploiement de la fibre optique à Armentières ? </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/fibre-optique-et-antennes-relais\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/Depositphotos_91267458_L%20copy.jpg?h=e5aec6c8&amp;itok=RrQ69_WS\"/>\n<div class=\"teaser__content__part\">\n<h2>Accès informatique et internet</h2>\n<p data-dot=\"3\"> Certains lieux publics disposent d'ordinateurs libres d'accès ainsi que d'une connexion wifi.  </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/acces-informatique-et-internet\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Plusieurs outils numériques sont à votre disposition pour simplifier vos démarches administratives et vous accompagner au quotidien.\nPortails numériques\nLa Ville met à votre disposition plusieurs portails numériques pour faciliter vos démarches en ligne.\nLire la suite\nAssistance numérique\nLes Conseillers numériques France Services vous accompagnent dans toutes vos démarches, en atelier individuel ou collectif, que vous soyez un particulier, une TPE/PME, une association.\nLire la suite\nConnaissez-vous Acceo ?\nBaisse d'audition ? Sourd ou malentendant ? Vous souhaitez contacter la Mairie par téléphone ? C'est possible avec Acceo.\nLire la suite\nLe paiement en ligne\nAfin de simplifier votre quotidien, certaines prestations peuvent être réglées facilement en ligne.\nLire la suite\nStationnement et infractions\nDes outils numériques existent pour gérer votre stationnement à distance et régler vos infractions\nLire la suite\nFibre optique et antennes relais\nVous avez des questions sur le déploiement de la fibre optique à Armentières ?\nLire la suite\nAccès informatique et internet\nCertains lieux publics disposent d'ordinateurs libres d'accès ainsi que d'une connexion wifi.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/ordi.jpg?h=d1cb525d&itok=PGLae2hq",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/shutterstock_644065177%20copy.jpg?h=054ca110&itok=KAafSN3Y",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_1471%20copy.jpg?h=16baadef&itok=4BzrX7Mu",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/paiement%20en%20ligne.jpg?h=80871fb7&itok=4IfZYOUj",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/123A6249-2%20copy.jpg?h=6f9a23ba&itok=E5MhTxDC",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/fibre%201.jpg?h=06f6671c&itok=TWftyuum",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/Depositphotos_91267458_L%20copy.jpg?h=e5aec6c8&itok=RrQ69_WS",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/portails-numeriques",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/assistance-numerique",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/connaissez-vous-acceo",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-paiement-en-ligne",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/stationnement-et-infractions",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/fibre-optique-et-antennes-relais",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/acces-informatique-et-internet",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:27:04"
+}

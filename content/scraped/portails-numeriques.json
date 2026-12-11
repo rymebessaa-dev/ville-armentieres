@@ -1,0 +1,72 @@
+{
+  "url": "https://www.ville-armentieres.fr/portails-numeriques",
+  "slug": "portails-numeriques",
+  "title": "Portails numériques | Ville d'Armentières",
+  "h1": "Portails numériques",
+  "meta_description": "La Ville met à votre disposition plusieurs portails numériques pour faciliter vos démarches en ligne.",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/ordi.jpg?itok=AQSLOeBs",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Outils numériques",
+      "href": "https://www.ville-armentieres.fr/outils-numeriques"
+    },
+    {
+      "text": "Portails numériques"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>La Ville met à votre disposition plusieurs portails numériques pour faciliter vos démarches en ligne.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/portail%20citoyen%20copy.jpg?h=edbe5e31&amp;itok=XG7D7MRb\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le portail citoyen</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe portail citoyen permet aux parents d'effectuer en ligne plusieurs démarches concernant l'enfance et l'éducation, 24h/24 et 7j/7. Il s’adresse aux parents d’enfants inscrits en crèche, scolarisés...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-portail-citoyen\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/Depositphotos_189658086_L%20copy.jpg?h=94fa3c46&amp;itok=woU98i1G\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le guichet numérique des autorisations d'urbanisme</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tParticuliers et professionnels, facilitez vos démarches grâce au Guichet Numérique des Autorisations d’Urbanisme. Profitez d’une solution accessible et sécurisée pour vos démarches en matière d...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-guichet-numerique-des-autorisations-durbanisme\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/albatros%20site.jpg?h=d28d416f&amp;itok=JbMR46AO\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le portail de la Médiathèque</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tAvec votre carte de Médiathèque, vous pouvez accéder au catalogue en ligne et ainsi visualiser l'ensemble des collections présentes.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-portail-de-la-mediatheque\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_8224%2009.2014%20copy.jpg?h=e5aec6c8&amp;itok=7NDiHio0\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le portail des archives municipales</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLes archives municipales mettent à disposition ses collections, ses inventaires de fond, ses vidéos racontant l’histoire d’Armentières, les jeux de société et mallettes pédagogiques… Découvrez toute l...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-portail-des-archives-municipales\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/opendata%20copy.jpg?h=0e836b65&amp;itok=UZ9mDU1k\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le portail open data</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tDans un souci de transparence et de modernisation de la vie publique, la Ville d’Armentières participe à l’ouverture des données publiques en mettant à disposition des jeux de données pour les ré...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-portail-open-data\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "La Ville met à votre disposition plusieurs portails numériques pour faciliter vos démarches en ligne.\nLe portail citoyen\nLe portail citoyen permet aux parents d'effectuer en ligne plusieurs démarches concernant l'enfance et l'éducation, 24h/24 et 7j/7. Il s’adresse aux parents d’enfants inscrits en crèche, scolarisés...\nLire la suite\nLe guichet numérique des autorisations d'urbanisme\nParticuliers et professionnels, facilitez vos démarches grâce au Guichet Numérique des Autorisations d’Urbanisme. Profitez d’une solution accessible et sécurisée pour vos démarches en matière d...\nLire la suite\nLe portail de la Médiathèque\nAvec votre carte de Médiathèque, vous pouvez accéder au catalogue en ligne et ainsi visualiser l'ensemble des collections présentes.\nLire la suite\nLe portail des archives municipales\nLes archives municipales mettent à disposition ses collections, ses inventaires de fond, ses vidéos racontant l’histoire d’Armentières, les jeux de société et mallettes pédagogiques… Découvrez toute l...\nLire la suite\nLe portail open data\nDans un souci de transparence et de modernisation de la vie publique, la Ville d’Armentières participe à l’ouverture des données publiques en mettant à disposition des jeux de données pour les ré...\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/portail%20citoyen%20copy.jpg?h=edbe5e31&itok=XG7D7MRb",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/Depositphotos_189658086_L%20copy.jpg?h=94fa3c46&itok=woU98i1G",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/albatros%20site.jpg?h=d28d416f&itok=JbMR46AO",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_8224%2009.2014%20copy.jpg?h=e5aec6c8&itok=7NDiHio0",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/opendata%20copy.jpg?h=0e836b65&itok=UZ9mDU1k",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/le-portail-citoyen",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-guichet-numerique-des-autorisations-durbanisme",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-portail-de-la-mediatheque",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-portail-des-archives-municipales",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-portail-open-data",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:27:29"
+}

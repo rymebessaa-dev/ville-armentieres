@@ -1,0 +1,52 @@
+{
+  "url": "https://www.ville-armentieres.fr/je-me-deplace-en-securite-0",
+  "slug": "je-me-deplace-en-securite-0",
+  "title": "Je me déplace en sécurité | Ville d'Armentières",
+  "h1": "Je me déplace en sécurité",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2023-08/123A0704.jpg?itok=3KpP34Gl",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Se déplacer",
+      "href": "https://www.ville-armentieres.fr/se-deplacer"
+    },
+    {
+      "text": "Stationnements et sécurité",
+      "href": "https://www.ville-armentieres.fr/stationnements-et-securite"
+    },
+    {
+      "text": "Je me déplace en sécurité"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-10/depositphotos_163573118_xl.jpg?h=790be497&amp;itok=YcnCWsUk\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Quelques règles de bonne conduite</span>\n</h2>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/quelques-regles-de-bonne-conduite\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-10/depositphotos_106991426_xl.jpg?h=1899403e&amp;itok=dnWLaWnW\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Se déplacer à vélo en toute sécurité</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tL'ADAV a pour but de promouvoir le vélo comme mode de déplacement privilégié, particulièrement en milieu urbain dans la région Nord - Pas de Calais. Elle est une de nos partenaires solides pour le...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/se-deplacer-velo-en-toute-securite\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Quelques règles de bonne conduite\nLire la suite\nSe déplacer à vélo en toute sécurité\nL'ADAV a pour but de promouvoir le vélo comme mode de déplacement privilégié, particulièrement en milieu urbain dans la région Nord - Pas de Calais. Elle est une de nos partenaires solides pour le...\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-10/depositphotos_163573118_xl.jpg?h=790be497&itok=YcnCWsUk",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-10/depositphotos_106991426_xl.jpg?h=1899403e&itok=dnWLaWnW",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/quelques-regles-de-bonne-conduite",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/se-deplacer-velo-en-toute-securite",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:44:19"
+}

@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/actes-administratifs",
+  "slug": "actes-administratifs",
+  "title": "Actes administratifs | Ville d'Armentières",
+  "h1": "Actes administratifs",
+  "meta_description": "Conformément à l’ordonnance portant réforme des règles de publicité, d’entrée en vigueur et de conservation des actes pris par les collectivités territoriales et leurs groupements, vous trouverez dans cette page le compte-rendu des Conseils municipaux et la publication dématérialisée des actes administratifs.",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-11/actes.jpg?itok=CmAjNXhB",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Votre mairie",
+      "href": "https://www.ville-armentieres.fr/votre-mairie"
+    },
+    {
+      "text": "Actes administratifs"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Conformément à l’ordonnance portant réforme des règles de publicité, d’entrée en vigueur et de conservation des actes pris par les collectivités territoriales et leurs groupements, vous trouverez dans cette page le compte-rendu des Conseils municipaux et la publication dématérialisée des actes administratifs.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/actes.jpg?h=5fce77a7&amp;itok=eGrUG3t3\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Recueil des délibérations</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tConformément à l’ordonnance portant réforme des règles de publicité, d’entrée en vigueur et de conservation des actes pris par les collectivités territoriales et leurs groupements, vous trouverez...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/recueil-des-deliberations\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/actes.jpg?h=5fce77a7&amp;itok=eGrUG3t3\"/>\n<div class=\"teaser__content__part\">\n<h2>Arrêtés municipaux</h2>\n<p data-dot=\"3\"> Conformément à l’ordonnance portant réforme des règles de publicité, d’entrée en vigueur et de conservation des actes pris par les collectivités territoriales et leurs groupements, vous trouverez... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/arretes-municipaux\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Conformément à l’ordonnance portant réforme des règles de publicité, d’entrée en vigueur et de conservation des actes pris par les collectivités territoriales et leurs groupements, vous trouverez dans cette page le compte-rendu des Conseils municipaux et la publication dématérialisée des actes administratifs.\nRecueil des délibérations\nConformément à l’ordonnance portant réforme des règles de publicité, d’entrée en vigueur et de conservation des actes pris par les collectivités territoriales et leurs groupements, vous trouverez...\nLire la suite\nArrêtés municipaux\nConformément à l’ordonnance portant réforme des règles de publicité, d’entrée en vigueur et de conservation des actes pris par les collectivités territoriales et leurs groupements, vous trouverez...\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/actes.jpg?h=5fce77a7&itok=eGrUG3t3",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/actes.jpg?h=5fce77a7&itok=eGrUG3t3",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/recueil-des-deliberations",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/arretes-municipaux",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:38:07"
+}
