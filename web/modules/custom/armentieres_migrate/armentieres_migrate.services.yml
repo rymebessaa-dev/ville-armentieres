@@ -1,0 +1,6 @@
+services:
+  armentieres_migrate.rollback_components_subscriber:
+    class: Drupal\armentieres_migrate\EventSubscriber\RollbackComponentsSubscriber
+    arguments: ['@entity_type.manager']
+    tags:
+      - { name: event_subscriber }

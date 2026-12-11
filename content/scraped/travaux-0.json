@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/travaux-0",
+  "slug": "travaux-0",
+  "title": "Travaux | Ville d'Armentières",
+  "h1": "Travaux",
+  "meta_description": "Retrouvez dans cette rubrique les informations concernant les travaux réalisés sur le territoire armentiérois.",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2023-02/untitled_design.png?itok=oNPHEYAW",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Cadre de vie",
+      "href": "https://www.ville-armentieres.fr/cadre-de-vie-0"
+    },
+    {
+      "text": "Travaux"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Retrouvez dans cette rubrique les informations concernant les travaux réalisés sur le territoire armentiérois.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-10/depositphotos_27172371_ds.jpg?h=e2015d42&amp;itok=AkJueOj6\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Un chantier vertueux d’envergure</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tUn chantier d’un montant de 3 millions d’euros a débuté cet été à Armentières pour la réalisation d’économies d’énergies : la rénovation de l’éclairage public.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/un-chantier-vertueux-denvergure\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-05/travaux_gambetta_3.jpg?h=bbccfc84&amp;itok=YNq9m3zI\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Travaux à l'école Gambetta</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tDepuis le mois de février, d’importants travaux ont débuté au sein du groupe scolaire Léon Gambetta.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/travaux-lecole-gambetta\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Retrouvez dans cette rubrique les informations concernant les travaux réalisés sur le territoire armentiérois.\nUn chantier vertueux d’envergure\nUn chantier d’un montant de 3 millions d’euros a débuté cet été à Armentières pour la réalisation d’économies d’énergies : la rénovation de l’éclairage public.\nLire la suite\nTravaux à l'école Gambetta\nDepuis le mois de février, d’importants travaux ont débuté au sein du groupe scolaire Léon Gambetta.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-10/depositphotos_27172371_ds.jpg?h=e2015d42&itok=AkJueOj6",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-05/travaux_gambetta_3.jpg?h=bbccfc84&itok=YNq9m3zI",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/un-chantier-vertueux-denvergure",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/travaux-lecole-gambetta",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:34:52"
+}

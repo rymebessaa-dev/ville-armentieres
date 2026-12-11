@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/les-avocats",
+  "slug": "les-avocats",
+  "title": "Les avocats | Ville d'Armentières",
+  "h1": "Les avocats",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/avocat.jpg?itok=39RE_Ril",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Point Justice",
+      "href": "https://www.ville-armentieres.fr/point-justice-0"
+    },
+    {
+      "text": "Les intervenants",
+      "href": "https://www.ville-armentieres.fr/les-intervenants"
+    },
+    {
+      "text": "Les avocats"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Au Point Justice d'Armentières, vous avez la possibilité de prendre un rendez-vous avec un avocat.</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<p>Il vous est proposé une première consultation informative et/ou d’orientation sur un problème juridique spécifique et identifié.</p>\n<h4><span><span>Vous souhaitez prendre un rendez-vous avec un avocat ? </span></span></h4>\n<p><span><span>Contactez le Point Justice d'Armentières. L’accès aux permanences se fait gratuitement et uniquement sur rendez-vous.</span></span></p>\n</div>\n<div class=\"highlight module shadow highlight__has-icon\"><h2 class=\"highlight__head text-icon mb-4\"><i aria-hidden=\"true\"><img alt=\"\" src=\"/sites/default/files/2022-10/icone_contact_23.svg\"/></i><span class=\"mb-0 highlight__head__text\">Contact</span></h2><div class=\"highlight__content\"><h3>Point Justice</h3><p><span>Maison Debosque</span><br/><span><span>29, rue Jean Jaurès</span></span><br/><span><span>59280 Armentières</span></span></p><p><strong><span><span>Horaires d'ouverture :</span></span></strong><br/>\nDu lundi au vendredi, de 8h30 à 12h et de 13h30 à 17h</p><p><a href=\"tel:03%2061%2076%2008%2052\"><span><span>03 61 76 08 52</span></span></a><br/><span><span><span class=\"spamspan\"><span class=\"u\">pointjustice</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">ville-armentieres<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (Contacter le service par e-mail)</span></span></span></span></p><ul></ul></div></div>\n</div>\n</div>\n</article>",
+  "body_text": "Au Point Justice d'Armentières, vous avez la possibilité de prendre un rendez-vous avec un avocat.\nIl vous est proposé une première consultation informative et/ou d’orientation sur un problème juridique spécifique et identifié.\nVous souhaitez prendre un rendez-vous avec un avocat ?\nContactez le Point Justice d'Armentières. L’accès aux permanences se fait gratuitement et uniquement sur rendez-vous.\nContact\nPoint Justice\nMaison Debosque\n29, rue Jean Jaurès\n59280 Armentières\nHoraires d'ouverture :\nDu lundi au vendredi, de 8h30 à 12h et de 13h30 à 17h\n03 61 76 08 52\npointjustice\nville-armentieres\n[point]\nfr\n(Contacter le service par e-mail)",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2022-10/icone_contact_23.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "tel:03%2061%2076%2008%2052",
+      "text": "03 61 76 08 52"
+    }
+  ],
+  "scraped_at": "2026-12-09T12:29:19"
+}

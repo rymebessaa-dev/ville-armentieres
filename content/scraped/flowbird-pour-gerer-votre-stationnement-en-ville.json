@@ -1,0 +1,43 @@
+{
+  "url": "https://www.ville-armentieres.fr/flowbird-pour-gerer-votre-stationnement-en-ville",
+  "slug": "flowbird-pour-gerer-votre-stationnement-en-ville",
+  "title": "Flowbird pour gérer votre stationnement en Ville | Ville d'Armentières",
+  "h1": "Flowbird pour gérer votre stationnement en Ville",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/1C7A0365%20copy.jpg?itok=8UpMP_pL",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Outils numériques",
+      "href": "https://www.ville-armentieres.fr/outils-numeriques"
+    },
+    {
+      "text": "Stationnement et infractions",
+      "href": "https://www.ville-armentieres.fr/stationnement-et-infractions"
+    },
+    {
+      "text": "Flowbird pour gérer votre stationnement en Ville"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Flowbird est une application qui vous permet de payer votre stationnement, à distance et sans frais supplémentaires, avec votre smartphone ou depuis votre ordinateur.</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<p>Grâce à Flowbird, vous pouvez même à tout moment et à distance, prolonger la durée de votre stationnement (dans la limite de la durée autorisée, soit 2h). L'application vous envoie également un rappel 10 minutes avant la fin prévue de votre stationnement.</p>\n</div>\n<div class=\"gallery-links module shadow overflow\">\n<h2 class=\"text-icon\">\n<i aria-hidden=\"true\" data-icon=\"link\"></i>\n<span>Liens pour télécharger l'application Flowbird</span>\n</h2>\n<ul class=\"links__list\">\n<li class=\"links__list__item\">\n<a href=\"https://play.google.com/store/apps/details?id=group.flowbird.mpp&amp;hl=fr&amp;gl=US\" target=\"_blank\" title=\"Flowbird est disponible sur Google Play en cliquant ici. - Nouvelle fenêtre\">\n<span>Flowbird est disponible sur Google Play en cliquant ici.</span>\n<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</li>\n<li class=\"links__list__item\">\n<a href=\"https://apps.apple.com/fr/app/flowbird-parking/id1440123516\" target=\"_blank\" title=\"Flowbird est disponible sur l'App Store en cliquant ici. - Nouvelle fenêtre\">\n<span>Flowbird est disponible sur l'App Store en cliquant ici.</span>\n<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Flowbird est une application qui vous permet de payer votre stationnement, à distance et sans frais supplémentaires, avec votre smartphone ou depuis votre ordinateur.\nGrâce à Flowbird, vous pouvez même à tout moment et à distance, prolonger la durée de votre stationnement (dans la limite de la durée autorisée, soit 2h). L'application vous envoie également un rappel 10 minutes avant la fin prévue de votre stationnement.\nLiens pour télécharger l'application Flowbird\nFlowbird est disponible sur Google Play en cliquant ici.\nFlowbird est disponible sur l'App Store en cliquant ici.",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://play.google.com/store/apps/details?id=group.flowbird.mpp&hl=fr&gl=US",
+      "text": "Flowbird est disponible sur Google Play en cliquant ici."
+    },
+    {
+      "href": "https://apps.apple.com/fr/app/flowbird-parking/id1440123516",
+      "text": "Flowbird est disponible sur l'App Store en cliquant ici."
+    }
+  ],
+  "scraped_at": "2026-12-09T12:23:52"
+}

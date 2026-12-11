@@ -1,0 +1,44 @@
+{
+  "url": "https://www.ville-armentieres.fr/stationnements-et-securite-0",
+  "slug": "stationnements-et-securite-0",
+  "title": "Stationnements et sécurité | Ville d'Armentières",
+  "h1": "Stationnements et sécurité",
+  "meta_description": "La ville dispose de plusieurs parkings (gratuits et payants) pour les véhicules motorisés ainsi que d'abris/attaches pour les vélos et trottinettes. ",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/DJI_0980.jpg?itok=3MacSxdN",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "Transition écologique",
+      "href": "https://www.ville-armentieres.fr/transition-ecologique"
+    },
+    {
+      "text": "Mobilités durables",
+      "href": "https://www.ville-armentieres.fr/mobilites-durables"
+    },
+    {
+      "text": "Stationnements et sécurité"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>La ville dispose de plusieurs parkings (gratuits et payants) pour les véhicules motorisés ainsi que d'abris/attaches pour les vélos et trottinettes. </p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/123A6249-2%20copy.jpg?h=6f9a23ba&amp;itok=E5MhTxDC\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le stationnement des véhicules</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe stationnement réglementé à Armentières est effectif depuis le 15 novembre 2010. Deux zones de stationnement ont été créées : la zone payante dans l’hyper-centre et la zone à durée limitée en...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-stationnement-des-vehicules\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "La ville dispose de plusieurs parkings (gratuits et payants) pour les véhicules motorisés ainsi que d'abris/attaches pour les vélos et trottinettes.\nLe stationnement des véhicules\nLe stationnement réglementé à Armentières est effectif depuis le 15 novembre 2010. Deux zones de stationnement ont été créées : la zone payante dans l’hyper-centre et la zone à durée limitée en...\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/123A6249-2%20copy.jpg?h=6f9a23ba&itok=E5MhTxDC",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/le-stationnement-des-vehicules",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:43:11"
+}

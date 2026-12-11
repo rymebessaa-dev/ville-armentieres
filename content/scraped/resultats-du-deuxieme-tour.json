@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ville-armentieres.fr/resultats-du-deuxieme-tour",
+  "slug": "resultats-du-deuxieme-tour",
+  "title": "Résultats du deuxième tour | Ville d'Armentières",
+  "h1": "Résultats du deuxième tour",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2024-07/1c7a3306-enhanced-nr.jpg?itok=sTkiGMVo",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Actualités",
+      "href": "https://www.ville-armentieres.fr/actualites"
+    },
+    {
+      "text": "Résultats du deuxième tour"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Découvrez le taux de participation et les résultats du deuxième tour des élections municipales 2026 à Armentières.</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-iframe rte-item\">\n<iframe frameborder=\"0\" height=\"1500\" id=\"charts-results-iframe\" src=\"https://saasweb.arpege.fr/armentieres/Resultats?typeframe=ALL&amp;idtos=186\" title=\"Résultats électoraux\" width=\"100%\"></iframe>\n</div>\n</div>\n<div class=\"col-sm-12 col-lg-9 offset-lg-3\">\n<a aria-label=\"Retour à la liste\" class=\"back-to-list\" href=\"/actualites\" rel=\"back\" title=\"Résultats du deuxième tour\">\n<span class=\"sr-only\">Retour à la liste</span>\n      Retour à la liste\n      <i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</article>",
+  "body_text": "Découvrez le taux de participation et les résultats du deuxième tour des élections municipales 2026 à Armentières.\nRetour à la liste\nRetour à la liste",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/actualites",
+      "text": "Retour à la listeRetour à la liste"
+    }
+  ],
+  "scraped_at": "2026-12-09T14:54:19"
+}

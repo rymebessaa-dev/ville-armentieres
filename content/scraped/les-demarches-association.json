@@ -1,0 +1,55 @@
+{
+  "url": "https://www.ville-armentieres.fr/les-demarches-association",
+  "slug": "les-demarches-association",
+  "title": "Les démarches - Association | Ville d'Armentières - Liste - Page 1",
+  "h1": "Les démarches - Association",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-11/d%C3%A9marches1.jpg?itok=j-f485T2",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Les associations",
+      "href": "https://www.ville-armentieres.fr/les-associations"
+    },
+    {
+      "text": "Les démarches - Association"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Vous êtes une association ? Retrouvez toutes les démarches liées à la vie associative dans cet abécédaire.</p>\n</div>\n<div class=\"field field--name-field-attached-view field--type-viewfield field--label-visually_hidden\"><div class=\"field__label visually-hidden\">Vue attachée</div><div class=\"field__item field__item-label-hidden\"><div class=\"views-element-container\"><div class=\"view view-list view-demarches-solr view-id-demarches_solr view-display-id-block_1 js-view-dom-id-0deb8e2a10a73f1d0ff2ae042c61cf4d44bc35a879022fe14dea634557a7aa11 actualites row mr-0 ml-0\"><div class=\"view-filters col-lg-3 col-md-4 col-sm-12\"><form accept-charset=\"UTF-8\" action=\"/les-demarches-association\" class=\"views-exposed-form bef-exposed-form\" data-bef-auto-submit=\"\" data-bef-auto-submit-delay=\"500\" data-bef-auto-submit-full-form=\"\" data-drupal-selector=\"views-exposed-form-demarches-solr-block-1\" id=\"views-exposed-form-demarches-solr-block-1\" method=\"get\"><div class=\"form-group js-form-item form__group js-form-type-search-api-autocomplete form__type-search-api-autocomplete js-form-item-search-api-fulltext form__item-search-api-fulltext\"><label for=\"edit-search-api-fulltext--2\">Moteur de recherche</label><div class=\"form__field\"><input class=\"form-autocomplete form-text form-control form-control-lg\" data-autocomplete-path=\"/search_api_autocomplete/demarches_solr?display=block_1&amp;arguments%5B0%5D=709&amp;filter=search_api_fulltext\" data-bef-auto-submit-exclude=\"\" data-drupal-selector=\"edit-search-api-fulltext\" data-search-api-autocomplete-search=\"demarches_solr\" id=\"edit-search-api-fulltext--2\" maxlength=\"128\" name=\"search_api_fulltext\" placeholder=\"Je recherche...\" title=\"Je recherche...\" type=\"text\" value=\"\"/></div></div><input class=\"button js-form-submit form-submit btn btn-primary submit\" data-bef-auto-submit-click=\"\" data-drupal-selector=\"edit-submit-demarches-solr-2\" id=\"edit-submit-demarches-solr--2\" type=\"submit\" value=\"Rechercher\"/><div class=\"did-you-mean\"></div><div class=\"form-group js-form-item form__group js-form-type-select form__type-select js-form-item-field-categories-demarche form__item-field-categories-demarche\"><label for=\"edit-field-categories-demarche--2\">Catégories/Thématiques</label><div class=\"form__field\"><select class=\"form-select\" data-drupal-selector=\"edit-field-categories-demarche\" id=\"edit-field-categories-demarche--2\" name=\"field_categories_demarche\"><option selected=\"selected\" value=\"All\">- Tout -</option><option value=\"1214\">Éducation</option><option value=\"1590\">Numérique</option><option value=\"1588\">Seniors</option><option value=\"298\">Urbanisme</option><option value=\"595\">Logement</option><option value=\"296\">Association</option><option value=\"610\">Élection</option><option value=\"297\">Emploi</option><option value=\"525\">État-civil</option><option value=\"739\">Point justice</option><option value=\"1099\">Urbanisme et logement</option></select></div></div><div class=\"form-group js-form-item form__group js-form-type-select form__type-select js-form-item-field-profils-demarche form__item-field-profils-demarche\"><label for=\"edit-field-profils-demarche--2\">Profils</label><div class=\"form__field\"><select class=\"form-select\" data-drupal-selector=\"edit-field-profils-demarche\" id=\"edit-field-profils-demarche--2\" name=\"field_profils_demarche\"><option selected=\"selected\" value=\"All\">- Tout -</option><option value=\"307\">Association</option><option value=\"308\">Citoyen</option><option value=\"309\">Commerçant ou entreprise</option><option value=\"1587\">Seniors</option><option value=\"310\">Tout public</option></select></div></div></form></div><div class=\"view-header actualites__body col-lg-9 col-md-8 pl-md-5\"><div class=\"actualites__body__view__header\"><div aria-atomic=\"true\" aria-live=\"polite\">Résultat(s) 1 à 6 sur 6 résultats</div></div><div class=\"view-content actualites__body__result\"><div class=\"views-infinite-scroll-content-wrapper clearfix\" data-drupal-views-infinite-scroll-content-wrapper=\"\"><ul class=\"unstyled demarches gridy-d-3-0 gridy-t-2-0 grid-morph grid-morph--cms col-12\"><h2>A</h2><li class=\"demarches__item\"><div><a class=\"stretched-link\" href=\"/autorisation-de-vente-de-boisson\"><span>Autorisation de vente de boisson</span></a><div class=\"demarches__item__body\"><div class=\"demarches__item__body--category\"><div class=\"demarches__content\"><div class=\"demarches__content__text\"><span>Catégories :</span><ul><li>Association</li></ul></div></div></div><div class=\"demarches__item__body--profil\"><div class=\"demarches__content\"><div class=\"demarches__content__text\"><span>Profils :</span><ul><li>Association</li></ul></div></div></div></div></div></li><li class=\"demarches__item\"><div><a class=\"stretched-link\" href=\"/autorisation-doccupation-du-domaine-public\"><span>Autorisation d'occupation du domaine public</span></a><div class=\"demarches__item__body\"><div class=\"demarches__item__body--category\"><div class=\"demarches__content\"><div class=\"demarches__content__text\"><span>Catégories :</span><ul><li>Association</li></ul></div></div></div><div class=\"demarches__item__body--profil\"><div class=\"demarches__content\"><div class=\"demarches__content__text\"><span>Profils :</span><ul><li>Association</li></ul></div></div></div></div></div></li><h2>C</h2><li class=\"demarches__item\"><div><a class=\"stretched-link\" href=\"/creer-modifier-une-fiche-association\"><span>Créer, modifier une fiche association</span></a><div class=\"demarches__item__body\"><div class=\"demarches__item__body--category\"><div class=\"demarches__content\"><div class=\"demarches__content__text\"><span>Catégories :</span><ul><li>Association</li></ul></div></div></div><div class=\"demarches__item__body--profil\"><div class=\"demarches__content\"><div class=\"demarches__content__text\"><span>Profils :</span><ul><li>Association</li></ul></div></div></div></div></div></li><h2>D</h2><li class=\"demarches__item\"><div><a class=\"stretched-link\" href=\"/demande-de-subvention\"><span>Demande de subvention</span></a><div class=\"demarches__item__body\"><div class=\"demarches__item__body--category\"><div class=\"demarches__content\"><div class=\"demarches__content__text\"><span>Catégories :</span><ul><li>Association</li></ul></div></div></div><div class=\"demarches__item__body--profil\"><div class=\"demarches__content\"><div class=\"demarches__content__text\"><span>Profils :</span><ul><li>Association</li></ul></div></div></div></div></div></li><li class=\"demarches__item\"><div><a class=\"stretched-link\" href=\"/demande-de-vaisselle\"><span>Demande de vaisselle</span></a><div class=\"demarches__item__body\"><div class=\"demarches__item__body--category\"><div class=\"demarches__content\"><div class=\"demarches__content__text\"><span>Catégories :</span><ul><li>Association</li></ul></div></div></div><div class=\"demarches__item__body--profil\"><div class=\"demarches__content\"><div class=\"demarches__content__text\"><span>Profils :</span><ul><li>Association</li></ul></div></div></div></div></div></li><h2>P</h2><li class=\"demarches__item\"><div><a class=\"stretched-link\" href=\"/promouvoir-votre-evenement\"><span>Promouvoir votre événement</span></a><div class=\"demarches__item__body\"><div class=\"demarches__item__body--category\"><div class=\"demarches__content\"><div class=\"demarches__content__text\"><span>Catégories :</span><ul><li>Association</li></ul></div></div></div><div class=\"demarches__item__body--profil\"><div class=\"demarches__content\"><div class=\"demarches__content__text\"><span>Profils :</span><ul><li>Association</li></ul></div></div></div></div></div></li></ul></div></div></div></div></div></div></div>\n</div>\n</article>",
+  "body_text": "Vous êtes une association ? Retrouvez toutes les démarches liées à la vie associative dans cet abécédaire.\nVue attachée\nMoteur de recherche\nCatégories/Thématiques\n- Tout -\nÉducation\nNumérique\nSeniors\nUrbanisme\nLogement\nAssociation\nÉlection\nEmploi\nÉtat-civil\nPoint justice\nUrbanisme et logement\nProfils\n- Tout -\nAssociation\nCitoyen\nCommerçant ou entreprise\nSeniors\nTout public\nRésultat(s) 1 à 6 sur 6 résultats\nA\nAutorisation de vente de boisson\nCatégories :\nAssociation\nProfils :\nAssociation\nAutorisation d'occupation du domaine public\nCatégories :\nAssociation\nProfils :\nAssociation\nC\nCréer, modifier une fiche association\nCatégories :\nAssociation\nProfils :\nAssociation\nD\nDemande de subvention\nCatégories :\nAssociation\nProfils :\nAssociation\nDemande de vaisselle\nCatégories :\nAssociation\nProfils :\nAssociation\nP\nPromouvoir votre événement\nCatégories :\nAssociation\nProfils :\nAssociation",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/autorisation-de-vente-de-boisson",
+      "text": "Autorisation de vente de boisson"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/autorisation-doccupation-du-domaine-public",
+      "text": "Autorisation d'occupation du domaine public"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/creer-modifier-une-fiche-association",
+      "text": "Créer, modifier une fiche association"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/demande-de-subvention",
+      "text": "Demande de subvention"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/demande-de-vaisselle",
+      "text": "Demande de vaisselle"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/promouvoir-votre-evenement",
+      "text": "Promouvoir votre événement"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:50:47"
+}

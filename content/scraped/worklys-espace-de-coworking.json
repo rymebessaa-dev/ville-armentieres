@@ -1,0 +1,52 @@
+{
+  "url": "https://www.ville-armentieres.fr/worklys-espace-de-coworking",
+  "slug": "worklys-espace-de-coworking",
+  "title": "Work'Lys, espace de coworking | Ville d'Armentières",
+  "h1": "Work'Lys, espace de coworking",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/worklys_0.jpg?itok=gDWnS8Zx",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "Transition numérique",
+      "href": "https://www.ville-armentieres.fr/transition-numerique"
+    },
+    {
+      "text": "Partenaires du territoire",
+      "href": "https://www.ville-armentieres.fr/partenaires-du-territoire"
+    },
+    {
+      "text": "Work'Lys, espace de coworking"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Work'Lys est une coopérative qui fédère des acteurs du territoire d’Armentières autour d’un projet commun : travailler autrement. Elle exploite le lieu et entend proposer des services de mise à disposition d’espaces de travail mais également des événements inspirants, des formations et à moyen terme initier une démarche LivingLab et contribuer à l’émergence de projets citoyens.</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>Conditions d'accès </h2>\n<ul>\n<li><span>Tout public</span></li>\n<li><span>Pass numérique accepté</span><br/>\n\t </li>\n</ul>\n<h2>Équipements proposés</h2>\n<ul>\n<li>Wifi haut débit et fibre dédiée</li>\n<li>salles de réunions</li>\n<li>bureau privé</li>\n<li>bibliothèque partagée</li>\n<li>salle de détente, lounge</li>\n<li>cuisine partagée</li>\n<li>phone box, projecteur et visioconférence<br/>\n\t </li>\n</ul>\n<p>Tarifs et informations complémentaires sur le site internet de Work'Lys : <a href=\"https://worklys.fr/our-services/\" target=\"_blank\">https://worklys.fr/our-services/</a></p>\n</div>\n<div class=\"highlight module shadow highlight__has-icon\"><h2 class=\"highlight__head text-icon mb-4\"><i aria-hidden=\"true\"><img alt=\"\" src=\"/sites/default/files/2022-10/icone_contact_37.svg\"/></i><span class=\"mb-0 highlight__head__text\">Contact</span></h2><div class=\"highlight__content\"><h3><span>Work'Lys - Espace de coworking</span></h3><p><span>9-11, rue de la Gare<br/>\n59280 Armentières</span></p><p><span><strong>Horaires :</strong><br/>\nDu lundi au vendredi, de 9h à 17h30</span></p><p>Téléphone : <a href=\"tel:03 74 09 75 08\">03 74 09 75 08</a><br/><span><a href=\"http://www.worklys.fr/\" target=\"_blank\">www.worklys.fr</a></span></p></div></div>\n</div>\n</div>\n</article>",
+  "body_text": "Work'Lys est une coopérative qui fédère des acteurs du territoire d’Armentières autour d’un projet commun : travailler autrement. Elle exploite le lieu et entend proposer des services de mise à disposition d’espaces de travail mais également des événements inspirants, des formations et à moyen terme initier une démarche LivingLab et contribuer à l’émergence de projets citoyens.\nConditions d'accès\nTout public\nPass numérique accepté\nÉquipements proposés\nWifi haut débit et fibre dédiée\nsalles de réunions\nbureau privé\nbibliothèque partagée\nsalle de détente, lounge\ncuisine partagée\nphone box, projecteur et visioconférence\nTarifs et informations complémentaires sur le site internet de Work'Lys :\nhttps://worklys.fr/our-services/\nContact\nWork'Lys - Espace de coworking\n9-11, rue de la Gare\n59280 Armentières\nHoraires :\nDu lundi au vendredi, de 9h à 17h30\nTéléphone :\n03 74 09 75 08\nwww.worklys.fr",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2022-10/icone_contact_37.svg",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://worklys.fr/our-services/",
+      "text": "https://worklys.fr/our-services/"
+    },
+    {
+      "href": "tel:03 74 09 75 08",
+      "text": "03 74 09 75 08"
+    },
+    {
+      "href": "http://www.worklys.fr/",
+      "text": "www.worklys.fr"
+    }
+  ],
+  "scraped_at": "2026-12-09T12:25:31"
+}

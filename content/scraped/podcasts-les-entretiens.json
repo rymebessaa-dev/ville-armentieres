@@ -1,0 +1,43 @@
+{
+  "url": "https://www.ville-armentieres.fr/podcasts-les-entretiens",
+  "slug": "podcasts-les-entretiens",
+  "title": "Podcasts : les entretiens | Ville d'Armentières",
+  "h1": "Podcasts : les entretiens",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2024-06/visuel%20entretiens.png?itok=hKIy9ciU",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "L'offre culturelle",
+      "href": "https://www.ville-armentieres.fr/loffre-culturelle"
+    },
+    {
+      "text": "Médiathèque l'Albatros",
+      "href": "https://www.ville-armentieres.fr/mediatheque-lalbatros"
+    },
+    {
+      "text": "Les podcasts de la médiathèque",
+      "href": "https://www.ville-armentieres.fr/les-podcasts-de-la-mediatheque"
+    },
+    {
+      "text": "Podcasts : les entretiens"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p><span><span><span><span>Une discussion à bâtons rompus avec un intervenant sur son sujet de prédilection.</span></span></span></span></p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>Les derniers podcasts publiés</h2>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"96ded2d1-568e-4698-9816-a762ba01f8c0\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>Napoléon (partie 3 sur 3)</h3>\n</div>\n<p class=\"media-content-duration\">Durée : 10 minutes 54 secondes</p>\n<div class=\"media-content-video\" id=\"6242\"></div>\n</div>\n</div>\n</div>\n</div>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"4116dd51-087c-47ce-9df3-60e63602a9c3\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>Napoléon (partie 2 sur 3)</h3>\n</div>\n<p class=\"media-content-duration\">Durée : 11 minutes 4 secondes</p>\n<div class=\"media-content-video\" id=\"6243\"></div>\n</div>\n</div>\n</div>\n</div>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"dcc5f3ee-a259-430a-80a6-9c1465fcc5fc\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>Napoléon (partie 1 sur 3)</h3>\n</div>\n<p class=\"media-content-duration\">Durée : 12 minutes 43 secondes</p>\n<div class=\"media-content-video\" id=\"6244\"></div>\n</div>\n</div>\n</div>\n</div>\n<h2>Tous les podcasts</h2>\n<p>Retrouver l'intégralité des podcasts \"Entretiens\" sur la chaine Youtube de la ville d'Armentières.</p>\n</div>\n<div class=\"call-to-action\">\n<a class=\"btn btn-primary\" href=\"https://www.youtube.com/watch?v=AjP03FR3pgA&amp;list=PL4VyJDkiAjtHX10mcQAVD3s5Tv0RWUhBO\" target=\"_blank\" title=\"Armentieres TV - Nouvelle fenêtre\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tArmentieres TV\n\t\t\t\t\t\t\t</a>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Une discussion à bâtons rompus avec un intervenant sur son sujet de prédilection.\nLes derniers podcasts publiés\nNapoléon (partie 3 sur 3)\nDurée : 10 minutes 54 secondes\nNapoléon (partie 2 sur 3)\nDurée : 11 minutes 4 secondes\nNapoléon (partie 1 sur 3)\nDurée : 12 minutes 43 secondes\nTous les podcasts\nRetrouver l'intégralité des podcasts \"Entretiens\" sur la chaine Youtube de la ville d'Armentières.\nArmentieres TV",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://www.youtube.com/watch?v=AjP03FR3pgA&list=PL4VyJDkiAjtHX10mcQAVD3s5Tv0RWUhBO",
+      "text": "Armentieres TV"
+    }
+  ],
+  "scraped_at": "2026-12-09T13:40:17"
+}

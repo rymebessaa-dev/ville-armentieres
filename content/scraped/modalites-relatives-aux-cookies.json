@@ -1,0 +1,55 @@
+{
+  "url": "https://www.ville-armentieres.fr/modalites-relatives-aux-cookies",
+  "slug": "modalites-relatives-aux-cookies",
+  "title": "Modalités relatives aux cookies | Ville d'Armentières",
+  "h1": "Modalités relatives aux cookies",
+  "meta_description": "",
+  "og_image": "",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Modalités relatives aux cookies"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2><span><span><span><span><span><span><span>Qu'est-ce qu'un cookie ?</span></span></span></span></span></span></span></h2>\n<p><span><span><span><span>Lors de votre visite sur les téléservices, le site peut enregistrer des cookies sur votre ordinateur. Ils stockent des informations relatives à votre navigation sur le site (les pages que vous avez consultées, la date et l'heure de la consultation, etc.).<br/>\nCes cookies ne permettent pas de vous identifier.<br/>\nLa durée de conservation de ces informations dans votre ordinateur est identique à celle de votre session.<br/>\nCes cookies seront donc supprimés lorsque vous fermerez votre navigateur.</span></span></span></span><br/>\n </p>\n<h2><span><span><span><span><span><span><span>Gestion dse cookies</span></span></span></span></span></span></span></h2>\n<p><span><span><span><span>Vous pouvez accepter ou refuser des cookies en modifiant les paramètres de votre navigateur, ou faire en sorte que votre navigateur vous demande confirmation avant d’accepter un cookie de la part des sites Web que vous visitez. Sachez que, si vous choisissez de désactiver complètement les cookies, il se peut que vous ne puissiez pas utiliser toutes nos fonctionnalités.</span></span></span></span></p>\n<p><span><span><span><span>Chaque navigateur propose des procédures différentes pour gérer vos paramètres. Cliquez sur l’un des liens de navigateurs ci-dessous pour consulter leurs consignes :</span></span></span></span></p>\n<ul>\n<li>\n<p><a href=\"https://support.mozilla.org/fr/kb/activer-desactiver-cookies\" target=\"_blank\"><span><span><span><span><span>Mozilla Firefox</span></span></span></span></span></a></p>\n</li>\n<li>\n<p><a href=\"https://support.google.com/chrome/answer/95647?hl=fr\" target=\"_blank\"><span><span><span><span><span>Google Chrome pour PC de bureau</span></span></span></span></span></a></p>\n</li>\n<li>\n<p><a href=\"https://support.google.com/chrome/answer/2392709?hl=fr\" target=\"_blank\"><span><span><span><span><span>Google Chrome pour mobile</span></span></span></span></span></a></p>\n</li>\n<li>\n<p><a href=\"http://www.opera.com/help/tutorials/security/privacy/\" target=\"_blank\"><span><span><span><span><span>Opéra</span></span></span></span></span></a></p>\n</li>\n<li>\n<p><a href=\"http://windows.microsoft.com/fr-fr/internet-explorer/delete-manage-cookies#ie=ie-11\" target=\"_blank\"><span><span><span><span><span>Windows Internet Explorer de Microsoft (sélectionnez la version de votre navigateur)</span></span></span></span></span></a></p>\n</li>\n<li>\n<p><a href=\"http://www.windowsphone.com/en-us/how-to/wp7/web/changing-privacy-and-other-browser-settings\" target=\"_blank\"><span><span><span><span><span>Microsoft Windows Internet Explorer Mobile</span></span></span></span></span></a></p>\n</li>\n<li>\n<p><a href=\"http://support.apple.com/kb/PH17191\" target=\"_blank\"><span><span><span><span><span>Apple Safari pour PC de bureau</span></span></span></span></span></a></p>\n</li>\n<li>\n<p><a href=\"http://support.apple.com/kb/HT1677\" target=\"_blank\"><span><span><span><span><span>Apple Safari pour mobile</span></span></span></span></span></a></p>\n</li>\n</ul>\n<p><span><span><span><span>Si vous n’utilisez aucun des navigateurs cités ci-dessus, vous devrez sélectionner l’option « cookies » dans la fonction « Aide » d</span></span></span></span><span><span><span><span>e votre navigateur </span></span></span></span><span><span><span><span>pour obtenir des informations concernant l’emplacement de votre dossier de cookies.</span></span></span></span></p>\n</div>\n</div>\n</div>\n<div id=\"matomo-opt-out\"></div>\n<button class=\"button btn btn-primary open__cookies\" data-set-cookies=\"\">\n<i aria-hidden=\"true\" data-icon=\"cookies\"></i>\n<span class=\"open__cookies__text\">Paramétrer les cookies</span>\n</button>\n</article>",
+  "body_text": "Qu'est-ce qu'un cookie ?\nLors de votre visite sur les téléservices, le site peut enregistrer des cookies sur votre ordinateur. Ils stockent des informations relatives à votre navigation sur le site (les pages que vous avez consultées, la date et l'heure de la consultation, etc.).\nCes cookies ne permettent pas de vous identifier.\nLa durée de conservation de ces informations dans votre ordinateur est identique à celle de votre session.\nCes cookies seront donc supprimés lorsque vous fermerez votre navigateur.\nGestion dse cookies\nVous pouvez accepter ou refuser des cookies en modifiant les paramètres de votre navigateur, ou faire en sorte que votre navigateur vous demande confirmation avant d’accepter un cookie de la part des sites Web que vous visitez. Sachez que, si vous choisissez de désactiver complètement les cookies, il se peut que vous ne puissiez pas utiliser toutes nos fonctionnalités.\nChaque navigateur propose des procédures différentes pour gérer vos paramètres. Cliquez sur l’un des liens de navigateurs ci-dessous pour consulter leurs consignes :\nMozilla Firefox\nGoogle Chrome pour PC de bureau\nGoogle Chrome pour mobile\nOpéra\nWindows Internet Explorer de Microsoft (sélectionnez la version de votre navigateur)\nMicrosoft Windows Internet Explorer Mobile\nApple Safari pour PC de bureau\nApple Safari pour mobile\nSi vous n’utilisez aucun des navigateurs cités ci-dessus, vous devrez sélectionner l’option « cookies » dans la fonction « Aide » d\ne votre navigateur\npour obtenir des informations concernant l’emplacement de votre dossier de cookies.\nParamétrer les cookies",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://support.mozilla.org/fr/kb/activer-desactiver-cookies",
+      "text": "Mozilla Firefox"
+    },
+    {
+      "href": "https://support.google.com/chrome/answer/95647?hl=fr",
+      "text": "Google Chrome pour PC de bureau"
+    },
+    {
+      "href": "https://support.google.com/chrome/answer/2392709?hl=fr",
+      "text": "Google Chrome pour mobile"
+    },
+    {
+      "href": "http://www.opera.com/help/tutorials/security/privacy/",
+      "text": "Opéra"
+    },
+    {
+      "href": "http://windows.microsoft.com/fr-fr/internet-explorer/delete-manage-cookies#ie=ie-11",
+      "text": "Windows Internet Explorer de Microsoft (sélectionnez la version de votre navigateur)"
+    },
+    {
+      "href": "http://www.windowsphone.com/en-us/how-to/wp7/web/changing-privacy-and-other-browser-settings",
+      "text": "Microsoft Windows Internet Explorer Mobile"
+    },
+    {
+      "href": "http://support.apple.com/kb/PH17191",
+      "text": "Apple Safari pour PC de bureau"
+    },
+    {
+      "href": "http://support.apple.com/kb/HT1677",
+      "text": "Apple Safari pour mobile"
+    }
+  ],
+  "scraped_at": "2026-12-09T12:09:09"
+}

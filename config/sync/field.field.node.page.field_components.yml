@@ -1,0 +1,41 @@
+uuid: 8b3b82f9-e2c4-4972-b49b-5f6b06c99518
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_components
+    - node.type.page
+    - paragraphs.paragraphs_type.contact
+    - paragraphs.paragraphs_type.links
+    - paragraphs.paragraphs_type.text
+  module:
+    - entity_reference_revisions
+id: node.page.field_components
+field_name: field_components
+entity_type: node
+bundle: page
+label: Composants
+description: "Blocs qui composent la page, dans l'ordre d'affichage."
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      text: text
+      contact: contact
+      links: links
+    negate: 0
+    target_bundles_drag_drop:
+      contact:
+        weight: 1
+        enabled: true
+      links:
+        weight: 2
+        enabled: true
+      text:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

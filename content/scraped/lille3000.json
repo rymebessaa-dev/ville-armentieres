@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/lille3000",
+  "slug": "lille3000",
+  "title": "Lille3000 | Ville d'Armentières",
+  "h1": "Lille3000",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2025-03/lesveilleurs_armentieres_1.jpg?itok=g35rWYIs",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Lille3000"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-03/fiesta_nb_date.jpg?h=c5026d90&amp;itok=m6ZBT7jO\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Armentières se joint à la fête !</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tPour sa septième édition, Lille 3000 organise une fête géante qui se veut fédératrice et créatrice de lien social. Du 26 avril au 9 novembre, la métropole propose un programme culturel bouillonnant...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/armentieres-se-joint-la-fete\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-03/1c7a7842.jpg?h=db2dc5ac&amp;itok=oBUXeJSV\"/>\n<div class=\"teaser__content__part\">\n<h2>La programmation (1ère partie)</h2>\n<p data-dot=\"3\"> Dans le cadre de Lille 3000, la Ville se joint à la \"fiesta\", thème de cette septième édition, et propose une programmation culturelle riche, diversifiée qui se veut fédératrice et joyeuse pour tous... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/la-programmation-1ere-partie\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-03/1c7a8659.jpg?h=9855f42d&amp;itok=R1KvfeWt\"/>\n<div class=\"teaser__content__part\">\n<h2>La programmation (2ème partie)</h2>\n<p data-dot=\"3\"> Dans le cadre de Lille 3000, la Ville se joint à la \"fiesta\", thème de cette septième édition, et propose une programmation culturelle riche et diversifiée qui se veut fédératrice et joyeuse pour tous... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/la-programmation-2eme-partie\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Armentières se joint à la fête !\nPour sa septième édition, Lille 3000 organise une fête géante qui se veut fédératrice et créatrice de lien social. Du 26 avril au 9 novembre, la métropole propose un programme culturel bouillonnant...\nLire la suite\nLa programmation (1ère partie)\nDans le cadre de Lille 3000, la Ville se joint à la \"fiesta\", thème de cette septième édition, et propose une programmation culturelle riche, diversifiée qui se veut fédératrice et joyeuse pour tous...\nLire la suite\nLa programmation (2ème partie)\nDans le cadre de Lille 3000, la Ville se joint à la \"fiesta\", thème de cette septième édition, et propose une programmation culturelle riche et diversifiée qui se veut fédératrice et joyeuse pour tous...\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-03/fiesta_nb_date.jpg?h=c5026d90&itok=m6ZBT7jO",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-03/1c7a7842.jpg?h=db2dc5ac&itok=oBUXeJSV",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-03/1c7a8659.jpg?h=9855f42d&itok=R1KvfeWt",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/armentieres-se-joint-la-fete",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-programmation-1ere-partie",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-programmation-2eme-partie",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:45:20"
+}

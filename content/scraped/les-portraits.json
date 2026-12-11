@@ -1,0 +1,184 @@
+{
+  "url": "https://www.ville-armentieres.fr/les-portraits",
+  "slug": "les-portraits",
+  "title": "Les portraits | Ville d'Armentières",
+  "h1": "Les portraits",
+  "meta_description": "Ils sont bénévoles, sportifs, artisans, commerçants, artistes et ils sont habitants(tes) ou acteurs de la Ville. Découvrez-les !",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-11/IMG_7633%20copy%202.jpg?itok=NSaZ0NfC",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Les portraits"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Ils sont bénévoles, sportifs, artisans, commerçants, artistes et ils sont habitants(tes) ou acteurs de la Ville. Découvrez-les !</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/Domonique%20Laire%20-%20Blouse%20rose.jpg?h=089f5c18&amp;itok=z8gpGX94\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Dominique Laire</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tElle se rend chaque semaine au chevet des malades pour leur apporter un peu de chaleur humaine...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/dominique-laire\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/heline%20banniere.jpg?h=85045ae3&amp;itok=bm7q2uAO\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Héline Bayard</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tChanger le monde commence par soi-même. Héline Bayard nous raconte sa vie sobre et (presque) sans déchets...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/heline-bayard\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/Serge%20Foor%20don%20de%20sang%202-%20Copie.jpg?h=1577dbb2&amp;itok=pTZlWIsj\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Serge Foor</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tIl est un donneur chevronné depuis 25 ans. Serge Foor nous parle de son engagement pour le don de sang...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/serge-foor\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-03/Ouvrir.jpg?h=1c103870&amp;itok=cLsttOyY\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Un chapitre se termine pour Fabrice Leleu </span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tCommerçant emblématique, Fabrice Leleu, gérant de la librairie Majuscule, a pris sa retraite.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/un-chapitre-se-termine-pour-fabrice-leleu\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-04/123A0040.jpg?h=60400859&amp;itok=shzEessC\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Johan Leynaud</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tDepuis son plus jeune âge, Johan Leynaud savait quelle réponse apporter aux adultes qui le questionnaient sur son futur métier : « quand je serai grand, je voudrais dessiner ! » Pari...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/johan-leynaud\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-09/charlotte.jpg?h=97c2ecd5&amp;itok=yrBWfWVd\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Charlotte Devolder</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tCharlotte Devolder pédale depuis 20 ans, cette jeune athlète Armentiéroise passionnée du deux roues vient de remporter en juillet dernier le titre de championne de France.  \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/charlotte-devolder\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-10/1c7a9222_copy.jpg?h=2d624d20&amp;itok=xaCzL8bR\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Marion Marchand </span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tNous l’avions rencontrée pour la première fois au ReX, musée d’histoire locale, dans le cadre de son inscription à l’élection de la Reine des Nieulles. Deux mois plus tard, nous retrouvons Marion,...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/marion-marchand-0\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-01/1c7a1207.jpg?h=cd8e4f37&amp;itok=3VScLToR\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Fabien Deprince</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tDepuis le mois de septembre, Fabien Deprince est le nouveau coordinateur général du club Léo-Lagrange. Passionné et investi au sein du club depuis son plus jeune âge, il est aujourd’hui fier de...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/fabien-deprince\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-04/1c7a9457-2.jpg?h=37e87cdc&amp;itok=ywzXiYs0\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Noëmie Lekraie</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tNoëmie Lekraie, Directrice du Centre social Salengro et créatrice de liens entre les habitants.\r\n\r\n \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/noemie-lekraie\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-07/kamel_mayouf_12-_copy.jpg?h=1fab1dfb&amp;itok=7_fiMOsD\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Kamel Mayouf</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tBénévole dévoué, transmetteur de passion et boxeur assidu, Kamel Mayouf a remporté il y a quelques semaines le titre de champion de France vétéran en catégorie -70kg. Une médaille qui récompense les...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/kamel-mayouf\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-07/1c7a7303-enhanced-nr.jpg?h=82d89d2d&amp;itok=M0mAs2Jp\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les championnes de la gymnastique municipale</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLa société municipale de gymnastique Armentières a fait éclore des championnes lors des championnats de Belfort. Elle se classe désormais parmi les plus prestigieux clubs Français de gym acrobatique....\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-championnes-de-la-gymnastique-municipale\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-07/442437379_840923421399049_4255252482708051383_n.jpg?h=6660d6c8&amp;itok=9qX4VZlO\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le club savate boxe française forme des champions(nes)</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tUne année de consécration pour le club savate boxe française qui a eut l'honneur de recevoir le Label performance Or et le Label Jeunes Or par la Fédération Française de savate boxe française en 2024....\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-club-savate-boxe-francaise-forme-des-championsnes\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-11/portrait_goussen.jpg?h=a164d64d&amp;itok=zjNqHsQn\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Régis et Brigitte Goussen</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tUne page se tourne bientôt pour Brigitte et Régis Goussen, deux visages bien connus des Armentiérois(es), propriétaires de la boucherie – charcuterie « Au Sanglier » depuis près de 36 ans.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/regis-et-brigitte-goussen\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-04/1c7a8575_2.jpg?h=d701ec74&amp;itok=qyOQILlZ\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Sandie Louchez et Dany Delattaignant</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tSandie Louchez et Dany Delattaignant résident ensemble dans le quartier du Bizet. Depuis janvier, ils se sont lancés dans une aventure culturelle en créant leur association nommée « Les Barjes...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/sandie-louchez-et-dany-delattaignant\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-09/1c7a5629-3.jpg?h=85ff340b&amp;itok=WSRJjXzi\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Olivier Massa</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tDepuis un an, Olivier Massa dirige l’ESAT d’Armentières. À 53 ans, ce professionnel engagé place l’humain au cœur de toutes ses actions. Un parcours riche, guidé par une conviction forte : chacun a sa...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/olivier-massa\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-02/1c7a4737_custom.jpg?h=902ce809&amp;itok=hW5onFs9\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Patrick et Christel Fontana</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tPendant quatre décennies, Patrick et Christel ont tenu bien plus qu’une boutique de fleurs à Armentières. Ils ont accompagné les joies, consolé les peines, vu grandir des familles entières et tissé...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/patrick-et-christel-fontana\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-04/1c7a3151_copy.jpg?h=be312ab8&amp;itok=fE0D6Ao2\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Ombeline Gille</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tEntre lutte contre le gaspillage et inclusion sociale, Ombeline Gille redonne des couleurs aux légumes oubliés et une place de choix à celles et ceux que la société laisse parfois de côté.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/ombeline-gille\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-05/arlette_joly.jpg?h=2abd701f&amp;itok=onqkyg7o\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Arlette Joly</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe 22 avril dernier, Arlette Joly a célébré ses 90 ans. Un cap mémorable qui précède de peu un autre événement historique : le centenaire de l'établissement familial dans deux ans. Situé en plein...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/arlette-joly\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-10/1c7a3217.jpg?h=0414936a&amp;itok=Io97hNQm\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Éric Février</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tÀ soixante-huit ans, Éric Février incarne l'esprit du bénévolat et du don de soi. Entre un parcours professionnel mené à la Sécurité Sociale et un engagement associatif frôlant les cinquante heures...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/eric-fevrier\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-10/1c7a3203.jpg?h=909cf365&amp;itok=We9ny0Rf\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Baptiste Brulant</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tParmi les 6 finalistes nationaux en lice pour le prix du meilleur opticien 2026, c’est Baptiste Brulant, gérant d’Optique Barbry, situé en centre-ville, qui remporte le prestigieux trophée.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/baptiste-brulant\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Ils sont bénévoles, sportifs, artisans, commerçants, artistes et ils sont habitants(tes) ou acteurs de la Ville. Découvrez-les !\nDominique Laire\nElle se rend chaque semaine au chevet des malades pour leur apporter un peu de chaleur humaine...\nLire la suite\nHéline Bayard\nChanger le monde commence par soi-même. Héline Bayard nous raconte sa vie sobre et (presque) sans déchets...\nLire la suite\nSerge Foor\nIl est un donneur chevronné depuis 25 ans. Serge Foor nous parle de son engagement pour le don de sang...\nLire la suite\nUn chapitre se termine pour Fabrice Leleu\nCommerçant emblématique, Fabrice Leleu, gérant de la librairie Majuscule, a pris sa retraite.\nLire la suite\nJohan Leynaud\nDepuis son plus jeune âge, Johan Leynaud savait quelle réponse apporter aux adultes qui le questionnaient sur son futur métier : « quand je serai grand, je voudrais dessiner ! » Pari...\nLire la suite\nCharlotte Devolder\nCharlotte Devolder pédale depuis 20 ans, cette jeune athlète Armentiéroise passionnée du deux roues vient de remporter en juillet dernier le titre de championne de France.\nLire la suite\nMarion Marchand\nNous l’avions rencontrée pour la première fois au ReX, musée d’histoire locale, dans le cadre de son inscription à l’élection de la Reine des Nieulles. Deux mois plus tard, nous retrouvons Marion,...\nLire la suite\nFabien Deprince\nDepuis le mois de septembre, Fabien Deprince est le nouveau coordinateur général du club Léo-Lagrange. Passionné et investi au sein du club depuis son plus jeune âge, il est aujourd’hui fier de...\nLire la suite\nNoëmie Lekraie\nNoëmie Lekraie, Directrice du Centre social Salengro et créatrice de liens entre les habitants.\nLire la suite\nKamel Mayouf\nBénévole dévoué, transmetteur de passion et boxeur assidu, Kamel Mayouf a remporté il y a quelques semaines le titre de champion de France vétéran en catégorie -70kg. Une médaille qui récompense les...\nLire la suite\nLes championnes de la gymnastique municipale\nLa société municipale de gymnastique Armentières a fait éclore des championnes lors des championnats de Belfort. Elle se classe désormais parmi les plus prestigieux clubs Français de gym acrobatique....\nLire la suite\nLe club savate boxe française forme des champions(nes)\nUne année de consécration pour le club savate boxe française qui a eut l'honneur de recevoir le Label performance Or et le Label Jeunes Or par la Fédération Française de savate boxe française en 2024....\nLire la suite\nRégis et Brigitte Goussen\nUne page se tourne bientôt pour Brigitte et Régis Goussen, deux visages bien connus des Armentiérois(es), propriétaires de la boucherie – charcuterie « Au Sanglier » depuis près de 36 ans.\nLire la suite\nSandie Louchez et Dany Delattaignant\nSandie Louchez et Dany Delattaignant résident ensemble dans le quartier du Bizet. Depuis janvier, ils se sont lancés dans une aventure culturelle en créant leur association nommée « Les Barjes...\nLire la suite\nOlivier Massa\nDepuis un an, Olivier Massa dirige l’ESAT d’Armentières. À 53 ans, ce professionnel engagé place l’humain au cœur de toutes ses actions. Un parcours riche, guidé par une conviction forte : chacun a sa...\nLire la suite\nPatrick et Christel Fontana\nPendant quatre décennies, Patrick et Christel ont tenu bien plus qu’une boutique de fleurs à Armentières. Ils ont accompagné les joies, consolé les peines, vu grandir des familles entières et tissé...\nLire la suite\nOmbeline Gille\nEntre lutte contre le gaspillage et inclusion sociale, Ombeline Gille redonne des couleurs aux légumes oubliés et une place de choix à celles et ceux que la société laisse parfois de côté.\nLire la suite\nArlette Joly\nLe 22 avril dernier, Arlette Joly a célébré ses 90 ans. Un cap mémorable qui précède de peu un autre événement historique : le centenaire de l'établissement familial dans deux ans. Situé en plein...\nLire la suite\nÉric Février\nÀ soixante-huit ans, Éric Février incarne l'esprit du bénévolat et du don de soi. Entre un parcours professionnel mené à la Sécurité Sociale et un engagement associatif frôlant les cinquante heures...\nLire la suite\nBaptiste Brulant\nParmi les 6 finalistes nationaux en lice pour le prix du meilleur opticien 2026, c’est Baptiste Brulant, gérant d’Optique Barbry, situé en centre-ville, qui remporte le prestigieux trophée.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/Domonique%20Laire%20-%20Blouse%20rose.jpg?h=089f5c18&itok=z8gpGX94",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/heline%20banniere.jpg?h=85045ae3&itok=bm7q2uAO",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/Serge%20Foor%20don%20de%20sang%202-%20Copie.jpg?h=1577dbb2&itok=pTZlWIsj",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-03/Ouvrir.jpg?h=1c103870&itok=cLsttOyY",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-04/123A0040.jpg?h=60400859&itok=shzEessC",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-09/charlotte.jpg?h=97c2ecd5&itok=yrBWfWVd",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-10/1c7a9222_copy.jpg?h=2d624d20&itok=xaCzL8bR",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-01/1c7a1207.jpg?h=cd8e4f37&itok=3VScLToR",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-04/1c7a9457-2.jpg?h=37e87cdc&itok=ywzXiYs0",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-07/kamel_mayouf_12-_copy.jpg?h=1fab1dfb&itok=7_fiMOsD",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-07/1c7a7303-enhanced-nr.jpg?h=82d89d2d&itok=M0mAs2Jp",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-07/442437379_840923421399049_4255252482708051383_n.jpg?h=6660d6c8&itok=9qX4VZlO",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-11/portrait_goussen.jpg?h=a164d64d&itok=zjNqHsQn",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-04/1c7a8575_2.jpg?h=d701ec74&itok=qyOQILlZ",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-09/1c7a5629-3.jpg?h=85ff340b&itok=WSRJjXzi",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-02/1c7a4737_custom.jpg?h=902ce809&itok=hW5onFs9",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-04/1c7a3151_copy.jpg?h=be312ab8&itok=fE0D6Ao2",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-05/arlette_joly.jpg?h=2abd701f&itok=onqkyg7o",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-10/1c7a3217.jpg?h=0414936a&itok=Io97hNQm",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-10/1c7a3203.jpg?h=909cf365&itok=We9ny0Rf",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/dominique-laire",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/heline-bayard",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/serge-foor",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/un-chapitre-se-termine-pour-fabrice-leleu",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/johan-leynaud",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/charlotte-devolder",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/marion-marchand-0",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/fabien-deprince",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/noemie-lekraie",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/kamel-mayouf",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-championnes-de-la-gymnastique-municipale",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-club-savate-boxe-francaise-forme-des-championsnes",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/regis-et-brigitte-goussen",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/sandie-louchez-et-dany-delattaignant",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/olivier-massa",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/patrick-et-christel-fontana",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/ombeline-gille",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/arlette-joly",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/eric-fevrier",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/baptiste-brulant",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:18:57"
+}

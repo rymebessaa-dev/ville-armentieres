@@ -7,6 +7,8 @@
 | `docs/adr/` | Décisions d'architecture (Architecture Decision Records) |
 | `docs/migration/` | Tableau de correspondance ancien site → nouveau modèle, inventaire des contenus |
 | [`socle-modules.md`](socle-modules.md) | Modules contrib du socle et leur configuration |
+| [`modele-contenu.md`](modele-contenu.md) | Types de contenu, champs et composants |
+| [`migration/contenu-scrape.md`](migration/contenu-scrape.md) | Import du contenu scrapé : commandes, correspondance, limites |
 
 ## Roadmap
 

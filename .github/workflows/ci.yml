@@ -53,6 +53,9 @@ jobs:
       - name: PHPStan
         run: vendor/bin/phpstan analyse --no-progress --memory-limit=1G
 
+      - name: Tests unitaires
+        run: vendor/bin/phpunit -c web/core web/modules/custom
+
   installation:
     name: Installation depuis la configuration
     runs-on: ubuntu-latest

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.ville-armentieres.fr/la-programmation",
+  "slug": "la-programmation",
+  "title": "La programmation | Ville d'Armentières",
+  "h1": "La programmation",
+  "meta_description": "Retrouvez ici toute la programmation de l'édition 2026 de la Fête des Nieulles.",
+  "og_image": "",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Fête des Nieulles",
+      "href": "https://www.ville-armentieres.fr/fete-des-nieulles"
+    },
+    {
+      "text": "Fête des Nieulles 2026",
+      "href": "https://www.ville-armentieres.fr/fete-des-nieulles-2026"
+    },
+    {
+      "text": "La programmation"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Retrouvez ici toute la programmation de l'édition 2026 de la Fête des Nieulles.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-08/apm001_par_quentin_merveillie_0.jpg?h=4e0a7ff1&amp;itok=6ri6mlmX\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Soirée Électro</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tEn ouverture de cette édition 2026, Art Point M investit la place Saint-Vaast pour une grande soirée consacrée aux musiques électroniques.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/soiree-electro\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Retrouvez ici toute la programmation de l'édition 2026 de la Fête des Nieulles.\nSoirée Électro\nEn ouverture de cette édition 2026, Art Point M investit la place Saint-Vaast pour une grande soirée consacrée aux musiques électroniques.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2026-08/apm001_par_quentin_merveillie_0.jpg?h=4e0a7ff1&itok=6ri6mlmX",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/soiree-electro",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:47:43"
+}

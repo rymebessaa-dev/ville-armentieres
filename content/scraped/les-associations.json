@@ -1,0 +1,52 @@
+{
+  "url": "https://www.ville-armentieres.fr/les-associations",
+  "slug": "les-associations",
+  "title": "Les associations | Ville d'Armentières",
+  "h1": "Les associations",
+  "meta_description": "Vous êtes une association ? Ou à la recherche d'une association ? Vous êtes au bon endroit !",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-11/6583%20%281%29%20copy.jpg?itok=SjbKIv92",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Les associations"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Vous êtes une association ? Ou à la recherche d'une association ? Vous êtes au bon endroit !</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/maison%20des%20associations.jpg?h=2a668c17&amp;itok=C-Sf_Pfk\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>La Maison des associations</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe service « Maison des associations » est un lieu « ressources » pour les associations ainsi que pour les particuliers en recherche d’informations.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/la-maison-des-associations\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/d%C3%A9marches1.jpg?h=06f6671c&amp;itok=9VngMVif\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les démarches - Association</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tVous êtes une association ? Retrouvez toutes les démarches liées à la vie associative dans cet abécédaire.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-demarches-association\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/annuaire.jpg?h=2a668c17&amp;itok=Ba8VeQxb\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Annuaire des associations</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tToutes les associations armentiéroises se trouvent ici, en quelques clics.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/annuaire-des-associations\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Vous êtes une association ? Ou à la recherche d'une association ? Vous êtes au bon endroit !\nLa Maison des associations\nLe service « Maison des associations » est un lieu « ressources » pour les associations ainsi que pour les particuliers en recherche d’informations.\nLire la suite\nLes démarches - Association\nVous êtes une association ? Retrouvez toutes les démarches liées à la vie associative dans cet abécédaire.\nLire la suite\nAnnuaire des associations\nToutes les associations armentiéroises se trouvent ici, en quelques clics.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/maison%20des%20associations.jpg?h=2a668c17&itok=C-Sf_Pfk",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/d%C3%A9marches1.jpg?h=06f6671c&itok=9VngMVif",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/annuaire.jpg?h=2a668c17&itok=Ba8VeQxb",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/la-maison-des-associations",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-demarches-association",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/annuaire-des-associations",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:22:55"
+}

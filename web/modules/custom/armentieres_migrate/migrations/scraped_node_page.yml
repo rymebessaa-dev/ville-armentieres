@@ -1,0 +1,37 @@
+id: scraped_node_page
+label: 'Contenu scrapé : pages'
+migration_tags:
+  - armentieres
+  - scraped
+source:
+  plugin: armentieres_scraped_page
+  # Relatif à la racine web : <projet>/content/scraped.
+  path: '../content/scraped'
+process:
+  type:
+    plugin: default_value
+    default_value: page
+  langcode:
+    plugin: default_value
+    default_value: fr
+  title: title
+  status:
+    plugin: default_value
+    default_value: 1
+  uid:
+    plugin: default_value
+    default_value: 1
+  field_lead: lead
+  field_components:
+    plugin: armentieres_components
+    source: components
+    destination_field: field_components
+  # AD-3 : l'alias du site actuel est repris tel quel, Pathauto n'y touche pas.
+  path/alias: alias
+  path/pathauto:
+    plugin: default_value
+    default_value: 0
+destination:
+  plugin: 'entity:node'
+  default_bundle: page
+migration_dependencies: {}

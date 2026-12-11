@@ -1,0 +1,56 @@
+{
+  "url": "https://www.ville-armentieres.fr/pour-les-enfants",
+  "slug": "pour-les-enfants",
+  "title": "Pour les enfants | Ville d'Armentières",
+  "h1": "Pour les enfants",
+  "meta_description": "En accueil de loisirs ou pendant les vacances, la Ville décline un projet pédagogique ambitieux pour l'éveil des enfants.",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-10/enfant.jpg?itok=EuphqY_V",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Animée",
+      "href": "https://www.ville-armentieres.fr/animee"
+    },
+    {
+      "text": "Activités extra-scolaires",
+      "href": "https://www.ville-armentieres.fr/activites-extra-scolaires"
+    },
+    {
+      "text": "Pour les enfants"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>En accueil de loisirs ou pendant les vacances, la Ville décline un projet pédagogique ambitieux pour l'éveil des enfants.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/centre%20a%C3%A9r%C3%A9%204.jpg?h=e5aec6c8&amp;itok=1uXPTMYp\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les centres de loisirs</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLes centres de loisirs de la ville d’Armentières accueillent les enfants scolarisés, âgés de 2 ans 1/2, 3 ans jusqu'à 11 ans, ou 14 ans selon la période.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-centres-de-loisirs\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/centre%20a%C3%A9r%C3%A9%202.jpg?h=5f8daae9&amp;itok=_mjKEqoA\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Durant les grandes vacances</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLa Ville met en place des accueils de loisirs, appelés également \"centres aérés\" durant les grandes vacances scolaires, ouverts en priorité aux Armentiérois(es). \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/durant-les-grandes-vacances\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/centre%20a%C3%A9r%C3%A9%203.jpg?h=52a743a4&amp;itok=mZKuxjBq\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les mercredis et petites vacances </span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLa Ville met en place des accueils de loisirs, appelés également \"centres aérés\" les mercredis et durant les petites vacances scolaires, ouverts en priorité aux Armentiérois(es). \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-mercredis-et-petites-vacances\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "En accueil de loisirs ou pendant les vacances, la Ville décline un projet pédagogique ambitieux pour l'éveil des enfants.\nLes centres de loisirs\nLes centres de loisirs de la ville d’Armentières accueillent les enfants scolarisés, âgés de 2 ans 1/2, 3 ans jusqu'à 11 ans, ou 14 ans selon la période.\nLire la suite\nDurant les grandes vacances\nLa Ville met en place des accueils de loisirs, appelés également \"centres aérés\" durant les grandes vacances scolaires, ouverts en priorité aux Armentiérois(es).\nLire la suite\nLes mercredis et petites vacances\nLa Ville met en place des accueils de loisirs, appelés également \"centres aérés\" les mercredis et durant les petites vacances scolaires, ouverts en priorité aux Armentiérois(es).\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/centre%20a%C3%A9r%C3%A9%204.jpg?h=e5aec6c8&itok=1uXPTMYp",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/centre%20a%C3%A9r%C3%A9%202.jpg?h=5f8daae9&itok=_mjKEqoA",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/centre%20a%C3%A9r%C3%A9%203.jpg?h=52a743a4&itok=mZKuxjBq",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/les-centres-de-loisirs",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/durant-les-grandes-vacances",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-mercredis-et-petites-vacances",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:31:19"
+}

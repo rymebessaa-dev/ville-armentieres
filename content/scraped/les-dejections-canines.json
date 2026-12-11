@@ -1,0 +1,44 @@
+{
+  "url": "https://www.ville-armentieres.fr/les-dejections-canines",
+  "slug": "les-dejections-canines",
+  "title": "Les déjections canines | Ville d'Armentières",
+  "h1": "Les déjections canines",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-07/crotte%20de%20chien%20trottoir.jpg?itok=7MfHc0HR",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "La propreté urbaine, l'affaire de tous !",
+      "href": "https://www.ville-armentieres.fr/la-proprete-urbaine-laffaire-de-tous"
+    },
+    {
+      "text": "Les déjections canines"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p><span>Les propriétaires de chien doivent veiller à ce que ce dernier ne souille pas l’espace public : rues, trottoirs, caniveaux, espaces verts.</span></p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>Des distributeurs à votre disposition</h2>\n<p><span>Par ses <strong>39 distributeurs</strong> la ville met gracieusement à disposition des propriétaires de chiens des sachets destinés au ramassage des déjections sur l’ensemble de son territoire.</span></p>\n<p><span>En effet, il est aujourd’hui obligatoire de ramasser les déjections de chiens par tout moyen à la convenance du propriétaire (sachets, pinces ...).</span></p>\n<p>\n </p>\n<h2><span>Sensibilisation et verbalisation</span></h2>\n<p><span>Après de nombreuses campagnes de sensibilisation, les Agents de Surveillance de la Voie Publique (ASVP) interviennent désormais en cas de non-respect de ces règles.</span></p>\n<p><span>Un procès-verbal et un titre de recettes, s'élevant aujourd'hui à <strong>237€</strong>, pourra être dressé aux propriétaires indélicats de chiens, pris en flagrant délit par les agents verbalisateurs.</span></p>\n</div>\n<div class=\"highlight module shadow highlight__has-icon\"><h2 class=\"highlight__head text-icon mb-4\"><i aria-hidden=\"true\"><img alt=\"\" src=\"/sites/default/files/2022-10/icone_contact_0.svg\"/></i><span class=\"mb-0 highlight__head__text\">Contact</span></h2><div class=\"highlight__content\"><h3>Service Proximité</h3><p><span>29, rue Jean Jaurès<br/>\n59280 Armentières </span></p><p><strong>Horaires d'ouverture :</strong><br/>\nDu lundi au vendredi, de 8h30 à 12h et de 13h30 à 17h</p><p>Téléphone : <span><a href=\"tel:+33361760840\">03 61 76 08 40</a><br/><span class=\"spamspan\"><span class=\"u\">proximite</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">ville-armentieres<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (Écrire au service Proximité)</span></span></span></p></div></div>\n</div>\n</div>\n</article>",
+  "body_text": "Les propriétaires de chien doivent veiller à ce que ce dernier ne souille pas l’espace public : rues, trottoirs, caniveaux, espaces verts.\nDes distributeurs à votre disposition\nPar ses\n39 distributeurs\nla ville met gracieusement à disposition des propriétaires de chiens des sachets destinés au ramassage des déjections sur l’ensemble de son territoire.\nEn effet, il est aujourd’hui obligatoire de ramasser les déjections de chiens par tout moyen à la convenance du propriétaire (sachets, pinces ...).\nSensibilisation et verbalisation\nAprès de nombreuses campagnes de sensibilisation, les Agents de Surveillance de la Voie Publique (ASVP) interviennent désormais en cas de non-respect de ces règles.\nUn procès-verbal et un titre de recettes, s'élevant aujourd'hui à\n237€\n, pourra être dressé aux propriétaires indélicats de chiens, pris en flagrant délit par les agents verbalisateurs.\nContact\nService Proximité\n29, rue Jean Jaurès\n59280 Armentières\nHoraires d'ouverture :\nDu lundi au vendredi, de 8h30 à 12h et de 13h30 à 17h\nTéléphone :\n03 61 76 08 40\nproximite\nville-armentieres\n[point]\nfr\n(Écrire au service Proximité)",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2022-10/icone_contact_0.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "tel:+33361760840",
+      "text": "03 61 76 08 40"
+    }
+  ],
+  "scraped_at": "2026-12-09T12:12:30"
+}

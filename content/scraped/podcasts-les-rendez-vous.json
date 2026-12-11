@@ -1,0 +1,43 @@
+{
+  "url": "https://www.ville-armentieres.fr/podcasts-les-rendez-vous",
+  "slug": "podcasts-les-rendez-vous",
+  "title": "Podcasts : les rendez-vous | Ville d'Armentières",
+  "h1": "Podcasts : les rendez-vous",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2024-06/visuel%20rendez%20vous.png?itok=dpRd2kt1",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "L'offre culturelle",
+      "href": "https://www.ville-armentieres.fr/loffre-culturelle"
+    },
+    {
+      "text": "Médiathèque l'Albatros",
+      "href": "https://www.ville-armentieres.fr/mediatheque-lalbatros"
+    },
+    {
+      "text": "Les podcasts de la médiathèque",
+      "href": "https://www.ville-armentieres.fr/les-podcasts-de-la-mediatheque"
+    },
+    {
+      "text": "Podcasts : les rendez-vous"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p><span><span><span><span>Une présentation originale des événements marquants de notre programmation culturelle : rencontres d’auteurs, concerts, spectacles...</span></span></span></span></p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>Les derniers podcasts publiés</h2>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"b6accf34-0cbb-4704-b6f0-79909eedba99\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>La journée polar</h3>\n</div>\n<p class=\"media-content-duration\">Durée : 2 minutes 46 secondes</p>\n<div class=\"media-content-video\" id=\"6245\"></div>\n</div>\n</div>\n</div>\n</div>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"2ce2004b-227a-4329-8ed6-d643a7a48888\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>Rencontre avec F. Joseph et M. Alonso</h3>\n</div>\n<p class=\"media-content-duration\">Durée : 3 minutes 3 secondes</p>\n<div class=\"media-content-video\" id=\"6246\"></div>\n</div>\n</div>\n</div>\n</div>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"80bc0c25-8ae8-4611-a2fa-1b9fa65f7f47\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>Demandons l'impossible au Vivat</h3>\n</div>\n<p class=\"media-content-duration\">Durée : 2 minutes 5 secondes</p>\n<div class=\"media-content-video\" id=\"6247\"></div>\n</div>\n</div>\n</div>\n</div>\n<h2>Tous les podcasts</h2>\n<p>Retrouver l'intégralité des podcasts \"Rendez-vous\" sur la chaine Youtube de la ville d'Armentières.</p>\n</div>\n<div class=\"call-to-action\">\n<a class=\"btn btn-primary\" href=\"https://www.youtube.com/watch?v=o8pWi29LnYk&amp;list=PL4VyJDkiAjtH5xypHVKySu54yUWmZ5c5Q\" target=\"_blank\" title=\"Armentieres TV - Nouvelle fenêtre\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tArmentieres TV\n\t\t\t\t\t\t\t</a>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Une présentation originale des événements marquants de notre programmation culturelle : rencontres d’auteurs, concerts, spectacles...\nLes derniers podcasts publiés\nLa journée polar\nDurée : 2 minutes 46 secondes\nRencontre avec F. Joseph et M. Alonso\nDurée : 3 minutes 3 secondes\nDemandons l'impossible au Vivat\nDurée : 2 minutes 5 secondes\nTous les podcasts\nRetrouver l'intégralité des podcasts \"Rendez-vous\" sur la chaine Youtube de la ville d'Armentières.\nArmentieres TV",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://www.youtube.com/watch?v=o8pWi29LnYk&list=PL4VyJDkiAjtH5xypHVKySu54yUWmZ5c5Q",
+      "text": "Armentieres TV"
+    }
+  ],
+  "scraped_at": "2026-12-09T13:40:29"
+}

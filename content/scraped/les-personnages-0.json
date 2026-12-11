@@ -1,0 +1,39 @@
+{
+  "url": "https://www.ville-armentieres.fr/les-personnages-0",
+  "slug": "les-personnages-0",
+  "title": "Les personnages | Ville d'Armentières",
+  "h1": "Les personnages",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2024-05/3_fi_14913_mariage.jpg?itok=-tc8CZmO",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "Découvrir Armentières",
+      "href": "https://www.ville-armentieres.fr/decouvrir-armentieres"
+    },
+    {
+      "text": "Découvrir l'histoire de la Ville",
+      "href": "https://www.ville-armentieres.fr/decouvrir-lhistoire-de-la-ville"
+    },
+    {
+      "text": "Les personnages"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Découvrez en vidéo les portraits de ces personnages qui ont fait et marqué l'histoire d'Armentières...</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2><strong>Gustave Lambin, l'historien et poète</strong></h2>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"3f5062f8-9bc6-487b-ab20-0a7486507ce9\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>Gustave Lambin</h3>\n</div>\n<div class=\"media-content-video\" id=\"5936\"></div>\n</div>\n</div>\n</div>\n</div>\n<p> </p>\n<h2><strong>Marie Louise Mahieu, la patronne d'usine textile</strong></h2>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"311889d2-bc2a-4be5-a9af-0b79d8a9bac4\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>Marie Louise Mahieu</h3>\n</div>\n<div class=\"media-content-video\" id=\"5937\"></div>\n</div>\n</div>\n</div>\n</div>\n<h2><strong>Lamoral d'Egmont, le seigneur décapité</strong></h2>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"c3fd8f98-b5a4-4baa-b35a-f6d4512c4f9b\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>Lamoral d'Egmont</h3>\n</div>\n<div class=\"media-content-video\" id=\"5938\"></div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"gallery-links module shadow overflow\">\n<h2 class=\"text-icon\">\n<i aria-hidden=\"true\" data-icon=\"link\"></i>\n<span>Et bien d'autres...</span>\n</h2>\n<ul class=\"links__list\">\n<li class=\"links__list__item\">\n<a href=\"https://www.youtube.com/playlist?list=PL4VyJDkiAjtFLQCK2HCSeMlN-yGg2ngVF\" target=\"_blank\" title=\"Les autres portraits sont à retrouver ici. - Nouvelle fenêtre\">\n<span>Les autres portraits sont à retrouver ici.</span>\n<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Découvrez en vidéo les portraits de ces personnages qui ont fait et marqué l'histoire d'Armentières...\nGustave Lambin, l'historien et poète\nGustave Lambin\nMarie Louise Mahieu, la patronne d'usine textile\nMarie Louise Mahieu\nLamoral d'Egmont, le seigneur décapité\nLamoral d'Egmont\nEt bien d'autres...\nLes autres portraits sont à retrouver ici.",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://www.youtube.com/playlist?list=PL4VyJDkiAjtFLQCK2HCSeMlN-yGg2ngVF",
+      "text": "Les autres portraits sont à retrouver ici."
+    }
+  ],
+  "scraped_at": "2026-12-09T13:36:45"
+}

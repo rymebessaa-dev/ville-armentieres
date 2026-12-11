@@ -1,0 +1,871 @@
+{
+  "url": "https://www.ville-armentieres.fr/sitemap",
+  "slug": "sitemap",
+  "title": "Plan du site | Ville d'Armentières",
+  "h1": "Plan du site",
+  "meta_description": "",
+  "og_image": "",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Plan du site"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div class=\"sitemap\">\n<div class=\"sitemap-item sitemap-plugin--menu sitemap-item--menu-main\">\n<h2>Navigation principale</h2>\n<div>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/348\" href=\"/pratique\">Pratique</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/411\" href=\"/etat-civil\">État-civil</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/699\" href=\"/carte-didentite\">Cartes d'identité</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/713\" href=\"/passeport\">Passeports</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/694\" href=\"/les-demarches-etat-civil\">Toutes les démarches</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/666\" href=\"/le-cimetiere\">Cimetière</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/674\" href=\"/recensement-de-la-population\">Recensement population</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/344\" href=\"/urbanisme-et-logement\">Urbanisme et logement</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/816\" href=\"/le-guichet-numerique-des-autorisations-durbanisme-0\">Guichet autorisations d'urbanisme</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/830\" href=\"/le-plan-local-durbanisme-plu\">Plan local d’urbanisme</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/742\" href=\"/le-service-logement\">Service logement</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/745\" href=\"/trouver-un-logement-social\">Trouver un logement social</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/708\" href=\"/les-demarches-urbanisme-et-logement\">Toutes les démarches</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/412\" href=\"/emploi\">Emploi</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/783\" href=\"/la-ville-recrute\">Recrutements &amp; stages</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/716\" href=\"/les-acteurs-du-territoire\">Acteurs du territoire</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1145\" href=\"/les-agences-dinterim-darmentieres-0\">Agences d'intérim</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/2385\" href=\"/tissage-des-solidarites\">Tissage des solidarités</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/413\" href=\"/famille\">Famille</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/511\" href=\"/le-guichet-unique-0\">Guichet unique</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/462\" href=\"/service-petite-enfance\">Petite enfance</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/516\" href=\"/lenfance\">Enfance</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/414\" href=\"/etre-jeune-armentieres\">Jeunesse</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/517\" href=\"/la-vie-lecole\">Éducation</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/518\" href=\"/la-restauration-municipale-0\">Restauration municipale</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/415\" href=\"/se-deplacer\">Se déplacer</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/828\" href=\"/une-demarche-globale-des-atouts-pour-tous\">Une démarche globale</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/874\" href=\"/la-mobilite-des-le-plus-jeune-age\">La mobilité dès le plus jeune âge</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1597\" href=\"/mobilites-douces-actives-bas-carbone-pourquoi-pas-vous\">Mobilités douces, pourquoi pas vous ?</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/886\" href=\"/sensibilisation\">Sensibilisation</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/2012\" href=\"/trottinettes-et-velos-electriques-en-libre-service-1\">Trottinettes et vélos électriques en libre-service</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/873\" href=\"/focus-sur-le-pdies\">Focus sur le PDIES</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/746\" href=\"/stationnements-et-securite\">Stationnements et sécurité</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/911\" href=\"/promenades-urbaines-0\">Promenades urbaines</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/706\" href=\"/outils-numeriques\">Outils numériques</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/710\" href=\"/portails-numeriques\">Portails numériques</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/711\" href=\"/assistance-numerique\">Assistance numérique</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1103\" href=\"/stationnement-et-infractions\">Stationnement et infractions</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1108\" href=\"/fibre-optique-et-antennes-relais\">Fibre optique et antennes</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/804\" href=\"/connaissez-vous-acceo\">Découvrir Acceo</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/807\" href=\"/le-paiement-en-ligne\">Paiements en ligne</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1112\" href=\"/acces-informatique-et-internet\">Accès informatique et internet</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/417\" href=\"/cadre-de-vie-0\">Cadre de vie</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/665\" href=\"/une-police-municipale-mutualisee\">Police municipale</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/675\" href=\"/tranquillite-publique-0\">Tranquillité publique</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/2948\" href=\"/des-caniparcs-pour-nos-amis-4-pattes\">Parcs canins</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/925\" href=\"/le-demarchage-commercial\">Démarchage commercial</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1132\" href=\"/bruits-diurnes-et-nocturnes-la-reglementation\">Réglementation des bruits</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/2078\" href=\"/demande-dintervention-aupres-des-services-municipaux-0\">Signalements</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1648\" href=\"/occupation-du-domaine-public\">Occupation du domaine public</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/438\" href=\"/la-proprete-urbaine-laffaire-de-tous\">Propreté</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/639\" href=\"/la-proprete-urbaine\">Propreté urbaine</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/647\" href=\"/la-collecte-des-dechets-menagers\">Collecte des déchets ménagers</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/648\" href=\"/les-dechetteries-et-les-encombrants-sur-rendez-vous\">Déchetteries et encombrants</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/640\" href=\"/les-dejections-canines\">Déjections canines</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/649\" href=\"/les-megots-de-cigarette\">Mégots</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1731\" href=\"/une-brigade-pour-veiller-la-proprete\">Brigade du cadre de vie</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1893\" href=\"/vivons-les-jo-ensemble\">Vivons les JO ensemble</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/2675\" href=\"/incollables-sur-les-jo\">Notre exposition</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/2453\" href=\"/olivia-peytour\">Olivia Peytour, relais flamme</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/2477\" href=\"/les-epreuves-de-hand-et-de-basket-dans-le-nord\">Le hand et basket à Lille</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1904\" href=\"/programmation-de-lete\">Programmation de l'été</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/2710\" href=\"/en-juillet\">Les activités de juillet</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/2711\" href=\"/en-aout\">Les activités en août</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1895\" href=\"/armentieres-ville-sportive\">Armentières, ville sportive</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/1024\" href=\"/armentieres-terre-de-jeux\">Terre de jeux</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1899\" href=\"/terre-de-champions\">Terre de champions</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/654\" href=\"/les-associations-sportives\">Les associations sportives</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1896\" href=\"/jeux-paralympiques\">Jeux paralympiques</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/2706\" href=\"/les-jeux-paralympiques-en-direct-de-la-mediatheque\">En direct de la Médiathèque</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1897\" href=\"/liens-utiles\">Liens utiles</a>\n<ul>\n<li>\n<a href=\"https://olympics.com/fr/paris-2024\">Site des JO Paris 2024</a>\n</li>\n<li>\n<a href=\"https://tickets.paris2024.org/?utm_source=site_org&amp;utm_medium=website&amp;utm_campaign=GTWA_menuburger&amp;utm_terms=visitors\">Billetterie officielle</a>\n</li>\n<li>\n<a href=\"https://www.lillemetropole.fr/jeux-olympiques-et-paralympiques-de-2024\">Les jeux dans la MEL</a>\n</li>\n<li>\n<a href=\"https://www.sports.gouv.fr/jeux-olympiques-et-paralympiques-742\">Site du Ministère des sports</a>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/131\" href=\"/citoyenne\">Citoyenne</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/432\" href=\"/votre-mairie\">Votre mairie</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/660\" href=\"/les-elus-municipaux\">Élus municipaux</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/585\" href=\"/conseil-municipal\">Conseil municipal</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/656\" href=\"/expressions-politiques\">Expressions politiques</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1733\" href=\"/actes-administratifs\">Actes administratifs</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/725\" href=\"/le-budget-communal\">Budget de la Ville</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/782\" href=\"/les-marches-publics\">Marchés publics</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/3722\" href=\"/laffichage-libre\">Affichage libre</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/433\" href=\"/democratie-participative-0\">Démocratie participative</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/914\" href=\"/la-democratie-participative\">Présentation</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/515\" href=\"/budget-participatif\">Budget participatif</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/916\" href=\"/les-conseils-participatifs\">Conseils participatifs citoyens</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/435\" href=\"/elections\">Élections</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/746\" href=\"/sinscrire-sur-les-listes-electorales\">S'inscrire sur les listes électorales</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/747\" href=\"/vote-par-procuration\">Vote par procuration</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/686\" href=\"/les-bureaux-de-vote\">Les bureaux de vote</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/436\" href=\"/les-associations\">Associations</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/658\" href=\"/la-maison-des-associations\">Maison des associations</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/650\" href=\"/annuaire-des-associations\">Annuaire des associations</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/710\" href=\"/demande-de-subvention\">Demande de subvention</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/711\" href=\"/promouvoir-votre-evenement\">Promouvoir votre événement</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/709\" href=\"/les-demarches-association\">Toutes les démarches</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/437\" href=\"/point-justice-0\">Point Justice</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/855\" href=\"/presentation-du-point-justice\">Présentation</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/727\" href=\"/les-intervenants\">Les intervenants</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/869\" href=\"/prendre-rendez-vous-au-point-justice\">Prendre rendez-vous</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/870\" href=\"/les-evenements-du-point-justice\">Les événements</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/2066\" href=\"/droits-humains\">Droits humains</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/3258\" href=\"/nos-actions-pour-legalite\">Nos actions pour l'Égalité</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/3257\" href=\"/egalite-femmes-hommes-0\">Égalité Femmes - Hommes</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/724\" href=\"/solidaire-et-sociale\">Solidaire et sociale</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/1472\" href=\"/la-cite-sociale-un-accueil-pour-faciliter-vos-demarches\">Cité sociale</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1988\" href=\"/canicule-inscriptions-au-plan-dalerte-et-durgence-locale\">Plan canicule</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1234\" href=\"/le-ccas\">Le CCAS</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/439\" href=\"/la-sante-et-le-handicap\">Santé et handicap</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/701\" href=\"/le-programme-de-reussite-educative-pre\">Réussite éducative</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/2756\" href=\"/un-accueil-pour-les-femmes-victimes-de-violences\">Accueil Solfa</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/2386\" href=\"/tissage-des-solidarites-0\">Tissage des solidarités</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1117\" href=\"/protection-des-donnees-numeriques\">Protection des données numériques</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/1409\" href=\"/nos-engagements-pour-la-protection-des-donnees\">Engagements &amp; RGPD</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1411\" href=\"/le-delegue-la-protection-des-donnees\">Délégué protection données</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1412\" href=\"/comment-exercer-vos-droits\">Exercer ses droits</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1413\" href=\"/foire-aux-questions\">Foire aux questions</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1414\" href=\"/conseils-informatiques-pour-une-navigation-securisee\">Conseils informatiques</a>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/122\" href=\"/animee\">Animée</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/425\" href=\"/culture\">Culture</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/1170\" href=\"/la-culture-pour-tous\">Accès à la Culture</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/802\" href=\"/les-pratiques-artistiques-0\">Pratiques artistiques</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1205\" href=\"/la-mediatheque-lalbatros\">Médiathèque l'Albatros</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/655\" href=\"/les-associations-culturelles\">Associations culturelles</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1039\" href=\"/le-rex\">Le ReX</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/426\" href=\"/sport-0\">Sport</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/654\" href=\"/les-associations-sportives\">Associations sportives</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1024\" href=\"/armentieres-terre-de-jeux\">Armentières, terre de jeux</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1459\" href=\"/lecole-du-sport\">École du sport</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1033\" href=\"/bienvenue-calyssia\">Centre aquatique Calyssia</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/427\" href=\"/seniors\">Seniors</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/904\" href=\"/la-maison-des-seniors\">Maison des seniors</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/907\" href=\"/les-activites-sportives\">Activités sportives</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1022\" href=\"/la-carte-seniors\">Carte seniors</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1021\" href=\"/les-clubs-recreatifs\">Clubs récréatifs</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/428\" href=\"/associations\">Associations</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/658\" href=\"/la-maison-des-associations\">Maison des associations</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/650\" href=\"/annuaire-des-associations\">Annuaire des associations</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/711\" href=\"/promouvoir-votre-evenement\">Promouvoir un événement</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/429\" href=\"/commerce-artisanat\">Commerce &amp; artisanat</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/773\" href=\"/annuaire-des-commercants\">Annuaire des commerçants</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1788\" href=\"/integrermodifier-lannuaire-des-commercants\">Figurer dans l'annuaire</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1394\" href=\"/les-marches-darmentieres\">Les marchés</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1851\" href=\"/les-fetes-foraines-plaisir-des-petits-et-grands-enfants\">Fêtes foraines</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/430\" href=\"/jeunesse-0\">Jeunesse</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/3279\" href=\"/le-service-jeunesse\">Le service jeunesse</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1301\" href=\"/les-accueils-de-jeunes-et-de-loisirs\">Accueils de jeunes et de loisirs</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/761\" href=\"/le-bureau-information-jeunesse\">Bureau Information Jeunesse</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/762\" href=\"/les-mediateurs-jeunesse\">Médiateurs jeunesse</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/2135\" href=\"/le-conseil-municipal-des-jeunes-1\">Conseil municipal des jeunes</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/431\" href=\"/activites-extra-scolaires\">Activités extra-scolaires</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1074\" href=\"/pour-les-enfants\">Pour les 3-10 ans</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1098\" href=\"/pour-les-jeunes\">Pour les 11 ans et plus</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1128\" href=\"/pratiques-artistiques\">Pratiques artistiques</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1459\" href=\"/lecole-du-sport\">École du sport</a>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/132\" href=\"/attractive\">Attractive</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/440\" href=\"/patrimoine-et-tourisme\">Patrimoine et tourisme</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/990\" href=\"/les-archives-municipales-0\">Archives municipales</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1084\" href=\"/lhistoire-des-edifices-armentierois\">Bâtiments historiques</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1845\" href=\"/balades-urbaines\">Balades urbaines</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1302\" href=\"/loffice-de-tourisme-de-larmentierois\">Office de tourisme</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/442\" href=\"/loffre-culturelle\">Offre culturelle</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1206\" href=\"/mediatheque-lalbatros\">Médiathèque l'Albatros</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1039\" href=\"/le-rex\">Le ReX</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1038\" href=\"/le-vivat\">Le Vivat</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1040\" href=\"/le-cinema-les-lumieres\">Cinéma Les Lumières</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1214\" href=\"/un-musee-de-lhistoire\">Musée anciens combattants</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/443\" href=\"/decouvrir-armentieres\">Découvrir Armentières</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/787\" href=\"/bienvenue-armentieres\">Présentation de la Ville</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1720\" href=\"/decouvrir-lhistoire-de-la-ville\">Histoire de la Ville</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/786\" href=\"/nos-villes-jumelles\">Jumelages</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/797\" href=\"/armentieres-ville-verte\">Armentières, ville verte</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1302\" href=\"/loffice-de-tourisme-de-larmentierois\">Office de tourisme</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/444\" href=\"/developpement-economique-et-grands-projets\">Économie et grands projets</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1739\" href=\"/developpement-economique\">Développement économique</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1217\" href=\"/les-franges-industrielles\">Franges industrielles</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1011\" href=\"/motte-cordonnier\">Motte-Cordonnier</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1697\" href=\"/requalification-du-pont-de-lattargette-et-du-site-gamm-vert\">Le pont de l'Attargette</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/708\" href=\"/transition-ecologique\">Transition écologique</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1605\" href=\"/armentieres-ville-en-transition\">Ville en transition</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/958\" href=\"/la-nature-en-ville\">Nature en ville</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1265\" href=\"/mobilites-durables\">Mobilités durables</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/791\" href=\"/le-cimetiere-de-demain\">Végétalisation du cimetière</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1366\" href=\"/transition-energetique\">Transition énergétique</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/3681\" href=\"/production-et-consommation-durable-reduction-des-dechets\">Consommation durable</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/447\" href=\"/transition-numerique\">Transition numérique</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/2411\" href=\"/un-nouvel-elan-numerique\">Un nouvel élan numérique</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1126\" href=\"/armentieres-ville-connectee\">Armentières, ville connectée</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1127\" href=\"/armentieres-ville-inclusive\">Armentières, ville inclusive</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1130\" href=\"/armentieres-ville-durable\">Armentières, ville durable</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1129\" href=\"/le-numerique-lecole\">Numérique à l’école</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/713\" href=\"/partenaires-du-territoire\">Partenaires du territoire</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/2420\" href=\"/fete-des-nieulles-2026\">Fête des Nieulles 2026</a>\n<ul>\n<li>\n<a href=\"https://www.ville-armentieres.fr/reine-des-nieulles-les-candidates-0\">Reine des Nieulles : les candidates</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/2459\" href=\"/la-programmation\">La programmation</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1497\" href=\"/les-editions-precedentes\">Éditions précédentes</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1496\" href=\"/la-fete-des-nieulles-2025\">L'édition 2025</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/3477\" href=\"/la-fete-des-nieulles-2024\">L'édition 2024</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/3475\" href=\"/la-fete-des-nieulles-2023\">L'édition 2023</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1923\" href=\"/la-fete-des-nieulles-2022\">L'édition 2022</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1924\" href=\"/la-fete-des-nieulles-2017\">L'édition 2017</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1920\" href=\"/la-fete-des-nieulles-2018\">L'édition 2018</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1871\" href=\"/la-fete-des-nieulles-2019\">L'édition 2019</a>\n</li>\n</ul>\n</li>\n<li>\n<a data-drupal-link-system-path=\"taxonomy/term/1498\" href=\"/son-histoire\">Histoire</a>\n<ul>\n<li>\n<a data-drupal-link-system-path=\"node/1946\" href=\"/les-origines\">Les origines</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1947\" href=\"/travers-le-temps\">À travers le temps</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1948\" href=\"/le-biscuit\">Le biscuit</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1949\" href=\"/les-celebrites\">Les célébrités</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1950\" href=\"/les-reines-des-nieulles\">Les Reines des Nieulles</a>\n</li>\n<li>\n<a data-drupal-link-system-path=\"node/1952\" href=\"/les-anecdotes\">Les anecdotes</a>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Navigation principale\nPratique\nÉtat-civil\nCartes d'identité\nPasseports\nToutes les démarches\nCimetière\nRecensement population\nUrbanisme et logement\nGuichet autorisations d'urbanisme\nPlan local d’urbanisme\nService logement\nTrouver un logement social\nToutes les démarches\nEmploi\nRecrutements & stages\nActeurs du territoire\nAgences d'intérim\nTissage des solidarités\nFamille\nGuichet unique\nPetite enfance\nEnfance\nJeunesse\nÉducation\nRestauration municipale\nSe déplacer\nUne démarche globale\nLa mobilité dès le plus jeune âge\nMobilités douces, pourquoi pas vous ?\nSensibilisation\nTrottinettes et vélos électriques en libre-service\nFocus sur le PDIES\nStationnements et sécurité\nPromenades urbaines\nOutils numériques\nPortails numériques\nAssistance numérique\nStationnement et infractions\nFibre optique et antennes\nDécouvrir Acceo\nPaiements en ligne\nAccès informatique et internet\nCadre de vie\nPolice municipale\nTranquillité publique\nParcs canins\nDémarchage commercial\nRéglementation des bruits\nSignalements\nOccupation du domaine public\nPropreté\nPropreté urbaine\nCollecte des déchets ménagers\nDéchetteries et encombrants\nDéjections canines\nMégots\nBrigade du cadre de vie\nVivons les JO ensemble\nNotre exposition\nOlivia Peytour, relais flamme\nLe hand et basket à Lille\nProgrammation de l'été\nLes activités de juillet\nLes activités en août\nArmentières, ville sportive\nTerre de jeux\nTerre de champions\nLes associations sportives\nJeux paralympiques\nEn direct de la Médiathèque\nLiens utiles\nSite des JO Paris 2024\nBilletterie officielle\nLes jeux dans la MEL\nSite du Ministère des sports\nCitoyenne\nVotre mairie\nÉlus municipaux\nConseil municipal\nExpressions politiques\nActes administratifs\nBudget de la Ville\nMarchés publics\nAffichage libre\nDémocratie participative\nPrésentation\nBudget participatif\nConseils participatifs citoyens\nÉlections\nS'inscrire sur les listes électorales\nVote par procuration\nLes bureaux de vote\nAssociations\nMaison des associations\nAnnuaire des associations\nDemande de subvention\nPromouvoir votre événement\nToutes les démarches\nPoint Justice\nPrésentation\nLes intervenants\nPrendre rendez-vous\nLes événements\nDroits humains\nNos actions pour l'Égalité\nÉgalité Femmes - Hommes\nSolidaire et sociale\nCité sociale\nPlan canicule\nLe CCAS\nSanté et handicap\nRéussite éducative\nAccueil Solfa\nTissage des solidarités\nProtection des données numériques\nEngagements & RGPD\nDélégué protection données\nExercer ses droits\nFoire aux questions\nConseils informatiques\nAnimée\nCulture\nAccès à la Culture\nPratiques artistiques\nMédiathèque l'Albatros\nAssociations culturelles\nLe ReX\nSport\nAssociations sportives\nArmentières, terre de jeux\nÉcole du sport\nCentre aquatique Calyssia\nSeniors\nMaison des seniors\nActivités sportives\nCarte seniors\nClubs récréatifs\nAssociations\nMaison des associations\nAnnuaire des associations\nPromouvoir un événement\nCommerce & artisanat\nAnnuaire des commerçants\nFigurer dans l'annuaire\nLes marchés\nFêtes foraines\nJeunesse\nLe service jeunesse\nAccueils de jeunes et de loisirs\nBureau Information Jeunesse\nMédiateurs jeunesse\nConseil municipal des jeunes\nActivités extra-scolaires\nPour les 3-10 ans\nPour les 11 ans et plus\nPratiques artistiques\nÉcole du sport\nAttractive\nPatrimoine et tourisme\nArchives municipales\nBâtiments historiques\nBalades urbaines\nOffice de tourisme\nOffre culturelle\nMédiathèque l'Albatros\nLe ReX\nLe Vivat\nCinéma Les Lumières\nMusée anciens combattants\nDécouvrir Armentières\nPrésentation de la Ville\nHistoire de la Ville\nJumelages\nArmentières, ville verte\nOffice de tourisme\nÉconomie et grands projets\nDéveloppement économique\nFranges industrielles\nMotte-Cordonnier\nLe pont de l'Attargette\nTransition écologique\nVille en transition\nNature en ville\nMobilités durables\nVégétalisation du cimetière\nTransition énergétique\nConsommation durable\nTransition numérique\nUn nouvel élan numérique\nArmentières, ville connectée\nArmentières, ville inclusive\nArmentières, ville durable\nNumérique à l’école\nPartenaires du territoire\nFête des Nieulles 2026\nReine des Nieulles : les candidates\nLa programmation\nÉditions précédentes\nL'édition 2025\nL'édition 2024\nL'édition 2023\nL'édition 2022\nL'édition 2017\nL'édition 2018\nL'édition 2019\nHistoire\nLes origines\nÀ travers le temps\nLe biscuit\nLes célébrités\nLes Reines des Nieulles\nLes anecdotes",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/pratique",
+      "text": "Pratique"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/etat-civil",
+      "text": "État-civil"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/carte-didentite",
+      "text": "Cartes d'identité"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/passeport",
+      "text": "Passeports"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-demarches-etat-civil",
+      "text": "Toutes les démarches"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-cimetiere",
+      "text": "Cimetière"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/recensement-de-la-population",
+      "text": "Recensement population"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/urbanisme-et-logement",
+      "text": "Urbanisme et logement"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-guichet-numerique-des-autorisations-durbanisme-0",
+      "text": "Guichet autorisations d'urbanisme"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-plan-local-durbanisme-plu",
+      "text": "Plan local d’urbanisme"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-service-logement",
+      "text": "Service logement"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/trouver-un-logement-social",
+      "text": "Trouver un logement social"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-demarches-urbanisme-et-logement",
+      "text": "Toutes les démarches"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/emploi",
+      "text": "Emploi"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-ville-recrute",
+      "text": "Recrutements & stages"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-acteurs-du-territoire",
+      "text": "Acteurs du territoire"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-agences-dinterim-darmentieres-0",
+      "text": "Agences d'intérim"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/tissage-des-solidarites",
+      "text": "Tissage des solidarités"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/famille",
+      "text": "Famille"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-guichet-unique-0",
+      "text": "Guichet unique"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/service-petite-enfance",
+      "text": "Petite enfance"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/lenfance",
+      "text": "Enfance"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/etre-jeune-armentieres",
+      "text": "Jeunesse"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-vie-lecole",
+      "text": "Éducation"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-restauration-municipale-0",
+      "text": "Restauration municipale"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/se-deplacer",
+      "text": "Se déplacer"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/une-demarche-globale-des-atouts-pour-tous",
+      "text": "Une démarche globale"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-mobilite-des-le-plus-jeune-age",
+      "text": "La mobilité dès le plus jeune âge"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/mobilites-douces-actives-bas-carbone-pourquoi-pas-vous",
+      "text": "Mobilités douces, pourquoi pas vous ?"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/sensibilisation",
+      "text": "Sensibilisation"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/trottinettes-et-velos-electriques-en-libre-service-1",
+      "text": "Trottinettes et vélos électriques en libre-service"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/focus-sur-le-pdies",
+      "text": "Focus sur le PDIES"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/stationnements-et-securite",
+      "text": "Stationnements et sécurité"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/promenades-urbaines-0",
+      "text": "Promenades urbaines"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/outils-numeriques",
+      "text": "Outils numériques"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/portails-numeriques",
+      "text": "Portails numériques"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/assistance-numerique",
+      "text": "Assistance numérique"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/stationnement-et-infractions",
+      "text": "Stationnement et infractions"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/fibre-optique-et-antennes-relais",
+      "text": "Fibre optique et antennes"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/connaissez-vous-acceo",
+      "text": "Découvrir Acceo"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-paiement-en-ligne",
+      "text": "Paiements en ligne"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/acces-informatique-et-internet",
+      "text": "Accès informatique et internet"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/cadre-de-vie-0",
+      "text": "Cadre de vie"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/une-police-municipale-mutualisee",
+      "text": "Police municipale"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/tranquillite-publique-0",
+      "text": "Tranquillité publique"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/des-caniparcs-pour-nos-amis-4-pattes",
+      "text": "Parcs canins"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-demarchage-commercial",
+      "text": "Démarchage commercial"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/bruits-diurnes-et-nocturnes-la-reglementation",
+      "text": "Réglementation des bruits"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/demande-dintervention-aupres-des-services-municipaux-0",
+      "text": "Signalements"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/occupation-du-domaine-public",
+      "text": "Occupation du domaine public"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-proprete-urbaine-laffaire-de-tous",
+      "text": "Propreté"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-proprete-urbaine",
+      "text": "Propreté urbaine"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-collecte-des-dechets-menagers",
+      "text": "Collecte des déchets ménagers"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-dechetteries-et-les-encombrants-sur-rendez-vous",
+      "text": "Déchetteries et encombrants"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-dejections-canines",
+      "text": "Déjections canines"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-megots-de-cigarette",
+      "text": "Mégots"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/une-brigade-pour-veiller-la-proprete",
+      "text": "Brigade du cadre de vie"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/vivons-les-jo-ensemble",
+      "text": "Vivons les JO ensemble"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/incollables-sur-les-jo",
+      "text": "Notre exposition"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/olivia-peytour",
+      "text": "Olivia Peytour, relais flamme"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-epreuves-de-hand-et-de-basket-dans-le-nord",
+      "text": "Le hand et basket à Lille"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/programmation-de-lete",
+      "text": "Programmation de l'été"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/en-juillet",
+      "text": "Les activités de juillet"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/en-aout",
+      "text": "Les activités en août"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/armentieres-ville-sportive",
+      "text": "Armentières, ville sportive"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/armentieres-terre-de-jeux",
+      "text": "Terre de jeux"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/terre-de-champions",
+      "text": "Terre de champions"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-associations-sportives",
+      "text": "Les associations sportives"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/jeux-paralympiques",
+      "text": "Jeux paralympiques"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-jeux-paralympiques-en-direct-de-la-mediatheque",
+      "text": "En direct de la Médiathèque"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/liens-utiles",
+      "text": "Liens utiles"
+    },
+    {
+      "href": "https://olympics.com/fr/paris-2024",
+      "text": "Site des JO Paris 2024"
+    },
+    {
+      "href": "https://tickets.paris2024.org/?utm_source=site_org&utm_medium=website&utm_campaign=GTWA_menuburger&utm_terms=visitors",
+      "text": "Billetterie officielle"
+    },
+    {
+      "href": "https://www.lillemetropole.fr/jeux-olympiques-et-paralympiques-de-2024",
+      "text": "Les jeux dans la MEL"
+    },
+    {
+      "href": "https://www.sports.gouv.fr/jeux-olympiques-et-paralympiques-742",
+      "text": "Site du Ministère des sports"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/citoyenne",
+      "text": "Citoyenne"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/votre-mairie",
+      "text": "Votre mairie"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-elus-municipaux",
+      "text": "Élus municipaux"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/conseil-municipal",
+      "text": "Conseil municipal"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/expressions-politiques",
+      "text": "Expressions politiques"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/actes-administratifs",
+      "text": "Actes administratifs"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-budget-communal",
+      "text": "Budget de la Ville"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-marches-publics",
+      "text": "Marchés publics"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/laffichage-libre",
+      "text": "Affichage libre"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/democratie-participative-0",
+      "text": "Démocratie participative"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-democratie-participative",
+      "text": "Présentation"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/budget-participatif",
+      "text": "Budget participatif"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-conseils-participatifs",
+      "text": "Conseils participatifs citoyens"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/elections",
+      "text": "Élections"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/sinscrire-sur-les-listes-electorales",
+      "text": "S'inscrire sur les listes électorales"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/vote-par-procuration",
+      "text": "Vote par procuration"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-bureaux-de-vote",
+      "text": "Les bureaux de vote"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-associations",
+      "text": "Associations"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-maison-des-associations",
+      "text": "Maison des associations"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/annuaire-des-associations",
+      "text": "Annuaire des associations"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/demande-de-subvention",
+      "text": "Demande de subvention"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/promouvoir-votre-evenement",
+      "text": "Promouvoir votre événement"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-demarches-association",
+      "text": "Toutes les démarches"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/point-justice-0",
+      "text": "Point Justice"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/presentation-du-point-justice",
+      "text": "Présentation"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-intervenants",
+      "text": "Les intervenants"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/prendre-rendez-vous-au-point-justice",
+      "text": "Prendre rendez-vous"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-evenements-du-point-justice",
+      "text": "Les événements"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/droits-humains",
+      "text": "Droits humains"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/nos-actions-pour-legalite",
+      "text": "Nos actions pour l'Égalité"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/egalite-femmes-hommes-0",
+      "text": "Égalité Femmes - Hommes"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/solidaire-et-sociale",
+      "text": "Solidaire et sociale"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-cite-sociale-un-accueil-pour-faciliter-vos-demarches",
+      "text": "Cité sociale"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/canicule-inscriptions-au-plan-dalerte-et-durgence-locale",
+      "text": "Plan canicule"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-ccas",
+      "text": "Le CCAS"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-sante-et-le-handicap",
+      "text": "Santé et handicap"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-programme-de-reussite-educative-pre",
+      "text": "Réussite éducative"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/un-accueil-pour-les-femmes-victimes-de-violences",
+      "text": "Accueil Solfa"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/tissage-des-solidarites-0",
+      "text": "Tissage des solidarités"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/protection-des-donnees-numeriques",
+      "text": "Protection des données numériques"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/nos-engagements-pour-la-protection-des-donnees",
+      "text": "Engagements & RGPD"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-delegue-la-protection-des-donnees",
+      "text": "Délégué protection données"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/comment-exercer-vos-droits",
+      "text": "Exercer ses droits"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/foire-aux-questions",
+      "text": "Foire aux questions"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/conseils-informatiques-pour-une-navigation-securisee",
+      "text": "Conseils informatiques"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/animee",
+      "text": "Animée"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/culture",
+      "text": "Culture"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-culture-pour-tous",
+      "text": "Accès à la Culture"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-pratiques-artistiques-0",
+      "text": "Pratiques artistiques"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-mediatheque-lalbatros",
+      "text": "Médiathèque l'Albatros"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-associations-culturelles",
+      "text": "Associations culturelles"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-rex",
+      "text": "Le ReX"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/sport-0",
+      "text": "Sport"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-associations-sportives",
+      "text": "Associations sportives"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/armentieres-terre-de-jeux",
+      "text": "Armentières, terre de jeux"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/lecole-du-sport",
+      "text": "École du sport"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/bienvenue-calyssia",
+      "text": "Centre aquatique Calyssia"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/seniors",
+      "text": "Seniors"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-maison-des-seniors",
+      "text": "Maison des seniors"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-activites-sportives",
+      "text": "Activités sportives"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-carte-seniors",
+      "text": "Carte seniors"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-clubs-recreatifs",
+      "text": "Clubs récréatifs"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/associations",
+      "text": "Associations"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-maison-des-associations",
+      "text": "Maison des associations"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/annuaire-des-associations",
+      "text": "Annuaire des associations"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/promouvoir-votre-evenement",
+      "text": "Promouvoir un événement"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/commerce-artisanat",
+      "text": "Commerce & artisanat"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/annuaire-des-commercants",
+      "text": "Annuaire des commerçants"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/integrermodifier-lannuaire-des-commercants",
+      "text": "Figurer dans l'annuaire"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-marches-darmentieres",
+      "text": "Les marchés"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-fetes-foraines-plaisir-des-petits-et-grands-enfants",
+      "text": "Fêtes foraines"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/jeunesse-0",
+      "text": "Jeunesse"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-service-jeunesse",
+      "text": "Le service jeunesse"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-accueils-de-jeunes-et-de-loisirs",
+      "text": "Accueils de jeunes et de loisirs"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-bureau-information-jeunesse",
+      "text": "Bureau Information Jeunesse"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-mediateurs-jeunesse",
+      "text": "Médiateurs jeunesse"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-conseil-municipal-des-jeunes-1",
+      "text": "Conseil municipal des jeunes"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/activites-extra-scolaires",
+      "text": "Activités extra-scolaires"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/pour-les-enfants",
+      "text": "Pour les 3-10 ans"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/pour-les-jeunes",
+      "text": "Pour les 11 ans et plus"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/pratiques-artistiques",
+      "text": "Pratiques artistiques"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/lecole-du-sport",
+      "text": "École du sport"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/attractive",
+      "text": "Attractive"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/patrimoine-et-tourisme",
+      "text": "Patrimoine et tourisme"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-archives-municipales-0",
+      "text": "Archives municipales"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/lhistoire-des-edifices-armentierois",
+      "text": "Bâtiments historiques"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/balades-urbaines",
+      "text": "Balades urbaines"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/loffice-de-tourisme-de-larmentierois",
+      "text": "Office de tourisme"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/loffre-culturelle",
+      "text": "Offre culturelle"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/mediatheque-lalbatros",
+      "text": "Médiathèque l'Albatros"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-rex",
+      "text": "Le ReX"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-vivat",
+      "text": "Le Vivat"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-cinema-les-lumieres",
+      "text": "Cinéma Les Lumières"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/un-musee-de-lhistoire",
+      "text": "Musée anciens combattants"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/decouvrir-armentieres",
+      "text": "Découvrir Armentières"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/bienvenue-armentieres",
+      "text": "Présentation de la Ville"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/decouvrir-lhistoire-de-la-ville",
+      "text": "Histoire de la Ville"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/nos-villes-jumelles",
+      "text": "Jumelages"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/armentieres-ville-verte",
+      "text": "Armentières, ville verte"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/loffice-de-tourisme-de-larmentierois",
+      "text": "Office de tourisme"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/developpement-economique-et-grands-projets",
+      "text": "Économie et grands projets"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/developpement-economique",
+      "text": "Développement économique"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-franges-industrielles",
+      "text": "Franges industrielles"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/motte-cordonnier",
+      "text": "Motte-Cordonnier"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/requalification-du-pont-de-lattargette-et-du-site-gamm-vert",
+      "text": "Le pont de l'Attargette"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/transition-ecologique",
+      "text": "Transition écologique"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/armentieres-ville-en-transition",
+      "text": "Ville en transition"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-nature-en-ville",
+      "text": "Nature en ville"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/mobilites-durables",
+      "text": "Mobilités durables"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-cimetiere-de-demain",
+      "text": "Végétalisation du cimetière"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/transition-energetique",
+      "text": "Transition énergétique"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/production-et-consommation-durable-reduction-des-dechets",
+      "text": "Consommation durable"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/transition-numerique",
+      "text": "Transition numérique"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/un-nouvel-elan-numerique",
+      "text": "Un nouvel élan numérique"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/armentieres-ville-connectee",
+      "text": "Armentières, ville connectée"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/armentieres-ville-inclusive",
+      "text": "Armentières, ville inclusive"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/armentieres-ville-durable",
+      "text": "Armentières, ville durable"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-numerique-lecole",
+      "text": "Numérique à l’école"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/partenaires-du-territoire",
+      "text": "Partenaires du territoire"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/fete-des-nieulles-2026",
+      "text": "Fête des Nieulles 2026"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/reine-des-nieulles-les-candidates-0",
+      "text": "Reine des Nieulles : les candidates"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-programmation",
+      "text": "La programmation"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-editions-precedentes",
+      "text": "Éditions précédentes"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-fete-des-nieulles-2025",
+      "text": "L'édition 2025"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-fete-des-nieulles-2024",
+      "text": "L'édition 2024"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-fete-des-nieulles-2023",
+      "text": "L'édition 2023"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-fete-des-nieulles-2022",
+      "text": "L'édition 2022"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-fete-des-nieulles-2017",
+      "text": "L'édition 2017"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-fete-des-nieulles-2018",
+      "text": "L'édition 2018"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-fete-des-nieulles-2019",
+      "text": "L'édition 2019"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/son-histoire",
+      "text": "Histoire"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-origines",
+      "text": "Les origines"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/travers-le-temps",
+      "text": "À travers le temps"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-biscuit",
+      "text": "Le biscuit"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-celebrites",
+      "text": "Les célébrités"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-reines-des-nieulles",
+      "text": "Les Reines des Nieulles"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-anecdotes",
+      "text": "Les anecdotes"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:48:07"
+}

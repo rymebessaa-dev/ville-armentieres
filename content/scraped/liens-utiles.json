@@ -1,0 +1,26 @@
+{
+  "url": "https://www.ville-armentieres.fr/liens-utiles",
+  "slug": "liens-utiles",
+  "title": "Liens utiles | Ville d'Armentières",
+  "h1": "Liens utiles",
+  "meta_description": "Vous cherchez des informations sur les Jeux Olympiques et paralympiques ? Nous vous proposons une série de liens utiles qui pourront répondre à vos interrogations. ",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2024-07/depositphotos_26588233_xl.jpg?itok=uPjtTnbO",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "JO 2024",
+      "href": "https://www.ville-armentieres.fr/jo-2024"
+    },
+    {
+      "text": "Liens utiles"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Vous cherchez des informations sur les Jeux Olympiques et paralympiques ? Nous vous proposons une série de liens utiles qui pourront répondre à vos interrogations. </p>\n</div>\n<div class=\"rubrique row\">\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Vous cherchez des informations sur les Jeux Olympiques et paralympiques ? Nous vous proposons une série de liens utiles qui pourront répondre à vos interrogations.",
+  "images": [],
+  "internal_links": [],
+  "scraped_at": "2026-12-09T15:42:01"
+}

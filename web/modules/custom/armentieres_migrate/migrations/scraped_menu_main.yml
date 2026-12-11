@@ -1,0 +1,44 @@
+id: scraped_menu_main
+label: "Contenu scrapé : menu principal (depuis les fils d'Ariane)"
+migration_tags:
+  - armentieres
+  - scraped
+source:
+  plugin: armentieres_scraped_menu
+  path: '../content/scraped'
+  # Les quatre univers de la navigation principale du site actuel.
+  roots:
+    - pratique
+    - citoyenne
+    - animee
+    - attractive
+process:
+  menu_name:
+    plugin: default_value
+    default_value: main
+  title: title
+  weight: weight
+  enabled:
+    plugin: default_value
+    default_value: 1
+  expanded:
+    plugin: default_value
+    default_value: 0
+  _nid:
+    plugin: migration_lookup
+    migration: scraped_node_page
+    source: id
+    no_stub: true
+  link/uri:
+    plugin: armentieres_menu_link_uri
+    source: '@_nid'
+  parent:
+    plugin: menu_link_parent
+    source:
+      - parent
+destination:
+  plugin: 'entity:menu_link_content'
+  no_stub: true
+migration_dependencies:
+  required:
+    - scraped_node_page

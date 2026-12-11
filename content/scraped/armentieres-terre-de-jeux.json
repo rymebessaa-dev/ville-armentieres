@@ -1,0 +1,44 @@
+{
+  "url": "https://www.ville-armentieres.fr/armentieres-terre-de-jeux",
+  "slug": "armentieres-terre-de-jeux",
+  "title": "Armentières, terre de jeux | Ville d'Armentières",
+  "h1": "Armentières, terre de jeux",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-11/terre%20de%20jeu.jpg?itok=SShB0dFH",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Animée",
+      "href": "https://www.ville-armentieres.fr/animee"
+    },
+    {
+      "text": "Sport",
+      "href": "https://www.ville-armentieres.fr/sport-0"
+    },
+    {
+      "text": "Armentières, terre de jeux"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>En dehors des nombreuses compétitions organisées par les clubs sportifs, la Ville accompagne ou organise plus d’une centaine de manifestations.</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>Le Service vie sportive</h2>\n<p>Le service de la vie sportive est interlocuteur privilégié afin de :</p>\n<ul>\n<li>favoriser le développement associatif par la mise en place d’événements festifs internes aux clubs</li>\n<li>valoriser les dynamismes associatifs par la mise à disposition de moyens humains et matériels</li>\n<li>organiser des journées à thème sportif ou de grandes compétitions sportives<br/>\n\t </li>\n</ul>\n<h2>En route vers les JO 2024...</h2>\n<p>La ville est labellisée Terre de Jeux 2024 et participe à de nombreuses actions pour la valorisation de la pratique sportive et la promotion des prochains Jeux Olympiques de Paris 2024.<br/>\n </p>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"a281eb62-98b4-40e4-b246-fa00e328c2eb\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>La Fête du sport 2022</h3>\n</div>\n<p class=\"media-content-duration\">Durée : 1 minute 47 secondes</p>\n<div class=\"media-content-video\" id=\"1292\"></div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"highlight module shadow highlight__has-icon\"><h2 class=\"highlight__head text-icon mb-4\"><i aria-hidden=\"true\"><img alt=\"\" src=\"/sites/default/files/2022-10/icone_contact_13.svg\"/></i><span class=\"mb-0 highlight__head__text\">Contact</span></h2><div class=\"highlight__content\"><h3>Service Vie Sportive</h3><p>2<sup>e</sup> étage de la Cité culturelle<br/>\nCité sociale et culturelle \"Trait d'union\"<br/>\n57, rue Paul Bert<br/>\n59280 Armentières<br/>\n </p><p><strong>Horaires d'ouverture :</strong><br/>\nDu lundi au vendredi, de 8h à 12h et de 13h30 à 17h30<br/>\nLe samedi, de 8h30 à 11h30</p><p>Téléphone : <a href=\"tel:03%2061%2076%2008%2028\">03 61 76 08 28</a><br/><span><span class=\"spamspan\"><span class=\"u\">ecoles</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">ville-armentieres<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (Contacter le service par e-mail)</span></span></span></p></div></div>\n</div>\n</div>\n</article>",
+  "body_text": "En dehors des nombreuses compétitions organisées par les clubs sportifs, la Ville accompagne ou organise plus d’une centaine de manifestations.\nLe Service vie sportive\nLe service de la vie sportive est interlocuteur privilégié afin de :\nfavoriser le développement associatif par la mise en place d’événements festifs internes aux clubs\nvaloriser les dynamismes associatifs par la mise à disposition de moyens humains et matériels\norganiser des journées à thème sportif ou de grandes compétitions sportives\nEn route vers les JO 2024...\nLa ville est labellisée Terre de Jeux 2024 et participe à de nombreuses actions pour la valorisation de la pratique sportive et la promotion des prochains Jeux Olympiques de Paris 2024.\nLa Fête du sport 2022\nDurée : 1 minute 47 secondes\nContact\nService Vie Sportive\n2\ne\nétage de la Cité culturelle\nCité sociale et culturelle \"Trait d'union\"\n57, rue Paul Bert\n59280 Armentières\nHoraires d'ouverture :\nDu lundi au vendredi, de 8h à 12h et de 13h30 à 17h30\nLe samedi, de 8h30 à 11h30\nTéléphone :\n03 61 76 08 28\necoles\nville-armentieres\n[point]\nfr\n(Contacter le service par e-mail)",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2022-10/icone_contact_13.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "tel:03%2061%2076%2008%2028",
+      "text": "03 61 76 08 28"
+    }
+  ],
+  "scraped_at": "2026-12-09T12:33:40"
+}

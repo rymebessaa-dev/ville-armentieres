@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/lam-vagabonde",
+  "slug": "lam-vagabonde",
+  "title": "LAM vagabonde | Ville d'Armentières",
+  "h1": "LAM vagabonde",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2025-10/1c7a5204.jpg?itok=7nQIKjYQ",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Actualités",
+      "href": "https://www.ville-armentieres.fr/actualites"
+    },
+    {
+      "text": "LAM vagabonde"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Alors que le musée d’art moderne, contemporain et brut de Lille Métropole (LAM) ferme ses portes pour travaux durant un an, une partie de ses œuvres d’art brut rejoignent les expositions du ReX et de l’EPSM d’Armentières.</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>De l'art brut</h2>\n<p>« Cavalcades et épluchures », c’est le nom de l’exposition à découvrir au ReX du 18 septembre 2025 au 10 janvier 2026 et qui invite à découvrir comment des artistes emprunts d’art brut, réinventent leur quotidien et transforment l’ordinaire en échappées extraordinaires. La seconde exposition se tiendra à l’EPSM d’Armentières du 17 septembre au 19 décembre 2025. « Histoire à suivre... » retrace l’histoire du partenariat qui lie, depuis 20 ans maintenant, le LAM et l’EPSM d’Armentières.<br/>\n </p>\n<h2>La programmation </h2>\n<p><img alt=\"Missing élément de média.\" height=\"180\" loading=\"lazy\" src=\"/core/modules/media/images/icons/no-thumbnail.png\" title=\"Missing élément de média.\" width=\"180\"/></p>\n<p> </p>\n</div>\n<div class=\"highlight module shadow highlight__has-icon\"><h2 class=\"highlight__head text-icon mb-4\"><i aria-hidden=\"true\"><img alt=\"\" src=\"/sites/default/files/2022-10/icone_contact_38.svg\"/></i><span class=\"mb-0 highlight__head__text\">Contact</span></h2><div class=\"highlight__content\"><h3><span>Service culture et tourisme</span></h3><p><span>Cité culturelle - Trait d’union<br/>\n57, rue Paul Bert<br/>\n59280 Armentières</span></p><p><strong>Horaires d'ouverture :</strong><br/>\nDu mardi au vendredi, de 8h30 à 12h et de 13h30 à 18h<br/>\nLe samedi, de 8h30 à 11h30</p><p><span>Téléphone : <a href=\"tel:03%2061%2076%2008%2047\">03 61 76 08 47</a></span><br/><span><span><span><span><span><span><span class=\"spamspan\"><span class=\"u\">culture</span><img alt=\"at\" class=\"spamspan-image\" src=\"/modules/contrib/spamspan/image.gif\"/><span class=\"d\">ville-armentieres<span class=\"o\"> [point] </span>fr</span><span class=\"t\"> (Contacter le service par e-mail)</span></span></span></span></span></span></span></span></p></div></div>\n</div>\n<div class=\"col-sm-12 col-lg-9 offset-lg-3\">\n<a aria-label=\"Retour à la liste\" class=\"back-to-list\" href=\"/actualites\" rel=\"back\" title=\"LAM vagabonde\">\n<span class=\"sr-only\">Retour à la liste</span>\n      Retour à la liste\n      <i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</article>",
+  "body_text": "Alors que le musée d’art moderne, contemporain et brut de Lille Métropole (LAM) ferme ses portes pour travaux durant un an, une partie de ses œuvres d’art brut rejoignent les expositions du ReX et de l’EPSM d’Armentières.\nDe l'art brut\n« Cavalcades et épluchures », c’est le nom de l’exposition à découvrir au ReX du 18 septembre 2025 au 10 janvier 2026 et qui invite à découvrir comment des artistes emprunts d’art brut, réinventent leur quotidien et transforment l’ordinaire en échappées extraordinaires. La seconde exposition se tiendra à l’EPSM d’Armentières du 17 septembre au 19 décembre 2025. « Histoire à suivre... » retrace l’histoire du partenariat qui lie, depuis 20 ans maintenant, le LAM et l’EPSM d’Armentières.\nLa programmation\nContact\nService culture et tourisme\nCité culturelle - Trait d’union\n57, rue Paul Bert\n59280 Armentières\nHoraires d'ouverture :\nDu mardi au vendredi, de 8h30 à 12h et de 13h30 à 18h\nLe samedi, de 8h30 à 11h30\nTéléphone :\n03 61 76 08 47\nculture\nville-armentieres\n[point]\nfr\n(Contacter le service par e-mail)\nRetour à la liste\nRetour à la liste",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/core/modules/media/images/icons/no-thumbnail.png",
+      "alt": "Missing élément de média."
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/2022-10/icone_contact_38.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/modules/contrib/spamspan/image.gif",
+      "alt": "at"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "tel:03%2061%2076%2008%2047",
+      "text": "03 61 76 08 47"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/actualites",
+      "text": "Retour à la listeRetour à la liste"
+    }
+  ],
+  "scraped_at": "2026-12-09T14:39:26"
+}

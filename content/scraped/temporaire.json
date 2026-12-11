@@ -1,0 +1,22 @@
+{
+  "url": "https://www.ville-armentieres.fr/temporaire",
+  "slug": "temporaire",
+  "title": "Temporaire | Ville d'Armentières",
+  "h1": "Temporaire",
+  "meta_description": "",
+  "og_image": "",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Temporaire"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"rubrique row\">\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "",
+  "images": [],
+  "internal_links": [],
+  "scraped_at": "2026-12-09T15:25:07"
+}

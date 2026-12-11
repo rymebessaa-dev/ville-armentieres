@@ -1,0 +1,39 @@
+{
+  "url": "https://www.ville-armentieres.fr/les-rues",
+  "slug": "les-rues",
+  "title": "Les rues | Ville d'Armentières",
+  "h1": "Les rues",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2024-05/3_fi_5959.jpg?itok=70WvFO-J",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "Découvrir Armentières",
+      "href": "https://www.ville-armentieres.fr/decouvrir-armentieres"
+    },
+    {
+      "text": "Découvrir l'histoire de la Ville",
+      "href": "https://www.ville-armentieres.fr/decouvrir-lhistoire-de-la-ville"
+    },
+    {
+      "text": "Les rues"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Découvrez en vidéo l'histoire des rues d'Armentières...</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<h2>L'avenue Breuvart</h2>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"50a15c18-8428-4628-8184-55be2f3b1f3c\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>L'avenue Breuvart</h3>\n</div>\n<div class=\"media-content-video\" id=\"5944\"></div>\n</div>\n</div>\n</div>\n</div>\n<h2> La rue Jules Lebleu</h2>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"79aeb7e5-c5d5-4a0c-94b1-b70e2ee7201a\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>La rue Jules Lebleu</h3>\n</div>\n<div class=\"media-content-video\" id=\"5945\"></div>\n</div>\n</div>\n</div>\n</div>\n<h2> La rue Marcel Wramour</h2>\n<p></p><div class=\"embedded-entity\" data-embed-button=\"media\" data-entity-embed-display=\"view_mode:media.entity_embed\" data-entity-embed-display-settings=\"[]\" data-entity-type=\"media\" data-entity-uuid=\"01c56cb6-7568-42ed-8121-982a056469c2\" data-langcode=\"fr\">\n<div class=\"rte-item video module shadow w-100\">\n<div class=\"media-rendered\">\n<div class=\"media-content\">\n<div class=\"media-content-title\">\n<div class=\"media-content-background\">\n<i aria-hidden=\"true\" data-icon=\"video\"></i>\n</div>\n<h3>La rue Marcel Wramour</h3>\n</div>\n<div class=\"media-content-video\" id=\"5946\"></div>\n</div>\n</div>\n</div>\n</div>\n<p> </p>\n</div>\n<div class=\"gallery-links module shadow overflow\">\n<h2 class=\"text-icon\">\n<i aria-hidden=\"true\" data-icon=\"link\"></i>\n<span>Et bien d'autres encore...</span>\n</h2>\n<ul class=\"links__list\">\n<li class=\"links__list__item\">\n<a href=\"https://www.youtube.com/playlist?list=PL4VyJDkiAjtHeD6yTwF9AybvqdKd25UG6\" target=\"_blank\" title=\"Les autres rues sont à retrouver ici. - Nouvelle fenêtre\">\n<span>Les autres rues sont à retrouver ici.</span>\n<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Découvrez en vidéo l'histoire des rues d'Armentières...\nL'avenue Breuvart\nL'avenue Breuvart\nLa rue Jules Lebleu\nLa rue Jules Lebleu\nLa rue Marcel Wramour\nLa rue Marcel Wramour\nEt bien d'autres encore...\nLes autres rues sont à retrouver ici.",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://www.youtube.com/playlist?list=PL4VyJDkiAjtHeD6yTwF9AybvqdKd25UG6",
+      "text": "Les autres rues sont à retrouver ici."
+    }
+  ],
+  "scraped_at": "2026-12-09T13:37:18"
+}

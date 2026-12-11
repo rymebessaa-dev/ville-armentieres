@@ -1,0 +1,30 @@
+{
+  "url": "https://www.ville-armentieres.fr/nuit-du-jazz-0",
+  "slug": "nuit-du-jazz-0",
+  "title": "Nuit du Jazz | Ville d'Armentières",
+  "h1": "Nuit du Jazz",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2024-10/nuit_du_jazz_2024_63_large.jpg?itok=ZEMyzA1p",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Lille3000",
+      "href": "https://www.ville-armentieres.fr/lille3000"
+    },
+    {
+      "text": "La programmation (2ème partie)",
+      "href": "https://www.ville-armentieres.fr/la-programmation-2eme-partie"
+    },
+    {
+      "text": "Nuit du Jazz"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p>Amateurs de fête et de musique, réservez votre samedi 12 octobre pour une soirée Jazz !</p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<p>Détails de la programmation à venir. </p>\n</div>\n</div>\n</div>\n</article>",
+  "body_text": "Amateurs de fête et de musique, réservez votre samedi 12 octobre pour une soirée Jazz !\nDétails de la programmation à venir.",
+  "images": [],
+  "internal_links": [],
+  "scraped_at": "2026-12-09T14:06:20"
+}

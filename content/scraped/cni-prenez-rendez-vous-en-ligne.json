@@ -1,0 +1,39 @@
+{
+  "url": "https://www.ville-armentieres.fr/cni-prenez-rendez-vous-en-ligne",
+  "slug": "cni-prenez-rendez-vous-en-ligne",
+  "title": "CNI : prenez rendez-vous en ligne ! | Ville d'Armentières",
+  "h1": "CNI : prenez rendez-vous en ligne !",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2024-01/1c7a7184.jpg?itok=zbTvL3vZ",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Actualités",
+      "href": "https://www.ville-armentieres.fr/actualites"
+    },
+    {
+      "text": "CNI : prenez rendez-vous en ligne !"
+    }
+  ],
+  "body_html": "<article>\n<div>\n<div class=\"lead col-12\">\n<p><span>Le portail de démarches en ligne s’étoffe avec la prise de rendez-vous pour les demandes de cartes d’identité ou de passeports.</span></p>\n<p> </p>\n</div>\n<div class=\"page-summary col-lg-3 col-md-12\" data-selector-page-summary=\"\"></div>\n<div class=\"a-edito col-12 field-content\">\n<div class=\"a-edito col-12 field-content\">\n<p><span>C’est une petite révolution numérique armentiéroise… Le portail de démarches en ligne de la Ville facilite depuis plusieurs mois les prises de rendez-vous des usagers avec les services municipaux. Et son offre s’étoffe chaque mois un peu plus... Depuis quelques jours, les administrés peuvent prendre rendez-vous en ligne afin de leur demande de cartes d’identité ou de passeport, peu importe le jour de la semaine et l’heure qu’il est : il est accessible 24/24h et 7/7j ! Véritable gain de temps pour les usagers, il ne suffit que de choisir le créneau adapté à votre emploi du temps.</span></p>\n<p> </p>\n<p><span>Pour toute demande de pièce d’identité ou passeport, la pré-demande en ligne sur le site de l’Agence Nationale des titres sécurisés reste obligatoire. Vous préparez déjà vos vacances de printemps ou d’été ? N’hésitez pas à vous rendre sur le site <a href=\"https://passeport.ants.gouv.fr/demarches-en-ligne\" target=\"_blank\">passeport.ants.gouv.fr/demarches-en-ligne</a> pour la première étape (composition de votre dossier administratif) et sur <a href=\"https://formulaires.mesdemarches.ville-armentieres.fr/\">mesdemarches.ville-armentieres.fr</a> pour prendre un rendez-vous avec l’état-civil. Le délai d’attente peut s’étendre à trois mois... Voilà la meilleure raison d’anticiper sa demande !</span></p>\n</div>\n</div>\n<div class=\"col-sm-12 col-lg-9 offset-lg-3\">\n<a aria-label=\"Retour à la liste\" class=\"back-to-list\" href=\"/actualites\" rel=\"back\" title=\"CNI : prenez rendez-vous en ligne !\">\n<span class=\"sr-only\">Retour à la liste</span>\n      Retour à la liste\n      <i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</article>",
+  "body_text": "Le portail de démarches en ligne s’étoffe avec la prise de rendez-vous pour les demandes de cartes d’identité ou de passeports.\nC’est une petite révolution numérique armentiéroise… Le portail de démarches en ligne de la Ville facilite depuis plusieurs mois les prises de rendez-vous des usagers avec les services municipaux. Et son offre s’étoffe chaque mois un peu plus... Depuis quelques jours, les administrés peuvent prendre rendez-vous en ligne afin de leur demande de cartes d’identité ou de passeport, peu importe le jour de la semaine et l’heure qu’il est : il est accessible 24/24h et 7/7j ! Véritable gain de temps pour les usagers, il ne suffit que de choisir le créneau adapté à votre emploi du temps.\nPour toute demande de pièce d’identité ou passeport, la pré-demande en ligne sur le site de l’Agence Nationale des titres sécurisés reste obligatoire. Vous préparez déjà vos vacances de printemps ou d’été ? N’hésitez pas à vous rendre sur le site\npasseport.ants.gouv.fr/demarches-en-ligne\npour la première étape (composition de votre dossier administratif) et sur\nmesdemarches.ville-armentieres.fr\npour prendre un rendez-vous avec l’état-civil. Le délai d’attente peut s’étendre à trois mois... Voilà la meilleure raison d’anticiper sa demande !\nRetour à la liste\nRetour à la liste",
+  "images": [],
+  "internal_links": [
+    {
+      "href": "https://passeport.ants.gouv.fr/demarches-en-ligne",
+      "text": "passeport.ants.gouv.fr/demarches-en-ligne"
+    },
+    {
+      "href": "https://formulaires.mesdemarches.ville-armentieres.fr/",
+      "text": "mesdemarches.ville-armentieres.fr"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/actualites",
+      "text": "Retour à la listeRetour à la liste"
+    }
+  ],
+  "scraped_at": "2026-12-09T13:32:28"
+}

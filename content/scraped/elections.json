@@ -1,0 +1,44 @@
+{
+  "url": "https://www.ville-armentieres.fr/elections",
+  "slug": "elections",
+  "title": "Élections | Ville d'Armentières",
+  "h1": "Élections",
+  "meta_description": "Avant de pouvoir voter à Armentières, il vous faut vous inscrire sur les listes électorales. ",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-07/123A7992.jpg?itok=362LKZ3s",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Élections"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Avant de pouvoir voter à Armentières, il vous faut vous inscrire sur les listes électorales. </p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A7949.jpg?h=cb2efc60&amp;itok=5ndJo1kb\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les bureaux de vote</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tArmentières compte 14 bureaux de vote sur son territoire. Vous souhaitez connaître le vôtre ? C'est par ici.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-bureaux-de-vote\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/carte%20%C3%A9lectorale.jpg?h=eec0b908&amp;itok=rjb_fDho\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les démarches - Élections</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tInscription sur les listes électorales ou vote par procuration, les démarches se réalisent dans cette rubrique.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-demarches-elections\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Avant de pouvoir voter à Armentières, il vous faut vous inscrire sur les listes électorales.\nLes bureaux de vote\nArmentières compte 14 bureaux de vote sur son territoire. Vous souhaitez connaître le vôtre ? C'est par ici.\nLire la suite\nLes démarches - Élections\nInscription sur les listes électorales ou vote par procuration, les démarches se réalisent dans cette rubrique.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A7949.jpg?h=cb2efc60&itok=5ndJo1kb",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/carte%20%C3%A9lectorale.jpg?h=eec0b908&itok=rjb_fDho",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/les-bureaux-de-vote",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-demarches-elections",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:22:42"
+}
