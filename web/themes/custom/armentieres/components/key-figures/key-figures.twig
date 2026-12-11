@@ -1,0 +1,23 @@
+{#
+/**
+ * @file
+ * Accueil : grand projet en chiffres.
+ */
+#}
+<section class="section section-projet" aria-labelledby="t-projet">
+  <div class="wrap">
+    <div class="projet">
+      <div class="projet-txt">
+        <p class="eyebrow">{{ eyebrow }}</p>
+        <h2 id="t-projet">{{ title }}</h2>
+        <p>{{ text }}</p>
+        {% if more_url %}<p class="projet-lien"><a href="{{ more_url }}" class="lien-fleche">{{ more_label }}</a></p>{% endif %}
+      </div>
+      <dl class="chiffres">
+        {% for chiffre in figures %}
+          <div class="chiffre"><dt class="sr-only">{{ chiffre.label }}</dt><dd><b>{{ chiffre.value }}</b><span aria-hidden="true">{{ chiffre.label }}</span></dd></div>
+        {% endfor %}
+      </dl>
+    </div>
+  </div>
+</section>

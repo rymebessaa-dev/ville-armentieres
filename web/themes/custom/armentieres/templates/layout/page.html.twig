@@ -11,6 +11,7 @@
   phone: site_info.phone,
   phone_href: site_info.phone_href,
   contact_url: site_info.contact_url,
+  opening_hours: site_info.opening_hours,
 }, with_context = false) }}
 
 {% embed 'armentieres:site-header' with { front_url: front_url, logo_url: logo_url } %}
@@ -21,11 +22,13 @@
   <div class="wrap messages-zone">{{ page.highlighted }}</div>
 {% endif %}
 
-<main id="contenu" class="page-contenu" tabindex="-1">
-  <div class="wrap">
-    {{ page.content }}
-  </div>
-</main>
+{% block main %}
+  <main id="contenu" class="page-contenu" tabindex="-1">
+    <div class="wrap">
+      {{ page.content }}
+    </div>
+  </main>
+{% endblock %}
 
 {% embed 'armentieres:site-footer' with {
   front_url: front_url,

@@ -1,0 +1,45 @@
+{#
+/**
+ * @file
+ * Accueil : commerçants à l'honneur.
+ */
+#}
+<section class="section bg-blanc" aria-labelledby="t-comm">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="t-comm">{{ title }}</h2>
+      {% if more_url %}<a href="{{ more_url }}" class="lien-fleche">{{ more_label }}</a>{% endif %}
+    </div>
+    <div class="commerces">
+      {% for commerce in items %}
+        {% set tag = commerce.url ? 'a' : 'div' %}
+        <{{ tag }}{% if commerce.url %} href="{{ commerce.url }}"{% endif %} class="commerce">
+          <div class="facade">
+            {% if commerce.image_url %}
+              <img class="photo" src="{{ commerce.image_url }}" alt="{{ commerce.alt }}" loading="lazy"{% if commerce.position %} style="object-position: {{ commerce.position }}"{% endif %}>
+            {% endif %}
+          </div>
+          <div class="commerce-txt">
+            <span class="tag">{{ commerce.tag }}</span>
+            <h3>{{ commerce.title }}</h3>
+            <p>{{ commerce.text }}</p>
+            {% if commerce.who %}
+              <div class="qui">Propos recueillis auprès de <strong>{{ commerce.who }}</strong>{% if commerce.role %}, {{ commerce.role }}{% endif %}</div>
+            {% endif %}
+            {% if commerce.url %}<span class="lien-fleche">Lire l'interview</span>{% endif %}
+          </div>
+        </{{ tag }}>
+      {% endfor %}
+      {% if call %}
+        <div class="commerce commerce-appel">
+          <h3>{{ call.title }}</h3>
+          <p>{{ call.text }}</p>
+          {% if call.cta_url %}<a href="{{ call.cta_url }}" class="btn btn-terra">{{ call.cta }}</a>{% endif %}
+          {% for lien in call.links %}
+            {% if lien.url %}<a href="{{ lien.url }}" class="lien-fleche">{{ lien.label }}</a>{% endif %}
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>

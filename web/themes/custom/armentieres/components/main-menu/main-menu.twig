@@ -3,10 +3,28 @@
  * @file
  * Menu principal (maquette : nav.principal).
  *
- * Chaque entrée de premier niveau ouvre un sous-menu. Une rubrique qui a sa
- * propre page (url) affiche en pied de sous-menu un lien vers cette page.
+ * - Description d'un onglet : phrase d'introduction du sous-menu.
+ * - Description d'un lien : sous-titre sous le lien.
+ * - Onglet avec lien : bouton en pied de sous-menu (libellé footer_label).
+ * - Premier onglet : colonne « Accès rapides » (numéros d'urgence, liens).
  */
 #}
+{% set icones = {
+  sante: '<path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z"/>',
+  emploi: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 13h18"/>',
+  dechets: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/><path d="M10 11v6M14 11v6"/>',
+} %}
+
+{% macro lien_sous_menu(child) %}
+  {% if child.url %}
+    <a href="{{ child.url }}"{{ child.active ? ' aria-current="page"' }}>
+      <span>{{ child.title }}{% if child.description %}<small>{{ child.description }}</small>{% endif %}</span>
+    </a>
+  {% else %}
+    <span class="sans-lien"><span>{{ child.title }}{% if child.description %}<small>{{ child.description }}</small>{% endif %}</span></span>
+  {% endif %}
+{% endmacro %}
+
 <nav class="principal" id="menu" aria-label="Navigation principale">
   <ul>
     <li>
@@ -17,26 +35,60 @@
     </li>
     {% for item in items %}
       {% set id = 'sm-' ~ loop.index %}
+      {% set acces_rapides = loop.first and quick_access is not empty %}
       <li>
         {% if item.children is not empty %}
           <button type="button" class="onglet{{ item.active ? ' actif' }}" aria-expanded="false" aria-controls="{{ id }}">
             {{ item.title }}
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </button>
-          <div class="sous-menu{{ item.children|length > 4 ? ' large' }}" id="{{ id }}">
+          <div class="sous-menu{{ item.children|length > 4 or acces_rapides ? ' large' }}{{ acces_rapides ? ' ville' }}" id="{{ id }}">
+            {% if acces_rapides %}<div class="ville-grille"><div>{% endif %}
+            {% if item.description %}
+              <p class="intro">{{ item.description }}</p>
+            {% endif %}
             <ul>
               {% for child in item.children %}
-                <li>
-                  {% if child.url %}
-                    <a href="{{ child.url }}"{{ child.active ? ' aria-current="page"' }}><span>{{ child.title }}</span></a>
-                  {% else %}
-                    <span class="sans-lien">{{ child.title }}</span>
-                  {% endif %}
-                </li>
+                <li>{{ _self.lien_sous_menu(child) }}</li>
               {% endfor %}
             </ul>
+            {% if acces_rapides %}
+              </div>
+              <aside class="rapide-col" aria-label="Accès rapides">
+                <p class="intro">Accès rapides</p>
+                {% if quick_access.emergency is not empty %}
+                  <div class="urgences">
+                    <strong>Numéros d'urgence</strong>
+                    <div class="num-grille">
+                      {% for numero in quick_access.emergency %}
+                        <a href="tel:{{ numero.number }}"><b>{{ numero.number }}</b>{{ numero.label }}</a>
+                      {% endfor %}
+                    </div>
+                  </div>
+                {% endif %}
+                {% if quick_access.links is not empty %}
+                  <ul>
+                    {% for lien in quick_access.links %}
+                      <li>
+                        <a href="{{ lien.url }}">
+                          <svg viewBox="0 0 24 24" aria-hidden="true">{{ (icones[lien.icon] ?? '')|raw }}</svg>
+                          <span>{{ lien.title }}{% if lien.description %}<small>{{ lien.description }}</small>{% endif %}</span>
+                        </a>
+                      </li>
+                    {% endfor %}
+                  </ul>
+                {% endif %}
+              </aside>
+              </div>
+            {% endif %}
             {% if item.url %}
-              <div class="pied"><a href="{{ item.url }}" class="lien-fleche">Toute la rubrique {{ item.title }}</a></div>
+              <div class="pied">
+                {% if item.footer_label %}
+                  <a href="{{ item.url }}" class="btn btn-terra">{{ item.footer_label }}</a>
+                {% else %}
+                  <a href="{{ item.url }}" class="lien-fleche">Toute la rubrique {{ item.title }}</a>
+                {% endif %}
+              </div>
             {% endif %}
           </div>
         {% elseif item.url %}

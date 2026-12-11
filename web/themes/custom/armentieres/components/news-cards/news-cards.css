@@ -1,0 +1,109 @@
+/* Accueil : l'actualité (maquette : .actus, .carte — version du 09/12) */
+.actus {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 48px;
+}
+.carte {
+  text-decoration: none;
+}
+.carte .visuel {
+  border-radius: var(--radius);
+  position: relative;
+  overflow: hidden;
+}
+.carte:hover h3 {
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+.carte p {
+  color: var(--texte-doux);
+  font-size: .95rem;
+}
+.v1 { background: var(--verde); }
+.v2 { background: var(--terracota); }
+.v3 { background: var(--areia-2); }
+.v4 { background: #2B3329; }
+.visuel img.photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 67% 50%;
+}
+
+/* Actualité mise en avant : pleine largeur, image à gauche */
+.carte.grande {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  grid-template-rows: auto auto 1fr;
+  gap: 10px 40px;
+  padding-bottom: 36px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--areia-2);
+}
+.carte.grande .visuel {
+  grid-row: 1 / -1;
+  min-height: 360px;
+}
+.carte.grande > :not(.visuel) {
+  grid-column: 2;
+}
+.carte.grande .tag {
+  margin-top: 8px;
+}
+.carte.grande h3 {
+  font-size: 1.9rem;
+}
+.carte.grande p {
+  font-size: 1.05rem;
+}
+
+/* Autres actualités : liste avec vignette */
+.carte:not(.grande) {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  grid-template-rows: auto 1fr;
+  gap: 6px 20px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--areia-2);
+}
+.carte:not(.grande) .visuel {
+  grid-row: 1 / -1;
+  aspect-ratio: 4 / 3;
+}
+.carte:not(.grande) h3 {
+  font-size: 1.12rem;
+}
+
+@media (max-width: 980px) {
+  .actus {
+    grid-template-columns: 1fr;
+  }
+  .carte.grande {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+  }
+  .carte.grande .visuel {
+    grid-row: auto;
+    min-height: 240px;
+  }
+  .carte.grande > :not(.visuel) {
+    grid-column: 1;
+  }
+  .carte.grande h3 {
+    font-size: 1.5rem;
+  }
+}
+@media (max-width: 600px) {
+  .carte:not(.grande) {
+    grid-template-columns: 104px 1fr;
+    gap: 4px 14px;
+  }
+  .carte:not(.grande) h3 {
+    font-size: 1.02rem;
+  }
+}

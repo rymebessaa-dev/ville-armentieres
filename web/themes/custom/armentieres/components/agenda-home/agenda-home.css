@@ -1,0 +1,211 @@
+/* Accueil : l'agenda (maquette : .agenda-v2 — version du 09/12) */
+.filtres {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: -8px 0 24px;
+}
+.filtres button {
+  font: 500 .92rem var(--sans);
+  padding: 9px 16px;
+  border-radius: 4px;
+  border: 1.5px solid var(--bordure-champ);
+  background: transparent;
+  color: var(--grafite);
+  cursor: pointer;
+}
+.filtres button[aria-pressed="true"] {
+  background: var(--grafite);
+  border-color: var(--grafite);
+  color: var(--areia);
+}
+.agenda-v2 {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 24px;
+}
+.evt-une {
+  background: var(--blanc);
+  border-radius: var(--radius);
+  overflow: hidden;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--areia-2);
+}
+.evt-visuel {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--verde);
+}
+.evt-visuel img.photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 60%;
+}
+.badge-date {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: var(--terracota);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.badge-date b {
+  font-family: var(--titre);
+  font-size: 2rem;
+  line-height: 1;
+}
+.badge-date span {
+  font-size: .85rem;
+  font-weight: 500;
+}
+.evt-une-txt {
+  padding: 24px 26px 26px;
+}
+.evt-une-txt h3 {
+  font-size: 1.6rem;
+  margin: 6px 0 8px;
+}
+.evt-une-txt p {
+  color: var(--texte-doux);
+}
+.evt-une:hover h3,
+.evt-ligne:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lieu {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-top: 10px;
+  font-size: .82rem;
+  font-weight: 500;
+}
+.agenda-cote {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Mini-calendrier (blanc, version du 09/12) */
+.mini-cal {
+  background: var(--blanc);
+  color: var(--grafite);
+  border: 1px solid var(--areia-2);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+}
+.cal-tete {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+.cal-tete strong {
+  font-family: var(--titre);
+  font-size: 1.15rem;
+}
+.cal-tete span {
+  font-size: .82rem;
+  color: var(--terracota-fonce);
+  font-weight: 600;
+}
+.cal-grille {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  text-align: center;
+  font-size: .88rem;
+}
+.cal-grille span {
+  padding: 6px 0;
+  border-radius: 2px;
+  color: var(--grafite);
+}
+.cal-grille .j {
+  font-size: .72rem;
+  font-weight: 700;
+  color: var(--texte-doux);
+}
+.cal-grille .evt-jour {
+  background: var(--terracota);
+  color: #fff;
+  font-weight: 600;
+}
+.cal-grille .auj {
+  outline: 2px solid var(--grafite);
+  outline-offset: -2px;
+}
+.cal-leg {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: .8rem;
+  color: var(--texte-doux);
+  margin-top: 12px;
+}
+.pastille {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--terracota);
+}
+
+/* Prochains rendez-vous */
+.evt-ligne {
+  display: flex;
+  gap: 18px;
+  border-bottom: 1px solid var(--areia-2);
+  padding: 14px 0;
+  text-decoration: none;
+  align-items: flex-start;
+}
+.date-tuile {
+  flex: none;
+  width: 72px;
+  border-radius: var(--radius);
+  background: var(--terracota);
+  color: #fff;
+  text-align: center;
+  padding: 10px 0;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+.date-tuile.vert {
+  background: var(--verde);
+}
+.date-tuile b {
+  font-family: var(--titre);
+  font-size: 2rem;
+  line-height: 1.05;
+}
+.date-tuile span {
+  font-size: .75rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  font-weight: 600;
+}
+.evt-ligne h3 {
+  font-size: 1.1rem;
+  margin: 2px 0 4px;
+}
+.evt-ligne p {
+  font-size: .88rem;
+  color: var(--texte-doux);
+}
+
+@media (max-width: 980px) {
+  .agenda-v2 {
+    grid-template-columns: 1fr;
+  }
+}

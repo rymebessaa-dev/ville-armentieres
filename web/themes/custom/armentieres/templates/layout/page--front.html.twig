@@ -1,0 +1,42 @@
+{#
+/**
+ * @file
+ * Page d'accueil (maquette d'Ophélie Maramotti).
+ *
+ * Même en-tête et pied de page que les autres pages ; la zone centrale est
+ * composée des sections de la maquette. Données : data/accueil.yml, résolues
+ * par armentieres_preprocess_page() dans la variable « home ».
+ */
+#}
+{% extends 'page.html.twig' %}
+
+{% block main %}
+  <main id="contenu" class="accueil" tabindex="-1">
+    {% if page.content.armentieres_local_tasks is defined %}
+      <div class="wrap">{{ page.content.armentieres_local_tasks }}</div>
+    {% endif %}
+
+    {{ include('armentieres:home-hero', {
+      hero: home.hero,
+      moment_title: home.moment_title,
+      infos: home.infos,
+      highlights: home.highlights,
+    }, with_context = false) }}
+
+    {{ include('armentieres:featured-band', home.featured, with_context = false) }}
+
+    {{ include('armentieres:news-cards', home.news, with_context = false) }}
+
+    {{ include('armentieres:agenda-home', home.agenda, with_context = false) }}
+
+    {{ include('armentieres:key-figures', home.project, with_context = false) }}
+
+    {{ include('armentieres:shops-highlight', home.shops, with_context = false) }}
+
+    {{ include('armentieres:photo-albums', home.albums, with_context = false) }}
+
+    {{ include('armentieres:publications', home.publications, with_context = false) }}
+
+    {{ include('armentieres:newsletter', home.newsletter, with_context = false) }}
+  </main>
+{% endblock %}

@@ -14,6 +14,9 @@ props:
     contact_url:
       type: ['string', 'null']
       title: Lien « Nous contacter »
+    opening_hours:
+      type: ['string', 'null']
+      title: Horaires d'ouverture affichés
   required:
     - phone
     - phone_href

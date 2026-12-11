@@ -1,0 +1,22 @@
+{#
+/**
+ * @file
+ * Accueil : lettre d'information.
+ *
+ * Sans outil d'envoi (action_url vide), le bouton est désactivé : on
+ * n'affiche pas un formulaire qui semblerait fonctionner sans rien faire.
+ */
+#}
+<section class="lettre" aria-labelledby="t-lettre">
+  <div class="wrap lettre-in">
+    <div>
+      <h2 id="t-lettre">{{ title }}</h2>
+      <p>{{ text }}</p>
+    </div>
+    <form{% if action_url %} action="{{ action_url }}" method="post"{% endif %}>
+      <label for="lettre-mail" class="sr-only">Votre adresse e-mail</label>
+      <input id="lettre-mail" name="email" type="email" autocomplete="email" placeholder="Votre adresse e-mail"{{ action_url ? '' : ' disabled' }}>
+      <button class="btn btn-terra" type="submit"{{ action_url ? '' : ' disabled title="Inscription bientôt disponible"' }}>M'abonner</button>
+    </form>
+  </div>
+</section>

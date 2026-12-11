@@ -64,6 +64,9 @@ nav.principal > ul > li:nth-child(2) .sous-menu {
   left: 0;
   transform: none;
 }
+#sm-5 {
+  min-width: 400px;
+}
 nav.principal > ul > li:last-child .sous-menu {
   left: auto;
   right: 0;
@@ -118,6 +121,96 @@ nav.principal > ul > li:last-child .sous-menu {
 }
 .sous-menu .pied a.lien-fleche:hover {
   background: none;
+}
+.sous-menu .pied a.btn {
+  display: inline-flex;
+  padding: 10px 16px;
+  font-weight: 600;
+}
+.sous-menu .pied a.btn-terra:hover {
+  background: var(--terracota-fonce);
+}
+.sous-menu a small,
+.sous-menu .sans-lien small {
+  display: block;
+  font-weight: 400;
+  font-size: .82rem;
+  color: var(--texte-doux);
+}
+
+/* Premier onglet : liens + colonne « Accès rapides » (maquette : .ville-grille) */
+.sous-menu.ville {
+  min-width: 900px;
+}
+.ville-grille {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 20px;
+}
+.ville-grille .rapide-col {
+  order: -1;
+  background: var(--areia);
+  border-radius: 4px;
+  padding: 16px 8px 8px;
+}
+.sous-menu.ville .ville-grille > div ul {
+  grid-template-columns: 1fr 1fr;
+}
+.sous-menu.ville .rapide-col ul {
+  grid-template-columns: 1fr;
+}
+.sous-menu .rapide-col a:hover {
+  background: var(--blanc);
+}
+.sous-menu .rapide-col a svg {
+  flex: none;
+  margin-top: 2px;
+  width: 22px;
+  height: 22px;
+  stroke: var(--terracota);
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.urgences {
+  background: var(--blanc);
+  border-radius: 4px;
+  padding: 12px;
+  margin: 0 2px 8px;
+}
+.urgences strong {
+  display: block;
+  font-size: .9rem;
+  margin-bottom: 8px;
+  color: var(--terracota-fonce);
+}
+.num-grille {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+.sous-menu .num-grille a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding: 6px 2px;
+  border-radius: 8px;
+  background: var(--peche);
+  font-size: .68rem;
+  text-align: center;
+  line-height: 1.2;
+  font-weight: 500;
+}
+.sous-menu .num-grille a:hover {
+  background: var(--terracota);
+  color: #fff;
+}
+.num-grille b {
+  font-family: var(--titre);
+  font-size: 1.3rem;
+  color: inherit;
 }
 
 /* Bouton Accueil */
@@ -207,6 +300,13 @@ html.grand .onglet-accueil span {
     padding: 0 0 12px;
   }
   .sous-menu.large ul {
+    grid-template-columns: 1fr;
+  }
+  .sous-menu.ville {
+    min-width: 0;
+  }
+  .ville-grille,
+  .sous-menu.ville .ville-grille > div ul {
     grid-template-columns: 1fr;
   }
 }

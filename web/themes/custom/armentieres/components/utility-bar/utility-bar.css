@@ -11,6 +11,21 @@
   min-height: 44px;
   flex-wrap: wrap;
 }
+.util-in .ouvert {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.util-in .ouvert::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--succes);
+}
+html.grand .util-in .ouvert {
+  display: none;
+}
 .util-in a.tel-top {
   font-weight: 600;
   text-decoration: none;
@@ -56,6 +71,7 @@
     gap: 12px;
   }
   .taille > span,
+  .util-in .ouvert,
   .util-in a.contact-top {
     display: none;
   }

@@ -1,0 +1,92 @@
+/* Accueil : commerçants (maquette : .commerces — version du 09/12) */
+.commerces {
+  display: grid;
+  grid-template-columns: 1fr 1fr .9fr;
+  gap: 24px;
+}
+.commerce {
+  background: var(--areia);
+  border-radius: var(--radius);
+  overflow: hidden;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+}
+.facade {
+  position: relative;
+  aspect-ratio: 400 / 220;
+  background: var(--areia-2);
+}
+.facade img.photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.commerce-txt {
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+.commerce-txt h3 {
+  font-size: 1.3rem;
+}
+.commerce-txt p {
+  color: var(--texte-doux);
+  font-size: .95rem;
+}
+.commerce-txt .qui {
+  margin-top: auto;
+  display: block;
+  font-size: .92rem;
+  color: var(--texte-doux);
+  border-top: 1px solid #D9D0BF;
+  padding-top: 12px;
+}
+.commerce-txt .qui strong {
+  color: var(--grafite);
+}
+.commerce-txt .lien-fleche {
+  align-self: flex-start;
+}
+a.commerce:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.commerce-appel {
+  background: var(--verde);
+  color: var(--areia);
+  padding: 28px;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: center;
+}
+.commerce-appel h3 {
+  font-size: 1.45rem;
+}
+.commerce-appel p {
+  color: #D8DDD2;
+}
+.commerce-appel .lien-fleche {
+  color: var(--areia);
+}
+
+@media (max-width: 1180px) {
+  .commerces {
+    grid-template-columns: 1fr 1fr;
+  }
+  .commerce-appel {
+    grid-column: span 2;
+  }
+}
+@media (max-width: 980px) {
+  .commerces {
+    grid-template-columns: 1fr;
+  }
+  .commerce-appel {
+    grid-column: auto;
+  }
+}

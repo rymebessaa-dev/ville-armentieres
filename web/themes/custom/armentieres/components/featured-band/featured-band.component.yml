@@ -1,0 +1,17 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Accueil : à la une"
+status: experimental
+description: "Bandeau terracotta « À la une » (maquette : .une)."
+props:
+  type: object
+  properties:
+    badge:
+      type: string
+    strong:
+      type: string
+    text:
+      type: string
+    cta:
+      type: string
+    url:
+      type: ['string', 'null']

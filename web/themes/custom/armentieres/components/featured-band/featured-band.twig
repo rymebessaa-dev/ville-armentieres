@@ -1,0 +1,13 @@
+{#
+/**
+ * @file
+ * Accueil : bandeau « À la une ».
+ */
+#}
+<div class="une">
+  <div class="wrap une-in">
+    <span class="une-badge">{{ badge }}</span>
+    <p>{% if strong %}<strong>{{ strong }}</strong> {% endif %}{{ text }}</p>
+    {% if url %}<a href="{{ url }}" class="btn">{{ cta }}</a>{% endif %}
+  </div>
+</div>

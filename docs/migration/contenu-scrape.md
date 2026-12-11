@@ -35,7 +35,9 @@ orphelin (INV-4).
 | Migration | Source | Destination |
 |---|---|---|
 | `scraped_node_page` | `content/scraped/*.json` | Contenus `page` : titre, chapô, composants, alias d'origine |
-| `scraped_menu_main` | Fils d'Ariane des mêmes fichiers | Menu principal (4 univers : Pratique, Citoyenne, Animée, Attractive) |
+| `scraped_menu_rubriques` | Fils d'Ariane des mêmes fichiers | Menu « Rubriques du site actuel » (4 univers : Pratique, Citoyenne, Animée, Attractive), pour le fil d'Ariane et le plan du site |
+| `site_menu_main` | Organisation de la maquette | Menu principal : Ma ville, Démarches, Événements, Famille, Se déplacer (liens vers les pages existantes) |
+| `site_menu_footer` | Liste fixe | Menu « Pied de page » : liens légaux |
 
 ## Correspondance
 

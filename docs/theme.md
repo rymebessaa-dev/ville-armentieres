@@ -59,12 +59,51 @@ Accessibilité sont pour l'instant définis dans `_armentieres_site_info()`
 ([`armentieres.theme`](../web/themes/custom/armentieres/armentieres.theme)). Ils seront
 rendus modifiables depuis l'administration (épic Contribution).
 
-## Différences assumées avec la maquette
+## Page d'accueil
 
-- **Organisation du menu** : la maquette propose *Ma ville, Démarches, Événements,
-  Famille…* ; le menu reste celui du site actuel (*Pratique, Citoyenne, Animée,
-  Attractive*) tant que la réorganisation n'est pas décidée avec la Ville.
-- **Bandeau de vigilance, horaires d'ouverture du jour, recherche** : pas encore de
-  données ni de fonctionnalité derrière, non intégrés.
-- **Page d'accueil** (en ce moment, actualités, agenda, commerçants…) : dépend des types
-  de contenu à venir (E03, E05, E06).
+Gabarit `templates/layout/page--front.html.twig`, composé des sections de la maquette :
+
+| Composant | Section |
+|---|---|
+| `home-hero` | Bandeau photo, titre, recherche, « En ce moment » (infos du jour, temps forts) |
+| `featured-band` | « À la une » |
+| `news-cards` | L'actualité |
+| `agenda-home` | L'agenda (filtres, événement mis en avant, mini-calendrier) |
+| `key-figures` | Grand projet en chiffres |
+| `shops-highlight` | Commerçants à l'honneur |
+| `photo-albums` | En images |
+| `publications` | Publications |
+| `newsletter` | Lettre d'information |
+
+Le **contenu** (textes, dates, chiffres) est celui de la maquette, dans
+[`data/accueil.yml`](../web/themes/custom/armentieres/data/accueil.yml). C'est un contenu de
+démonstration : il sera remplacé par les vrais contenus (actualités et agenda E03,
+annuaire E05, photothèque et kiosque E06) sans toucher aux composants. Chaque lien pointe
+vers la page importée correspondante si elle existe ; sinon l'élément s'affiche sans lien.
+
+**Photos** : celles de la maquette ne sont **pas versionnées** (droits à vérifier, travail
+d'Ophélie). Pour les voir en local, les extraire dans `web/sites/default/files/maquette/`
+(dossier ignoré par git). Sans elles, les sections affichent les aplats de couleur prévus
+par la maquette.
+
+## Menu principal
+
+Organisation de la maquette (*Ma ville, Démarches, Événements, Famille, Se déplacer*),
+importée par la migration `site_menu_main` : chaque lien pointe vers la première page
+existante parmi des adresses candidates, sinon l'entrée reste sans lien. Après un nouvel
+import de contenu, relancer `ddev drush migrate:import site_menu_main --update` pour relier
+les entrées qui ont trouvé leur page. La phrase d'introduction d'un onglet est la
+*description* du lien ; le bouton « Toutes mes démarches en ligne » est le lien de l'onglet.
+
+L'arborescence du site actuel (*Pratique, Citoyenne, Animée, Attractive*) est conservée
+dans le menu « Rubriques du site actuel », pour le fil d'Ariane et le plan du site.
+
+## Non branchés pour l'instant
+
+- **Recherche** du bandeau : envoie vers `/recherche`, qui sera créée avec l'épic
+  Trouvabilité (E08).
+- **Lettre d'information** : bouton désactivé tant que l'outil d'envoi n'est pas choisi.
+- **Filtres de l'agenda** : visuels, comme dans la maquette, en attendant le type Événement.
+- **Infos du jour** (météo, coupures) et **horaires du jour** : texte fixe de la maquette,
+  à relier à une source de données.
+- **Bandeau de vigilance** : non intégré (aucune alerte réelle à afficher).

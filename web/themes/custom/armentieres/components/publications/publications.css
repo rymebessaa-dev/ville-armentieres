@@ -1,0 +1,52 @@
+/* Accueil : publications (maquette : .pubs — version du 09/12) */
+.pubs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.pub {
+  display: flex;
+  gap: 24px;
+  border-top: 1px solid var(--areia-2);
+  padding: 24px 0;
+  align-items: center;
+}
+.couv {
+  flex: none;
+  width: 130px;
+  aspect-ratio: 1144 / 1582;
+  box-shadow: 4px 6px 0 var(--areia-2);
+}
+.couv-img {
+  object-fit: cover;
+  height: auto;
+}
+.couv-vide {
+  background: var(--verde);
+}
+.pub h3 {
+  font-size: 1.25rem;
+  margin: 4px 0 8px;
+}
+.pub p {
+  font-size: .92rem;
+  color: var(--texte-doux);
+  margin-bottom: 14px;
+}
+.pub .liens {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 980px) {
+  .pubs {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .pub {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -29,6 +29,9 @@ props:
     accessibility:
       type: object
       title: "Paramètres de l'onglet Accessibilité"
+    quick_access:
+      type: object
+      title: "Colonne « Accès rapides » du premier onglet (numéros d'urgence, liens)"
   required:
     - front_url
     - items

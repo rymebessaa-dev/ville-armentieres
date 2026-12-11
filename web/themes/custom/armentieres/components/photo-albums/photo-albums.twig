@@ -1,0 +1,25 @@
+{#
+/**
+ * @file
+ * Accueil : en images.
+ */
+#}
+<section class="section" aria-labelledby="t-images">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="t-images">{{ title }}</h2>
+      {% if more_url %}<a href="{{ more_url }}" class="lien-fleche">{{ more_label }}</a>{% endif %}
+    </div>
+    <div class="album-grid">
+      {% for album in items %}
+        {% set tag = album.url ? 'a' : 'div' %}
+        <{{ tag }}{% if album.url %} href="{{ album.url }}"{% endif %} class="album {{ album.size|default('a5') }}">
+          {% if album.image_url %}
+            <img class="photo" src="{{ album.image_url }}" alt="{{ album.alt }}" loading="lazy"{% if album.position %} style="object-position: {{ album.position }}"{% endif %}>
+          {% endif %}
+          <span>{{ album.title }}{% if album.count %}<small>{{ album.count }}</small>{% endif %}</span>
+        </{{ tag }}>
+      {% endfor %}
+    </div>
+  </div>
+</section>

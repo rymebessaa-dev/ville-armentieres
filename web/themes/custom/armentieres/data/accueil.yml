@@ -1,0 +1,223 @@
+# Contenu de la page d'accueil, repris de la maquette d'Ophélie Maramotti.
+#
+# Contenu de démonstration : il sera remplacé par les vrais contenus au fil
+# des épics (actualités et agenda E03, annuaires E05, photothèque et kiosque
+# E06). Les composants, eux, restent.
+#
+# - « links » : adresses candidates ; la première page existante est retenue,
+#   une URL externe est gardée telle quelle. Sans page existante, l'élément
+#   s'affiche sans lien.
+# - « image » : nom de fichier dans sites/default/files/maquette/ (photos de
+#   la maquette, non versionnées). Fichier absent : aplat de couleur.
+
+hero:
+  title_start: 'Bienvenue à'
+  title_highlight: 'Armentières'
+  lead: 'Démarches, horaires, actualité : la mairie en ligne.'
+  image: accueil-bandeau.webp
+  credit: 'Le centre-ville vu du ciel · photo provisoire'
+
+moment_title: 'En ce moment'
+infos:
+  - type: meteo
+    temperature: '7°'
+    title: "Aujourd'hui"
+    text: 'Averses, vent fort · 3° cette nuit'
+    links: []
+  - type: eau
+    title: "Coupure d'eau"
+    text: 'Rue de Lille · jeu. 10 déc., 8h – 12h'
+    links: []
+  - type: circulation
+    title: 'Circulation'
+    text: 'Rue du Général Leclerc : travaux, déviation'
+    links: []
+  - type: tout
+    title: 'Toutes les infos'
+    text: 'Travaux, coupures, fermetures'
+    links: []
+
+highlights:
+  - when: 'Avant le scrutin'
+    title: 'Présidentielle 2027 : êtes-vous inscrit ?'
+    text: "Vérifiez votre inscription sur les listes électorales et inscrivez-vous en ligne ou en mairie, jusqu'au 6e vendredi avant le scrutin."
+    cta: 'Je vérifie mon inscription'
+    style: terra
+    links: ['/sinscrire-sur-les-listes-electorales', '/elections']
+  - when: 'Janvier – février 2027'
+    title: 'Le recensement de la population revient'
+    text: "Un agent recenseur, muni d'une carte officielle, peut se présenter chez vous. Vous pourrez aussi répondre en ligne."
+    cta: 'En savoir plus'
+    style: ligne
+    links: ['/recensement-de-la-population']
+  - when: "Inscriptions jusqu'au 18 déc."
+    title: 'Concours des maisons et balcons illuminés'
+    text: 'Décorez votre façade, votre vitrine ou votre balcon pour les fêtes et tentez de remporter un prix.'
+    cta: 'Je participe'
+    style: ligne
+    links: []
+
+featured:
+  badge: 'À la une'
+  strong: 'Nouveau : vos démarches en ligne, 24h/24.'
+  text: 'Le portail « Mes démarches » simplifie vos demandes auprès de la mairie.'
+  cta: 'Accéder au portail'
+  links: ['https://mesdemarches.ville-armentieres.fr/']
+
+news:
+  title: "L'actualité"
+  more_label: "Toute l'actualité"
+  more_links: ['/actualites']
+  items:
+    - tag: 'Noël 2026'
+      title: 'Ensemble pour vivre la magie de Noël'
+      summary: 'Marché de Noël du 9 au 13 décembre place du Général de Gaulle, ateliers pour les enfants, puis la grande parade en centre-ville. Voici le programme, jour par jour.'
+      image: actu-1.webp
+      alt: 'Un enfant déguisé en lutin et une mascotte dans le petit train du marché de Noël'
+      color: v1
+      links: ['/ensemble-pour-vivre-la-magie-de-noel']
+    - tag: 'Solidarité'
+      title: 'Tous mobilisés pour le Téléthon'
+      image: actu-2.webp
+      alt: 'Un jeune enfant participe à un atelier sportif du Téléthon'
+      position: '52% 30%'
+      color: v2
+      links: ['/tous-mobilises-pour-le-telethon']
+    - tag: 'Consultation citoyenne'
+      title: 'Votre avis sur le journal municipal : enquête de lectorat'
+      image: actu-3.webp
+      alt: "Couverture du JDA, le journal d'Armentières, posée sur d'anciens numéros"
+      position: '50% 35%'
+      color: v3
+      links: ['/votre-avis-sur-le-journal-municipal-enquete-de-lectorat']
+    - tag: 'Développement durable'
+      title: 'Et si on réduisait nos déchets ?'
+      image: actu-4.webp
+      alt: 'Panneau lumineux indiquant « Upcycling » posé sur des jeans et du fil à coudre'
+      position: '50% 48%'
+      color: v4
+      links: ['/et-si-reduisait-nos-dechets', '/et-si-on-reduisait-nos-dechets']
+    - tag: 'Travaux'
+      title: 'Une rentrée classe !'
+      image: actu-5.webp
+      alt: 'Une salle de classe rénovée, avec tableau blanc et bureaux réglables'
+      position: '50% 45%'
+      color: v3
+      links: ['/une-rentree-classe']
+
+agenda:
+  title: "L'agenda"
+  more_label: "Tout l'agenda"
+  more_links: ['/agenda']
+  filters: ['Tout', 'Festivités', 'Spectacles', 'Sport', 'Enfants', 'Seniors']
+  featured:
+    title: 'Le marché de Noël'
+    text: "Le traditionnel marché de Noël s'installe en cœur de ville, avec chaque jour des animations pour toute la famille."
+    place: 'Place du Général de Gaulle'
+    date_from: '9'
+    date_to: '13'
+    month: 'déc.'
+    image: agenda-1.webp
+    alt: "Le marché de Noël devant l'hôtel de ville illuminé, avec un manège et un trône du Père Noël lumineux"
+    links: ['/le-marche-de-noel-0', '/le-marche-de-noel']
+  calendar:
+    label: 'Décembre 2026'
+    note: 'Marché de Noël : 9 – 13'
+    # Jour de la semaine du 1er (0 = lundi).
+    first_weekday: 1
+    days: 31
+    event_days: [9, 10, 11, 12, 13]
+    today: 9
+  items:
+    - day_name: 'mer.'
+      day: '9'
+      month: 'déc.'
+      title: 'Ateliers des lutins'
+      text: 'Ateliers créatifs pour tous publics et tous âges, lors du marché de Noël.'
+      place: "Horaires selon l'atelier"
+      tone: terra
+      links: ['/ateliers-des-lutins']
+    - day_name: 'jeu.'
+      day: '10'
+      month: 'déc.'
+      title: 'Ateliers des lutins'
+      text: 'Second rendez-vous des ateliers créatifs.'
+      place: 'Place du Général de Gaulle'
+      tone: vert
+      links: ['/ateliers-des-lutins-0']
+
+project:
+  eyebrow: 'Grands projets'
+  title: "L'aménagement de la rue du Général Leclerc en chiffres"
+  text: 'Le réaménagement complet de la rue, de la voirie aux plantations.'
+  more_label: 'Voir tous les grands projets'
+  more_links: ['/les-grands-projets']
+  figures:
+    - { value: '450 m', label: 'linéaires de voie aménagée' }
+    - { value: '1 M€', label: "d'investissement pour finaliser le projet" }
+    - { value: '34', label: 'nouveaux arbres plantés' }
+    - { value: '8 mois', label: 'de chantier prévisionnel' }
+
+shops:
+  title: "Nos commerçants à l'honneur"
+  more_label: 'Annuaire des commerçants'
+  more_links: ['/annuaire-des-commercants']
+  items:
+    - tag: 'Opticien'
+      title: 'Meilleur opticien de France 2026'
+      text: "Parmi les 6 finalistes nationaux en lice, c'est Baptiste Brulant, gérant d'Optique Barbry en centre-ville, qui remporte le prestigieux trophée."
+      who: 'Baptiste Brulant'
+      role: 'gérant'
+      image: commerce-1.webp
+      alt: "Baptiste Brulant souriant devant la vitrine d'Optique Barbry, élu Opticien de l'année"
+      position: '72% 40%'
+      links: ['/baptiste-brulant']
+    - tag: 'Hôtel-restaurant'
+      title: "Bientôt un siècle d'histoire pour l'Hôtel Joly"
+      text: "Arlette Joly a fêté ses 90 ans. L'hôtel, tenu par sa famille depuis bientôt cent ans, prépare son centenaire."
+      who: 'Arlette Joly'
+      role: 'gérante'
+      image: commerce-2.webp
+      alt: "Le hall de l'Hôtel Joly, avec ses lustres en cristal, ses boiseries et deux fauteuils rouges"
+      position: '50% 55%'
+      links: ['/arlette-joly']
+  call:
+    title: "Votre commerce dans l'annuaire"
+    text: "L'annuaire recense les commerces de la ville. Pour y figurer, ou pour proposer le portrait de votre boutique, contactez le service commerce."
+    cta: 'Contacter le service commerce'
+    cta_links: ['/commerce-artisanat']
+    links:
+      - { label: "Figurer dans l'annuaire", links: ['/integrermodifier-lannuaire-des-commercants'] }
+      - { label: 'Les marchés de la ville', links: ['/les-marches-darmentieres', '/les-marches-hebdomadaires'] }
+
+albums:
+  title: 'En images'
+  more_label: 'Voir toutes les images'
+  more_links: ['/phototheque']
+  items:
+    - { title: 'Journées du Patrimoine 2026', count: '5 médias', image: album-1.webp, alt: "Visite guidée des Journées du Patrimoine devant un grand décor peint de la ville", size: a1, links: [] }
+    - { title: 'Parade Fête des Nieulles 2026', count: '7 médias', image: album-2.webp, alt: 'Enfants costumés sous une pluie de confettis à la parade de la Fête des Nieulles', position: '70% 45%', size: a2, links: [] }
+    - { title: 'Nuit du Jazz 2026', count: '5 médias', image: album-3.webp, alt: 'Trompettiste en concert lors de la Nuit du Jazz', position: '55% 40%', size: a3, links: [] }
+    - { title: "Halloween - Marché d'automne", count: '5 médias', image: album-4.webp, alt: "Famille costumée et maquillée devant une arche de ballons orange et noirs, Halloween et marché d'automne", position: '50% 12%', size: a4, links: [] }
+    - { title: 'Color Run 2026', count: '6 médias', image: album-5.webp, alt: 'Coureurs couverts de poudre rose, bras levés, au Color Run', position: '55% 50%', size: a5, links: [] }
+    - { title: '82e anniversaire de la libération de la ville', count: '4 médias', image: album-6.webp, alt: "Dépôt de gerbe au cimetière militaire pour l'anniversaire de la Libération de la ville", position: '50% 40%', size: a6, links: [] }
+
+publications:
+  title: 'Publications'
+  items:
+    - title: 'JDA n°70 – Novembre, décembre 2026'
+      text: 'Retrouvez toute l’actualité de la ville. Numéros précédents : n°69 (septembre-octobre) et n°68 (juillet-août).'
+      image: publication-1.webp
+      alt: 'Couverture du JDA n°70, novembre-décembre 2026 : « Cher Père Noël », un enfant regarde par une boîte aux lettres'
+      links:
+        - { label: 'Tous les numéros', links: ['/le-journal-darmentieres-jda', '/kiosque'] }
+    - title: 'Sorties – octobre, novembre, décembre 2026'
+      text: 'Le programme culturel de la saison. Aussi dans le kiosque : la plaquette des permanences du Tissage des solidarités.'
+      image: publication-2.webp
+      alt: "Couverture du programme culturel octobre-décembre 2026 de la ville d'Armentières, illustrée d'un personnage blanc portant une maison de pierre"
+      links:
+        - { label: 'Toutes les publications', links: ['/kiosque', '/le-journal-darmentieres-jda'] }
+
+newsletter:
+  title: "La lettre d'information"
+  text: "L'actualité de la ville, par e-mail."

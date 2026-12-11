@@ -10,6 +10,37 @@
   margin-top: 24px;
 }
 
+/* Sections de l'accueil (maquette : .section, .section-head, .tag) */
+.section {
+  padding: 72px 0;
+}
+.bg-blanc {
+  background: var(--blanc);
+}
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  border-top: 2px solid var(--grafite);
+  padding-top: 14px;
+}
+.section-head h2 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+}
+.tag {
+  font-size: .88rem;
+  font-weight: 600;
+  color: var(--terracota-fonce);
+}
+@media (max-width: 600px) {
+  .section {
+    padding: 52px 0;
+  }
+}
+
 /* Colonne de lecture pour le contenu éditorial */
 .colonne {
   max-width: var(--texte-max);

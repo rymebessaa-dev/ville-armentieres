@@ -1,5 +1,5 @@
-id: scraped_menu_main
-label: "Contenu scrapé : menu principal (depuis les fils d'Ariane)"
+id: scraped_menu_rubriques
+label: "Contenu scrapé : arborescence des rubriques du site actuel (depuis les fils d'Ariane)"
 migration_tags:
   - armentieres
   - scraped
@@ -15,7 +15,7 @@ source:
 process:
   menu_name:
     plugin: default_value
-    default_value: main
+    default_value: rubriques
   title: title
   weight: weight
   enabled:

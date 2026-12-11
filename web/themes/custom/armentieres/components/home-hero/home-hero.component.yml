@@ -1,0 +1,19 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Accueil : bandeau et « En ce moment »"
+status: experimental
+description: "Bandeau photo avec titre, chapô et recherche ; infos pratiques du jour ; temps forts (maquette : .hero, .moment-zone)."
+props:
+  type: object
+  properties:
+    hero:
+      type: object
+      title: Bandeau (title_start, title_highlight, lead, image_url, credit)
+    moment_title:
+      type: string
+      title: Titre de la zone « En ce moment »
+    infos:
+      type: array
+      title: "Infos du jour (type : meteo, eau, circulation, tout)"
+    highlights:
+      type: array
+      title: Temps forts
