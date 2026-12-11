@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+
+## Description: Récupère les photos de la maquette d'Ophélie (branche Webdesign) pour la page d'accueil
+## Usage: maquette-photos
+## Example: "ddev maquette-photos"
+
+set -euo pipefail
+
+BRANCHE="origin/Webdesign"
+FICHIER="maquette-accueil-armentieres.html"
+
+git fetch -q origin Webdesign
+mkdir -p .ddev/.tmp
+git show "$BRANCHE:$FICHIER" > .ddev/.tmp/maquette.html
+ddev exec php scripts/maquette-photos.php .ddev/.tmp/maquette.html web/sites/default/files/maquette
+rm -f .ddev/.tmp/maquette.html
+ddev drush cache:rebuild >/dev/null

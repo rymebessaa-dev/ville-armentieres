@@ -81,10 +81,11 @@ démonstration : il sera remplacé par les vrais contenus (actualités et agenda
 annuaire E05, photothèque et kiosque E06) sans toucher aux composants. Chaque lien pointe
 vers la page importée correspondante si elle existe ; sinon l'élément s'affiche sans lien.
 
-**Photos** : celles de la maquette ne sont **pas versionnées** (droits à vérifier, travail
-d'Ophélie). Pour les voir en local, les extraire dans `web/sites/default/files/maquette/`
-(dossier ignoré par git). Sans elles, les sections affichent les aplats de couleur prévus
-par la maquette.
+**Photos** : celles de la maquette ne sont **pas copiées dans le thème** (droits à vérifier,
+travail d'Ophélie). `ddev maquette-photos` (lancé aussi par `ddev setup`) les extrait de la
+maquette de la branche `Webdesign` vers `web/sites/default/files/maquette/` (dossier ignoré
+par git). Si Ophélie modifie ses photos, relancer la commande. Sans elles, les sections
+affichent les aplats de couleur prévus par la maquette.
 
 ## Menu principal
 

@@ -25,13 +25,21 @@ Refonte du site [ville-armentieres.fr](https://www.ville-armentieres.fr/) (Drupa
 git clone https://github.com/rymebessaa-dev/ville-armentieres.git
 cd ville-armentieres
 git switch dev
-ddev setup        # démarre DDEV, installe les dépendances et le site depuis config/sync
+ddev setup        # installe tout : dépendances, site, contenus importés, photos de la maquette
 ```
 
-Le site est accessible sur **https://ville-armentieres.ddev.site** — `ddev drush uli` génère un lien de connexion admin.
+Le site est accessible sur **http://ville-armentieres.ddev.site** — `ddev drush uli` génère un lien de connexion admin.
 
-> `ddev setup` est l'équivalent de :
-> `ddev start && ddev composer install && ddev drush site:install --existing-config -y`
+`ddev setup` enchaîne :
+
+1. `ddev start` et `ddev composer install` ;
+2. l'installation du site depuis `config/sync` (**efface la base locale**) ;
+3. l'import des pages du site actuel et des menus (`ddev drush migrate:import --tag=armentieres`) ;
+4. la récupération des photos de la maquette d'Ophélie depuis la branche `Webdesign`
+   (`ddev maquette-photos`), utilisées par la page d'accueil.
+
+Pour mettre à jour un site déjà installé sans tout effacer : `ddev composer install && ddev drush deploy`
+puis `ddev drush migrate:import --tag=armentieres --update`.
 
 ## Commandes du quotidien
 
