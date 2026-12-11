@@ -1,0 +1,88 @@
+{
+  "url": "https://www.ville-armentieres.fr/pratique",
+  "slug": "pratique",
+  "title": "Pratique | Ville d'Armentières",
+  "h1": "Pratique",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-11/drone%20ville.jpg?itok=tyzGYJsi",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/IMG_0753.JPG?h=e5aec6c8&amp;itok=EL4TVb9M\"/>\n<div class=\"teaser__content__part\">\n<h2>État-civil</h2>\n<p data-dot=\"3\"> Demande de passeport ? de carte d'identité ? Ou toutes autres démarches ? Vous êtes dans la bonne rubrique ! </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/etat-civil\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/DJI_0038.jpg?h=9561dff1&amp;itok=8dWELy6F\"/>\n<div class=\"teaser__content__part\">\n<h2>Urbanisme et logement</h2>\n<p data-dot=\"3\"> Retrouvez ici toutes les informations relatives aux démarches d'urbanisme (PLU, primes toitures...) et de logement (demandes de logement). </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/urbanisme-et-logement\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A7899.jpg?h=26ecbb49&amp;itok=-uYYEtwa\"/>\n<div class=\"teaser__content__part\">\n<h2>Emploi</h2>\n<p data-dot=\"3\"> Offres d'emploi, agences d'intérim, candidatures... Parcourez cette rubrique si vous cherchez des informations liées à l'emploi. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/emploi\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A8779.jpg?h=fd822999&amp;itok=A8rqFbXF\"/>\n<div class=\"teaser__content__part\">\n<h2>Famille</h2>\n<p data-dot=\"3\"> Crèches, écoles, centres aérés, restauration collective... Cette rubrique est dédiée aux démarches familiales. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/famille\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A0217_0.jpg?h=2488ffa5&amp;itok=jbetuigh\"/>\n<div class=\"teaser__content__part\">\n<h2>Se déplacer</h2>\n<p data-dot=\"3\"> À vélo, à pied, en transport en commun, en voiture... Les mobilités sont au cœur de nos préoccupations et de votre quotidien. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/se-deplacer\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/Depositphotos_198142280_L%20copy.jpg?h=2d17d2d8&amp;itok=0rZBObea\"/>\n<div class=\"teaser__content__part\">\n<h2>Outils numériques</h2>\n<p data-dot=\"3\"> Plusieurs outils numériques sont à votre disposition pour simplifier vos démarches administratives et vous accompagner au quotidien.  </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/outils-numeriques\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/A_AMBITIEUSE_ANGLAIS.00_01_10_29.Still002.jpg?h=80871fb7&amp;itok=FHUDm6o4\"/>\n<div class=\"teaser__content__part\">\n<h2>Cadre de vie</h2>\n<p data-dot=\"3\"> Veiller à la tranquillité de tous et améliorer le cadre de vie des Armentiérois(es) sont au cœur des missions de la Ville. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/cadre-de-vie-0\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/20%20copy.jpg?h=3295e2ea&amp;itok=_ak_SkfA\"/>\n<div class=\"teaser__content__part\">\n<h2>La propreté urbaine, l'affaire de tous !</h2>\n<p data-dot=\"3\"> La propreté urbaine ? C'est l'affaire de tous ! De vous, de nous. Pour le mieux-vivre ensemble. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/la-proprete-urbaine-laffaire-de-tous\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "État-civil\nDemande de passeport ? de carte d'identité ? Ou toutes autres démarches ? Vous êtes dans la bonne rubrique !\nLire la suite\nUrbanisme et logement\nRetrouvez ici toutes les informations relatives aux démarches d'urbanisme (PLU, primes toitures...) et de logement (demandes de logement).\nLire la suite\nEmploi\nOffres d'emploi, agences d'intérim, candidatures... Parcourez cette rubrique si vous cherchez des informations liées à l'emploi.\nLire la suite\nFamille\nCrèches, écoles, centres aérés, restauration collective... Cette rubrique est dédiée aux démarches familiales.\nLire la suite\nSe déplacer\nÀ vélo, à pied, en transport en commun, en voiture... Les mobilités sont au cœur de nos préoccupations et de votre quotidien.\nLire la suite\nOutils numériques\nPlusieurs outils numériques sont à votre disposition pour simplifier vos démarches administratives et vous accompagner au quotidien.\nLire la suite\nCadre de vie\nVeiller à la tranquillité de tous et améliorer le cadre de vie des Armentiérois(es) sont au cœur des missions de la Ville.\nLire la suite\nLa propreté urbaine, l'affaire de tous !\nLa propreté urbaine ? C'est l'affaire de tous ! De vous, de nous. Pour le mieux-vivre ensemble.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/IMG_0753.JPG?h=e5aec6c8&itok=EL4TVb9M",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/DJI_0038.jpg?h=9561dff1&itok=8dWELy6F",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A7899.jpg?h=26ecbb49&itok=-uYYEtwa",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A8779.jpg?h=fd822999&itok=A8rqFbXF",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A0217_0.jpg?h=2488ffa5&itok=jbetuigh",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/Depositphotos_198142280_L%20copy.jpg?h=2d17d2d8&itok=0rZBObea",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/A_AMBITIEUSE_ANGLAIS.00_01_10_29.Still002.jpg?h=80871fb7&itok=FHUDm6o4",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/20%20copy.jpg?h=3295e2ea&itok=_ak_SkfA",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/etat-civil",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/urbanisme-et-logement",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/emploi",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/famille",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/se-deplacer",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/outils-numeriques",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/cadre-de-vie-0",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-proprete-urbaine-laffaire-de-tous",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:19:22"
+}

@@ -1,0 +1,52 @@
+{
+  "url": "https://www.ville-armentieres.fr/etat-civil",
+  "slug": "etat-civil",
+  "title": "État-civil | Ville d'Armentières",
+  "h1": "État-civil",
+  "meta_description": "Demande de passeport ? de carte d'identité ? Ou toutes autres démarches ? Vous êtes dans la bonne rubrique !",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-07/IMG_0753.JPG?itok=VbDqSfMP",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "État-civil"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Demande de passeport ? de carte d'identité ? Ou toutes autres démarches ? Vous êtes dans la bonne rubrique !</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/IMG_6761.JPG?h=e5aec6c8&amp;itok=6Bg5g8FY\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les démarches - État-civil</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tVous souhaitez réaliser une démarche relative à l'état-civil ? Nous les avons regroupées dans cette rubrique. Vous n'avez plus qu'à choisir la vôtre. \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-demarches-etat-civil\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/IMG_8230.jpg?h=d4b61c7a&amp;itok=kgYA9nxH\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le Cimetière</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe Cimetière propose des concessions pour les défunts décédés à Armentières, ou qui y étaient domiciliés et à ceux qui y bénéficient d’une concession de famille ou qui peuvent justifier d’un lien...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-cimetiere\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A3524.jpg?h=8cdab4f8&amp;itok=gZ1ubE1j\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Recensement de la population</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tPour les communes de plus de 10 000 habitants, le recensement de la population s’effectue chaque année (de mi-janvier à fin février) par sondage auprès d’un échantillon de 8% des adresses de la...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/recensement-de-la-population\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Demande de passeport ? de carte d'identité ? Ou toutes autres démarches ? Vous êtes dans la bonne rubrique !\nLes démarches - État-civil\nVous souhaitez réaliser une démarche relative à l'état-civil ? Nous les avons regroupées dans cette rubrique. Vous n'avez plus qu'à choisir la vôtre.\nLire la suite\nLe Cimetière\nLe Cimetière propose des concessions pour les défunts décédés à Armentières, ou qui y étaient domiciliés et à ceux qui y bénéficient d’une concession de famille ou qui peuvent justifier d’un lien...\nLire la suite\nRecensement de la population\nPour les communes de plus de 10 000 habitants, le recensement de la population s’effectue chaque année (de mi-janvier à fin février) par sondage auprès d’un échantillon de 8% des adresses de la...\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/IMG_6761.JPG?h=e5aec6c8&itok=6Bg5g8FY",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/IMG_8230.jpg?h=d4b61c7a&itok=kgYA9nxH",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A3524.jpg?h=8cdab4f8&itok=gZ1ubE1j",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/les-demarches-etat-civil",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-cimetiere",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/recensement-de-la-population",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:19:34"
+}

@@ -1,0 +1,68 @@
+{
+  "url": "https://www.ville-armentieres.fr/culture",
+  "slug": "culture",
+  "title": "Culture | Ville d'Armentières",
+  "h1": "Culture",
+  "meta_description": "De la danse, de la musique, de la lecture, de la couture... La Ville propose des activités culturelles variées et accessibles à tous !",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-07/IMG_9991%20copy.jpg?itok=fusDN-RR",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Animée",
+      "href": "https://www.ville-armentieres.fr/animee"
+    },
+    {
+      "text": "Culture"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>De la danse, de la musique, de la lecture, de la couture... La Ville propose des activités culturelles variées et accessibles à tous !</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/expo.jpg?h=1e28c8ba&amp;itok=SaVR4iKG\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>La culture pour tous !</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tSuivre des cours d’arts plastiques, aller au spectacle, se faire une toile,… Armentières cherche à rendre la culture accessible à tous. C’est le sens de nombreux projets, des plus ambitieux aux...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/la-culture-pour-tous\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/art.jpg?h=6f9a23ba&amp;itok=9d3tkb_N\"/>\n<div class=\"teaser__content__part\">\n<h2>Les pratiques artistiques</h2>\n<p data-dot=\"3\"> Découvrir ou approfondir des pratiques artistiques avec des enseignants diplômés, prêts à partager leur passion, c’est ce que vous propose la direction de la culture. En complément de l’école de... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/les-pratiques-artistiques-0\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/mediatheque.jpg?h=10dd9dbe&amp;itok=Bnvj33Z8\"/>\n<div class=\"teaser__content__part\">\n<h2>La Médiathèque l'Albatros</h2>\n<p data-dot=\"3\"> La Médiathèque d’Armentières, a ouvert ses portes à l'automne 2007. Installés dans un bâtiment d’une architecture résolument moderne et de caractère, les 19 membres de l’équipe de l’Albatros proposent... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/la-mediatheque-lalbatros\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A7893%20%28Large%29.jpg?h=ea95bb15&amp;itok=qhuVySO1\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les associations culturelles</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tDécouvrez la liste des associations culturelles présentes à Armentières.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-associations-culturelles\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-05/123A5864.jpg?h=6c61d836&amp;itok=qtCxoOZL\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le ReX</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tAncien cinéma ouvert en 1936 rue Robert Schuman, le Rex accueille aujourd'hui l'Office de tourisme de l'armentiérois et des weppes ainsi que plusieurs espaces d'expositions et un musée d'histoire...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-rex\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "De la danse, de la musique, de la lecture, de la couture... La Ville propose des activités culturelles variées et accessibles à tous !\nLa culture pour tous !\nSuivre des cours d’arts plastiques, aller au spectacle, se faire une toile,… Armentières cherche à rendre la culture accessible à tous. C’est le sens de nombreux projets, des plus ambitieux aux...\nLire la suite\nLes pratiques artistiques\nDécouvrir ou approfondir des pratiques artistiques avec des enseignants diplômés, prêts à partager leur passion, c’est ce que vous propose la direction de la culture. En complément de l’école de...\nLire la suite\nLa Médiathèque l'Albatros\nLa Médiathèque d’Armentières, a ouvert ses portes à l'automne 2007. Installés dans un bâtiment d’une architecture résolument moderne et de caractère, les 19 membres de l’équipe de l’Albatros proposent...\nLire la suite\nLes associations culturelles\nDécouvrez la liste des associations culturelles présentes à Armentières.\nLire la suite\nLe ReX\nAncien cinéma ouvert en 1936 rue Robert Schuman, le Rex accueille aujourd'hui l'Office de tourisme de l'armentiérois et des weppes ainsi que plusieurs espaces d'expositions et un musée d'histoire...\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/expo.jpg?h=1e28c8ba&itok=SaVR4iKG",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/art.jpg?h=6f9a23ba&itok=9d3tkb_N",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/mediatheque.jpg?h=10dd9dbe&itok=Bnvj33Z8",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A7893%20%28Large%29.jpg?h=ea95bb15&itok=qhuVySO1",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-05/123A5864.jpg?h=6c61d836&itok=qtCxoOZL",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/la-culture-pour-tous",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-pratiques-artistiques-0",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/la-mediatheque-lalbatros",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-associations-culturelles",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-rex",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:20:49"
+}

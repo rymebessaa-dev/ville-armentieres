@@ -1,0 +1,68 @@
+{
+  "url": "https://www.ville-armentieres.fr/commerce-artisanat",
+  "slug": "commerce-artisanat",
+  "title": "Commerce & artisanat | Ville d'Armentières",
+  "h1": "Commerce & artisanat",
+  "meta_description": "Notre Cité compte plus d'une centaine de commerçants et d'artisans, sans compter ceux qui animent nos marchés. C'est ce qui fait d'elle un territoire attractif et accueillant !",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/03%20copy.jpg?itok=2osid0AK",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Animée",
+      "href": "https://www.ville-armentieres.fr/animee"
+    },
+    {
+      "text": "Commerce & artisanat"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Notre Cité compte plus d'une centaine de commerçants et d'artisans, sans compter ceux qui animent nos marchés. C'est ce qui fait d'elle un territoire attractif et accueillant !</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_1477%20copie%20copy.jpg?h=2743a0c1&amp;itok=tRszUqII\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Annuaire des commerçants</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tRestaurants, fleuristes, bijouteries, pharmacies... Nous vous présentons une bonne partie des commerçants d'Armentières. \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/annuaire-des-commercants\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-02/IMG_9937_0.jpg?h=20014d77&amp;itok=-WUsvfVS\"/>\n<div class=\"teaser__content__part\">\n<h2>Les marchés d'Armentières</h2>\n<p data-dot=\"3\"> Armentières fait parler d'elle pour la qualité de ses marchés d'approvisionnement. Partez à leur découverte et venez y faire un tour. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/les-marches-darmentieres\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-03/HAVETS.jpg?h=2f09f8d7&amp;itok=fl80bc7k\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Intégrer/modifier l'annuaire des commerçants</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tVous venez d'ouvrir votre commerce à Armentières et vous souhaitez figurer dans l'annuaire des commerçants ? Ou vous souhaitez modifier votre page dans l'annuaire ? Ca se passe par ici !\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/integrermodifier-lannuaire-des-commercants\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-04/Man%C3%A8ge%20centre%20ville.jpg?h=433f5c95&amp;itok=1AScln41\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les fêtes foraines, plaisir des petits et grands enfants</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tDédiées à l’amusement et aux sensations toujours plus fortes, les fêtes foraines telles que nous les connaissons font forcément partie, de près ou de loin, du paysage de notre enfance. Ces...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-fetes-foraines-plaisir-des-petits-et-grands-enfants\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-02/123A3547.jpg?h=f165c92a&amp;itok=oVZw4iMV\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les braderies 2026</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tDécouvrez le planning prévisionnel des braderies organisées par la Ville et ses partenaires associatifs. \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-braderies-2026\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Notre Cité compte plus d'une centaine de commerçants et d'artisans, sans compter ceux qui animent nos marchés. C'est ce qui fait d'elle un territoire attractif et accueillant !\nAnnuaire des commerçants\nRestaurants, fleuristes, bijouteries, pharmacies... Nous vous présentons une bonne partie des commerçants d'Armentières.\nLire la suite\nLes marchés d'Armentières\nArmentières fait parler d'elle pour la qualité de ses marchés d'approvisionnement. Partez à leur découverte et venez y faire un tour.\nLire la suite\nIntégrer/modifier l'annuaire des commerçants\nVous venez d'ouvrir votre commerce à Armentières et vous souhaitez figurer dans l'annuaire des commerçants ? Ou vous souhaitez modifier votre page dans l'annuaire ? Ca se passe par ici !\nLire la suite\nLes fêtes foraines, plaisir des petits et grands enfants\nDédiées à l’amusement et aux sensations toujours plus fortes, les fêtes foraines telles que nous les connaissons font forcément partie, de près ou de loin, du paysage de notre enfance. Ces...\nLire la suite\nLes braderies 2026\nDécouvrez le planning prévisionnel des braderies organisées par la Ville et ses partenaires associatifs.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_1477%20copie%20copy.jpg?h=2743a0c1&itok=tRszUqII",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-02/IMG_9937_0.jpg?h=20014d77&itok=-WUsvfVS",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-03/HAVETS.jpg?h=2f09f8d7&itok=fl80bc7k",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-04/Man%C3%A8ge%20centre%20ville.jpg?h=433f5c95&itok=1AScln41",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-02/123A3547.jpg?h=f165c92a&itok=oVZw4iMV",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/annuaire-des-commercants",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-marches-darmentieres",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/integrermodifier-lannuaire-des-commercants",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-fetes-foraines-plaisir-des-petits-et-grands-enfants",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-braderies-2026",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:21:40"
+}

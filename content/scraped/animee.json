@@ -1,0 +1,80 @@
+{
+  "url": "https://www.ville-armentieres.fr/animee",
+  "slug": "animee",
+  "title": "Animée | Ville d'Armentières",
+  "h1": "Animée",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-11/1C7A7255%20copy.jpg?itok=rLpKZxYm",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Animée"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/IMG_9991%20copy.jpg?h=26ecbb49&amp;itok=n7K3_oq4\"/>\n<div class=\"teaser__content__part\">\n<h2>Culture</h2>\n<p data-dot=\"3\"> De la danse, de la musique, de la lecture, de la couture... La Ville propose des activités culturelles variées et accessibles à tous ! </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/culture\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/IMG_1410.jpg?h=baf94284&amp;itok=NGBTymkB\"/>\n<div class=\"teaser__content__part\">\n<h2>Sport</h2>\n<p data-dot=\"3\"> Associations sportives, équipements, terrains, city-stades... La Ville est dotée d'une large offre sportive. On vous laisse la découvrir...  </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/sport-0\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_2369%20copy_0.jpg?h=26ecbb49&amp;itok=pa9x63M_\"/>\n<div class=\"teaser__content__part\">\n<h2>Seniors</h2>\n<p data-dot=\"3\"> Dynamiques et motivés, les seniors d'Armentières trouvent au sein de notre Service des activités à la carte et selon leurs envies. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/seniors\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/6583%20%281%29%20copy.jpg?h=32d3e6e7&amp;itok=VtdnUyGy\"/>\n<div class=\"teaser__content__part\">\n<h2>Associations</h2>\n<p data-dot=\"3\"> Fière de son tissu associatif dense et solidaire, notre Ville compte plus d'une centaine de structures sur son territoire. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/associations\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/03%20copy.jpg?h=80d43bfb&amp;itok=7s-K_Wzr\"/>\n<div class=\"teaser__content__part\">\n<h2>Commerce &amp; artisanat</h2>\n<p data-dot=\"3\"> Notre Cité compte plus d'une centaine de commerçants et d'artisans, sans compter ceux qui animent nos marchés. C'est ce qui fait d'elle un territoire attractif et accueillant ! </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/commerce-artisanat\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-02/1c7a4352.jpg?h=b12c5737&amp;itok=h0h3lLL8\"/>\n<div class=\"teaser__content__part\">\n<h2>Jeunesse</h2>\n<p data-dot=\"3\"> Pas question pour les jeunes Armentiérois(es) de s'ennuyer ! Les animateurs du Service jeunesse leur réservent des activités sur-mesure. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/jeunesse-0\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/centre%20a%C3%A9r%C3%A9%202.jpg?h=5f8daae9&amp;itok=_mjKEqoA\"/>\n<div class=\"teaser__content__part\">\n<h2>Activités extra-scolaires</h2>\n<p data-dot=\"3\"> S'épanouir en dehors de l'école c'est tout autant essentiel au bien-être des enfants et des jeunes. Voici quelques idées d'activités extra-scolaire. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/activites-extra-scolaires\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Culture\nDe la danse, de la musique, de la lecture, de la couture... La Ville propose des activités culturelles variées et accessibles à tous !\nLire la suite\nSport\nAssociations sportives, équipements, terrains, city-stades... La Ville est dotée d'une large offre sportive. On vous laisse la découvrir...\nLire la suite\nSeniors\nDynamiques et motivés, les seniors d'Armentières trouvent au sein de notre Service des activités à la carte et selon leurs envies.\nLire la suite\nAssociations\nFière de son tissu associatif dense et solidaire, notre Ville compte plus d'une centaine de structures sur son territoire.\nLire la suite\nCommerce & artisanat\nNotre Cité compte plus d'une centaine de commerçants et d'artisans, sans compter ceux qui animent nos marchés. C'est ce qui fait d'elle un territoire attractif et accueillant !\nLire la suite\nJeunesse\nPas question pour les jeunes Armentiérois(es) de s'ennuyer ! Les animateurs du Service jeunesse leur réservent des activités sur-mesure.\nLire la suite\nActivités extra-scolaires\nS'épanouir en dehors de l'école c'est tout autant essentiel au bien-être des enfants et des jeunes. Voici quelques idées d'activités extra-scolaire.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/IMG_9991%20copy.jpg?h=26ecbb49&itok=n7K3_oq4",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/IMG_1410.jpg?h=baf94284&itok=NGBTymkB",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_2369%20copy_0.jpg?h=26ecbb49&itok=pa9x63M_",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/6583%20%281%29%20copy.jpg?h=32d3e6e7&itok=VtdnUyGy",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/03%20copy.jpg?h=80d43bfb&itok=7s-K_Wzr",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-02/1c7a4352.jpg?h=b12c5737&itok=h0h3lLL8",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/centre%20a%C3%A9r%C3%A9%202.jpg?h=5f8daae9&itok=_mjKEqoA",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/culture",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/sport-0",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/seniors",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/associations",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/commerce-artisanat",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/jeunesse-0",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/activites-extra-scolaires",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:17:56"
+}

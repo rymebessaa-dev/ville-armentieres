@@ -1,0 +1,48 @@
+{
+  "url": "https://www.ville-armentieres.fr/fibre-optique-et-antennes-relais",
+  "slug": "fibre-optique-et-antennes-relais",
+  "title": "Fibre optique et antennes relais | Ville d'Armentières",
+  "h1": "Fibre optique et antennes relais",
+  "meta_description": "Vous avez des questions sur le déploiement de la fibre optique à Armentières ?",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-10/fibre%201.jpg?itok=jiwYSH3N",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Pratique",
+      "href": "https://www.ville-armentieres.fr/pratique"
+    },
+    {
+      "text": "Outils numériques",
+      "href": "https://www.ville-armentieres.fr/outils-numeriques"
+    },
+    {
+      "text": "Fibre optique et antennes relais"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Vous avez des questions sur le déploiement de la fibre optique à Armentières ?</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/fibre.jpg?h=e5aec6c8&amp;itok=0sq-V0zo\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le déploiement de la fibre optique </span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe déploiement de la fibre optique dans les communes relève de la compétence de la Métropole Européenne de Lille (MEL). \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-deploiement-de-la-fibre-optique\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/antenne.jpg?h=53f548a3&amp;itok=q-QBJ7dm\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>L'implantation des antennes relais sur le territoire</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLorsqu’un opérateur de téléphonie mobile envisage une nouvelle implantation ou une modification d’antennes relais, il réalise un dossier d’informations à l’attention des riverains : le Dossier d...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/limplantation-des-antennes-relais-sur-le-territoire\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Vous avez des questions sur le déploiement de la fibre optique à Armentières ?\nLe déploiement de la fibre optique\nLe déploiement de la fibre optique dans les communes relève de la compétence de la Métropole Européenne de Lille (MEL).\nLire la suite\nL'implantation des antennes relais sur le territoire\nLorsqu’un opérateur de téléphonie mobile envisage une nouvelle implantation ou une modification d’antennes relais, il réalise un dossier d’informations à l’attention des riverains : le Dossier d...\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/fibre.jpg?h=e5aec6c8&itok=0sq-V0zo",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/antenne.jpg?h=53f548a3&itok=q-QBJ7dm",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/le-deploiement-de-la-fibre-optique",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/limplantation-des-antennes-relais-sur-le-territoire",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:32:09"
+}

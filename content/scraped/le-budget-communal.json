@@ -1,0 +1,56 @@
+{
+  "url": "https://www.ville-armentieres.fr/le-budget-communal",
+  "slug": "le-budget-communal",
+  "title": "Le budget communal | Ville d'Armentières",
+  "h1": "Le budget communal",
+  "meta_description": "La Ville vote chaque année, au mois de mars, son budget, permettant aux Services municipaux d'engager les projets d'une année.",
+  "og_image": "",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Votre mairie",
+      "href": "https://www.ville-armentieres.fr/votre-mairie"
+    },
+    {
+      "text": "Le budget communal"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>La Ville vote chaque année, au mois de mars, son budget, permettant aux Services municipaux d'engager les projets d'une année.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/budget%203.jpg?h=72b91b48&amp;itok=hYgYZBDU\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Comprendre le budget d'une commune</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tUn budget est un acte juridique de prévision et d’autorisation financières par lequel sont prévues et définies les recettes et les dépenses annuelles de la collectivité. \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/comprendre-le-budget-dune-commune\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/budget%202.jpg?h=b5f6764c&amp;itok=A9omgtKg\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le budget 2024 de la ville</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe budget 2024 de la Ville s’élève à 52 959 492,64 M € et est obligatoirement réparti en deux sections : le fonctionnement et l’investissement, qui doivent être chacune équilibrée en...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-budget-2024-de-la-ville\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/budget%203.jpg?h=72b91b48&amp;itok=hYgYZBDU\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Le budget de la Ville 2025</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe 13 mars dernier, le conseil Municipal a voté le budget de la collectivité de l'année 2025. Il s'élève à 56 M€\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/le-budget-de-la-ville-2025\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "La Ville vote chaque année, au mois de mars, son budget, permettant aux Services municipaux d'engager les projets d'une année.\nComprendre le budget d'une commune\nUn budget est un acte juridique de prévision et d’autorisation financières par lequel sont prévues et définies les recettes et les dépenses annuelles de la collectivité.\nLire la suite\nLe budget 2024 de la ville\nLe budget 2024 de la Ville s’élève à 52 959 492,64 M € et est obligatoirement réparti en deux sections : le fonctionnement et l’investissement, qui doivent être chacune équilibrée en...\nLire la suite\nLe budget de la Ville 2025\nLe 13 mars dernier, le conseil Municipal a voté le budget de la collectivité de l'année 2025. Il s'élève à 56 M€\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/budget%203.jpg?h=72b91b48&itok=hYgYZBDU",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/budget%202.jpg?h=b5f6764c&itok=A9omgtKg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/budget%203.jpg?h=72b91b48&itok=hYgYZBDU",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/comprendre-le-budget-dune-commune",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-budget-2024-de-la-ville",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/le-budget-de-la-ville-2025",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:28:29"
+}

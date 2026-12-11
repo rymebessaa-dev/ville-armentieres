@@ -1,0 +1,52 @@
+{
+  "url": "https://www.ville-armentieres.fr/point-justice-0",
+  "slug": "point-justice-0",
+  "title": "Point Justice | Ville d'Armentières",
+  "h1": "Point Justice",
+  "meta_description": "Le Point Justice est accessible à tous les Armentiérois(es) ainsi que les habitants des autres communes. On y trouve écoute, informations et discrétion professionnelle.",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-08/point%20justice_0.jpg?itok=Xxm8iM6v",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne",
+      "href": "https://www.ville-armentieres.fr/citoyenne"
+    },
+    {
+      "text": "Point Justice"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Le Point Justice est accessible à tous les Armentiérois(es) ainsi que les habitants des autres communes. On y trouve écoute, informations et discrétion professionnelle.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/PAD%20Point%20justice.jpg?h=6e388954&amp;itok=lQF1u1G8\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Présentation du Point Justice</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLe point-justice est un service municipal qui a pour mission de faire connaître à chacun ses droits et d’aider le justiciable à les mettre en œuvre.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/presentation-du-point-justice\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/avocat.jpg?h=82caa1de&amp;itok=iPd4s5rB\"/>\n<div class=\"teaser__content__part\">\n<h2>Les intervenants</h2>\n<p data-dot=\"3\"> Plusieurs professionnels reçoivent les Armentiérois pour leur problématiques liées aux droits. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/les-intervenants\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/point%20justice_0.jpg?h=e5aec6c8&amp;itok=KFaQkMfN\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Les événements du Point justice</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tPlusieurs événements sont organisés chaque année au sein du Point Justice...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/les-evenements-du-point-justice\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Le Point Justice est accessible à tous les Armentiérois(es) ainsi que les habitants des autres communes. On y trouve écoute, informations et discrétion professionnelle.\nPrésentation du Point Justice\nLe point-justice est un service municipal qui a pour mission de faire connaître à chacun ses droits et d’aider le justiciable à les mettre en œuvre.\nLire la suite\nLes intervenants\nPlusieurs professionnels reçoivent les Armentiérois pour leur problématiques liées aux droits.\nLire la suite\nLes événements du Point justice\nPlusieurs événements sont organisés chaque année au sein du Point Justice...\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/PAD%20Point%20justice.jpg?h=6e388954&itok=lQF1u1G8",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/avocat.jpg?h=82caa1de&itok=iPd4s5rB",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/point%20justice_0.jpg?h=e5aec6c8&itok=KFaQkMfN",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/presentation-du-point-justice",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-intervenants",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-evenements-du-point-justice",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:23:07"
+}

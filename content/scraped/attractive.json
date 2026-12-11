@@ -1,0 +1,72 @@
+{
+  "url": "https://www.ville-armentieres.fr/attractive",
+  "slug": "attractive",
+  "title": "Attractive | Ville d'Armentières",
+  "h1": "Attractive",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-10/Sans%20titre-10.jpg?itok=iYx0HhEj",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"a-edito col-12 field-content\">\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/interieur_usine_10%20copy_0.jpg?h=19abf7fc&amp;itok=P06VMoau\"/>\n<div class=\"teaser__content__part\">\n<h2>Patrimoine et tourisme</h2>\n<p data-dot=\"3\"> Notre ville dispose d'un riche patrimoine (culturel, architectural...) qui fait d'elle la Cité de la toile... Partez à sa découverte.  </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/patrimoine-et-tourisme\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_0245%20copy.jpg?h=798a149b&amp;itok=4bc0q4iw\"/>\n<div class=\"teaser__content__part\">\n<h2>L'offre culturelle</h2>\n<p data-dot=\"3\"> Pas question de s'ennuyer ici ! Voici l'offre culturelle de notre territoire. Il y en a pour tous les goûts. Bon amusement ! </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/loffre-culturelle\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_2750%20copy.jpg?h=bae7209c&amp;itok=M8tv3r_O\"/>\n<div class=\"teaser__content__part\">\n<h2>Découvrir Armentières</h2>\n<p data-dot=\"3\"> C'est peut être la première fois que vous mettez les pieds à Armentières ? Nous vous proposons un petit tour d'horizon de la Ville. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/decouvrir-armentieres\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/euraloisirs%20copy.jpg?h=253392fd&amp;itok=Vd5wdpCZ\"/>\n<div class=\"teaser__content__part\">\n<h2>Développement économique et grands projets</h2>\n<p data-dot=\"3\"> Rendre la ville attractive et la faire prospérer, c'est aussi la mission de la municipalité. Zoom sur la politique de développement économique et les grands projets. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/developpement-economique-et-grands-projets\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/08%20copy.jpg?h=e5aec6c8&amp;itok=OQbU7QlN\"/>\n<div class=\"teaser__content__part\">\n<h2>Transition écologique</h2>\n<p data-dot=\"3\"> Les enjeux climatiques amènent toutes les Villes à repenser leur mode de fonctionnement. La transition écologique est au cœur de nos actions et préoccupations. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/transition-ecologique\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/Depositphotos_85142624_L.jpg?h=8ab96f9a&amp;itok=SQuYdm3q\"/>\n<div class=\"teaser__content__part\">\n<h2>Transition numérique</h2>\n<p data-dot=\"3\"> En parallèle de sa transition écologique, la Ville mène sa transition numérique pour faire de notre territoire, un espace connecté, inclusif et durable. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/transition-numerique\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Patrimoine et tourisme\nNotre ville dispose d'un riche patrimoine (culturel, architectural...) qui fait d'elle la Cité de la toile... Partez à sa découverte.\nLire la suite\nL'offre culturelle\nPas question de s'ennuyer ici ! Voici l'offre culturelle de notre territoire. Il y en a pour tous les goûts. Bon amusement !\nLire la suite\nDécouvrir Armentières\nC'est peut être la première fois que vous mettez les pieds à Armentières ? Nous vous proposons un petit tour d'horizon de la Ville.\nLire la suite\nDéveloppement économique et grands projets\nRendre la ville attractive et la faire prospérer, c'est aussi la mission de la municipalité. Zoom sur la politique de développement économique et les grands projets.\nLire la suite\nTransition écologique\nLes enjeux climatiques amènent toutes les Villes à repenser leur mode de fonctionnement. La transition écologique est au cœur de nos actions et préoccupations.\nLire la suite\nTransition numérique\nEn parallèle de sa transition écologique, la Ville mène sa transition numérique pour faire de notre territoire, un espace connecté, inclusif et durable.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/interieur_usine_10%20copy_0.jpg?h=19abf7fc&itok=P06VMoau",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_0245%20copy.jpg?h=798a149b&itok=4bc0q4iw",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_2750%20copy.jpg?h=bae7209c&itok=M8tv3r_O",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/euraloisirs%20copy.jpg?h=253392fd&itok=Vd5wdpCZ",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/08%20copy.jpg?h=e5aec6c8&itok=OQbU7QlN",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/Depositphotos_85142624_L.jpg?h=8ab96f9a&itok=SQuYdm3q",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/patrimoine-et-tourisme",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/loffre-culturelle",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/decouvrir-armentieres",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/developpement-economique-et-grands-projets",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/transition-ecologique",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/transition-numerique",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:18:21"
+}

@@ -1,0 +1,44 @@
+{
+  "url": "https://www.ville-armentieres.fr/programmation-de-lete",
+  "slug": "programmation-de-lete",
+  "title": "Programmation de l'été | Ville d'Armentières",
+  "h1": "Programmation de l'été",
+  "meta_description": "Vivez un été sportif avec un programme d'animations gratuites pour toutes et tous durant la période estivale.",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2024-07/1c7a9770.jpg?itok=drHuZG89",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "JO 2024",
+      "href": "https://www.ville-armentieres.fr/jo-2024"
+    },
+    {
+      "text": "Programmation de l'été"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>Vivez un été sportif avec un programme d'animations gratuites pour toutes et tous durant la période estivale.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-07/depositphotos_110806758_xl.jpg?h=f2fcf546&amp;itok=-Dfw36UP\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>En juillet</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tL'été fait la part belle au sport cet été ! Au fil de la période estivale, rejoignez-nous pour faire le plein d'activités sportives.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/en-juillet\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-07/depositphotos_327577442_xl.jpg?h=09c92626&amp;itok=HqLP70oe\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>En août</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tCet été, notre Terre de jeux propose des animations sportives à destination de tous les publics. \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/en-aout\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Vivez un été sportif avec un programme d'animations gratuites pour toutes et tous durant la période estivale.\nEn juillet\nL'été fait la part belle au sport cet été ! Au fil de la période estivale, rejoignez-nous pour faire le plein d'activités sportives.\nLire la suite\nEn août\nCet été, notre Terre de jeux propose des animations sportives à destination de tous les publics.\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-07/depositphotos_110806758_xl.jpg?h=f2fcf546&itok=-Dfw36UP",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2024-07/depositphotos_327577442_xl.jpg?h=09c92626&itok=HqLP70oe",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/en-juillet",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/en-aout",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:42:26"
+}

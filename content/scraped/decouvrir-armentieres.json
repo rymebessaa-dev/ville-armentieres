@@ -1,0 +1,76 @@
+{
+  "url": "https://www.ville-armentieres.fr/decouvrir-armentieres",
+  "slug": "decouvrir-armentieres",
+  "title": "Découvrir Armentières | Ville d'Armentières",
+  "h1": "Découvrir Armentières",
+  "meta_description": "C'est peut être la première fois que vous mettez les pieds à Armentières ? Nous vous proposons un petit tour d'horizon de la Ville.",
+  "og_image": "",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Attractive",
+      "href": "https://www.ville-armentieres.fr/attractive"
+    },
+    {
+      "text": "Découvrir Armentières"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"field__item lead hat\">\n<p>C'est peut être la première fois que vous mettez les pieds à Armentières ? Nous vous proposons un petit tour d'horizon de la Ville.</p>\n</div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/Affiche.jpg?h=d85dceb4&amp;itok=dnvNaT3s\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Bienvenue à Armentières </span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tSituée à l’Ouest de la Métropole Européenne de Lille, Armentières est à la fois carrefour et destination. Elle est accueillante, bienveillante, compétitive et ambitieuse.\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/bienvenue-armentieres\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-04/3%20Fi%2013860.jpg?h=a1d99c97&amp;itok=mj_5Sc1s\"/>\n<div class=\"teaser__content__part\">\n<h2>Découvrir l'histoire de la Ville</h2>\n<p data-dot=\"3\"> Faites un saut dans le passé et découvrez l'histoire locale de notre Ville. Des moments les plus sombres de notre histoire jusqu'aux plus joyeux, le service des archives vous propose un voyage dans le... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/decouvrir-lhistoire-de-la-ville\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_8691%20copy.jpg?h=359520a4&amp;itok=pgUvAjoJ\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Nos villes jumelles</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tLa Ville d’Armentières a une situation géographique stratégique, ouverte sur l’Europe. Ville frontière avec la Belgique à 15 kilomètres au Nord de Lille. Elle est située naturellement au cœur de l...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/nos-villes-jumelles\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/nature%20en%20ville.jpg?h=2f83cd36&amp;itok=tqUNDu09\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Armentières, ville verte</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tDepuis plusieurs années déjà, la Ville s'est engagée dans une politique dite \"verte\" favorisant le retour de la Nature en ville. \n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/armentieres-ville-verte\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/123A5864%20%2B%20copy.jpg?h=30bbee58&amp;itok=aPMhCp-P\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>L'office de tourisme de l'armentiérois </span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tVotre Office de Tourisme situé au ReX, du nom de l'ancien cinéma emblématique d'Armentières qui cessa son activité en 1997, se trouve à la croisée des chemins, entre Métropole Lilloise et...\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/loffice-de-tourisme-de-larmentierois\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-02/13_mars_2025.jpg?h=d1cb525d&amp;itok=pBsvRajw\"/>\n<div class=\"teaser__content__part\">\n<h2 data-dot=\"2\">\n<span>Délibérations et annexes du conseil municipal du jeudi 13 mars 2025</span>\n</h2>\n<p data-dot=\"3\">\n\t\t\t\t\tDélibérations et annexes du conseil municipal du jeudi 13 mars 2025\n\t\t\t\t</p>\n<div class=\"teaser__more\">\n<a class=\"teaser__link stretched-link\" href=\"/deliberations-et-annexes-du-conseil-municipal-du-jeudi-13-mars-2025\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "C'est peut être la première fois que vous mettez les pieds à Armentières ? Nous vous proposons un petit tour d'horizon de la Ville.\nBienvenue à Armentières\nSituée à l’Ouest de la Métropole Européenne de Lille, Armentières est à la fois carrefour et destination. Elle est accueillante, bienveillante, compétitive et ambitieuse.\nLire la suite\nDécouvrir l'histoire de la Ville\nFaites un saut dans le passé et découvrez l'histoire locale de notre Ville. Des moments les plus sombres de notre histoire jusqu'aux plus joyeux, le service des archives vous propose un voyage dans le...\nLire la suite\nNos villes jumelles\nLa Ville d’Armentières a une situation géographique stratégique, ouverte sur l’Europe. Ville frontière avec la Belgique à 15 kilomètres au Nord de Lille. Elle est située naturellement au cœur de l...\nLire la suite\nArmentières, ville verte\nDepuis plusieurs années déjà, la Ville s'est engagée dans une politique dite \"verte\" favorisant le retour de la Nature en ville.\nLire la suite\nL'office de tourisme de l'armentiérois\nVotre Office de Tourisme situé au ReX, du nom de l'ancien cinéma emblématique d'Armentières qui cessa son activité en 1997, se trouve à la croisée des chemins, entre Métropole Lilloise et...\nLire la suite\nDélibérations et annexes du conseil municipal du jeudi 13 mars 2025\nDélibérations et annexes du conseil municipal du jeudi 13 mars 2025\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/Affiche.jpg?h=d85dceb4&itok=dnvNaT3s",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2023-04/3%20Fi%2013860.jpg?h=a1d99c97&itok=mj_5Sc1s",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/IMG_8691%20copy.jpg?h=359520a4&itok=pgUvAjoJ",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/nature%20en%20ville.jpg?h=2f83cd36&itok=tqUNDu09",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-10/123A5864%20%2B%20copy.jpg?h=30bbee58&itok=aPMhCp-P",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-02/13_mars_2025.jpg?h=d1cb525d&itok=pBsvRajw",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/bienvenue-armentieres",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/decouvrir-lhistoire-de-la-ville",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/nos-villes-jumelles",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/armentieres-ville-verte",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/loffice-de-tourisme-de-larmentierois",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/deliberations-et-annexes-du-conseil-municipal-du-jeudi-13-mars-2025",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:24:06"
+}

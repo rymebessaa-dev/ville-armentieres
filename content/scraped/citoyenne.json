@@ -1,0 +1,88 @@
+{
+  "url": "https://www.ville-armentieres.fr/citoyenne",
+  "slug": "citoyenne",
+  "title": "Citoyenne | Ville d'Armentières",
+  "h1": "Citoyenne",
+  "meta_description": "",
+  "og_image": "https://www.ville-armentieres.fr/sites/default/files/styles/full/public/2022-07/DJI_0113-2%20%28Large%29.jpg?itok=YcoOYbTL",
+  "breadcrumb": [
+    {
+      "text": "Accueil",
+      "href": "https://www.ville-armentieres.fr/"
+    },
+    {
+      "text": "Citoyenne"
+    }
+  ],
+  "body_html": "<main class=\"container\" role=\"main\">\n<a id=\"main-content\" tabindex=\"-1\"></a>\n<div class=\"layout-content\">\n<div class=\"hidden\" data-drupal-messages-fallback=\"\"></div>\n<div id=\"block-spe-content\">\n<div>\n<div class=\"rubrique row\">\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/DSC_6682.jpg?h=374f9114&amp;itok=CHKonLMb\"/>\n<div class=\"teaser__content__part\">\n<h2>Votre mairie</h2>\n<p data-dot=\"3\"> Découvrez le fonctionnement, le budget, les marchés publics et les Élus de la Ville.  </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/votre-mairie\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-04/1c7a0471.jpg?h=6280719d&amp;itok=i0OgcLjO\"/>\n<div class=\"teaser__content__part\">\n<h2>Démocratie participative</h2>\n<p data-dot=\"3\"> La Ville dispose d'instances de démocratie participative permettant aux Armentiérois(es) de participer à la vie de leur territoire. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/democratie-participative-0\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A7992.jpg?h=9b7faa18&amp;itok=C8J5T-ZL\"/>\n<div class=\"teaser__content__part\">\n<h2>Élections</h2>\n<p data-dot=\"3\"> Avant de pouvoir voter à Armentières, il vous faut vous inscrire sur les listes électorales.  </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/elections\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/6583%20%281%29%20copy.jpg?h=32d3e6e7&amp;itok=VtdnUyGy\"/>\n<div class=\"teaser__content__part\">\n<h2>Les associations</h2>\n<p data-dot=\"3\"> Vous êtes une association ? Ou à la recherche d'une association ? Vous êtes au bon endroit ! </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/les-associations\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/point%20justice_0.jpg?h=e5aec6c8&amp;itok=KFaQkMfN\"/>\n<div class=\"teaser__content__part\">\n<h2>Point Justice</h2>\n<p data-dot=\"3\"> Le Point Justice est accessible à tous les Armentiérois(es) ainsi que les habitants des autres communes. On y trouve écoute, informations et discrétion professionnelle. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/point-justice-0\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/solidaire.jpg?h=e5aec6c8&amp;itok=BhBgWhMw\"/>\n<div class=\"teaser__content__part\">\n<h2>Solidaire et sociale</h2>\n<p data-dot=\"3\"> La Ville et ses nombreux partenaires accompagnent chaque jour des personnes touchées par les difficultés de la vie. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/solidaire-et-sociale\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/donn%C3%A9es%20num%C3%A9rique.jpg?h=2f83cd36&amp;itok=2jQuuMkD\"/>\n<div class=\"teaser__content__part\">\n<h2>Protection des données numériques</h2>\n<p data-dot=\"3\"> Pour assurer la gestion des services publics, la Mairie utilise quotidiennement de nombreuses données personnelles qu’elle s’engage à traiter conformément au RGPD. </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/protection-des-donnees-numeriques\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rubrique__result col-lg-3 col-md-4 col-sm-4\">\n<div class=\"rubrique__result__item\">\n<div class=\"teaser module shadow\">\n<div class=\"teaser__content\">\n<img alt=\"\" src=\"https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-04/1c7a7598_copy.jpg?h=4d741114&amp;itok=KtcklWto\"/>\n<div class=\"teaser__content__part\">\n<h2>Droits humains</h2>\n<p data-dot=\"3\"> Créé en 2020, le Service de la démocratie participative et des droits humains mène des actions d'information et de sensibilisation afin d'éveiller les consciences et de tendre vers une égalité entre... </p>\n<div class=\"rubrique__result__link\">\n<a class=\"stretched-link\" href=\"/droits-humains\">Lire la suite\n\t\t\t\t\t<i aria-hidden=\"true\" data-icon=\"arrow\"></i>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>",
+  "body_text": "Votre mairie\nDécouvrez le fonctionnement, le budget, les marchés publics et les Élus de la Ville.\nLire la suite\nDémocratie participative\nLa Ville dispose d'instances de démocratie participative permettant aux Armentiérois(es) de participer à la vie de leur territoire.\nLire la suite\nÉlections\nAvant de pouvoir voter à Armentières, il vous faut vous inscrire sur les listes électorales.\nLire la suite\nLes associations\nVous êtes une association ? Ou à la recherche d'une association ? Vous êtes au bon endroit !\nLire la suite\nPoint Justice\nLe Point Justice est accessible à tous les Armentiérois(es) ainsi que les habitants des autres communes. On y trouve écoute, informations et discrétion professionnelle.\nLire la suite\nSolidaire et sociale\nLa Ville et ses nombreux partenaires accompagnent chaque jour des personnes touchées par les difficultés de la vie.\nLire la suite\nProtection des données numériques\nPour assurer la gestion des services publics, la Mairie utilise quotidiennement de nombreuses données personnelles qu’elle s’engage à traiter conformément au RGPD.\nLire la suite\nDroits humains\nCréé en 2020, le Service de la démocratie participative et des droits humains mène des actions d'information et de sensibilisation afin d'éveiller les consciences et de tendre vers une égalité entre...\nLire la suite",
+  "images": [
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/DSC_6682.jpg?h=374f9114&itok=CHKonLMb",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-04/1c7a0471.jpg?h=6280719d&itok=i0OgcLjO",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-07/123A7992.jpg?h=9b7faa18&itok=C8J5T-ZL",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/6583%20%281%29%20copy.jpg?h=32d3e6e7&itok=VtdnUyGy",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-08/point%20justice_0.jpg?h=e5aec6c8&itok=KFaQkMfN",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/solidaire.jpg?h=e5aec6c8&itok=BhBgWhMw",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2022-11/donn%C3%A9es%20num%C3%A9rique.jpg?h=2f83cd36&itok=2jQuuMkD",
+      "alt": ""
+    },
+    {
+      "src": "https://www.ville-armentieres.fr/sites/default/files/styles/teaser/public/2025-04/1c7a7598_copy.jpg?h=4d741114&itok=KtcklWto",
+      "alt": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "https://www.ville-armentieres.fr/votre-mairie",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/democratie-participative-0",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/elections",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/les-associations",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/point-justice-0",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/solidaire-et-sociale",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/protection-des-donnees-numeriques",
+      "text": "Lire la suite"
+    },
+    {
+      "href": "https://www.ville-armentieres.fr/droits-humains",
+      "text": "Lire la suite"
+    }
+  ],
+  "scraped_at": "2026-12-09T15:18:09"
+}
