@@ -63,7 +63,7 @@ final class ScrapedPageParser {
   /**
    * Blocs spéciaux reconnus dans le corps de page.
    */
-  private const SPECIAL_SELECTOR = '.lead, .page-summary, .highlight, .gallery-links, .slide-item, .embedded-entity, .document, .file';
+  private const SPECIAL_SELECTOR = '.lead, .page-summary, .highlight, .gallery-links, .slide-item, .rubrique__result, .demarches__item, .embedded-entity, .document, .file';
 
   /**
    * Compteurs des éléments écartés pendant l'analyse courante.
@@ -154,7 +154,11 @@ final class ScrapedPageParser {
       elseif (str_contains($classes, ' gallery-links ')) {
         $this->emit($this->galleryLinks($child));
       }
-      elseif (str_contains($classes, ' slide-item ')) {
+      elseif (str_contains($classes, ' slide-item ')
+        || str_contains($classes, ' rubrique__result ')
+        || str_contains($classes, ' demarches__item ')) {
+        // Carte vers une autre page : carrousel, vignette de rubrique,
+        // élément d'une liste de démarches.
         $this->addCarouselLink($child);
       }
       elseif (str_contains($classes, ' embedded-entity ')
@@ -400,7 +404,8 @@ final class ScrapedPageParser {
     if ($anchor === NULL) {
       return NULL;
     }
-    $title = $block->querySelector('.slide-title');
+    // Titre de la carte : son titre visible plutôt que « Lire la suite ».
+    $title = $block->querySelector('.slide-title, h2, h3');
     $text = $title !== NULL ? $this->plainText($title) : $this->plainText($anchor);
     return $this->link($anchor->getAttribute('href') ?? '', $text);
   }
@@ -452,6 +457,11 @@ final class ScrapedPageParser {
    */
   private function cleanNode(Node $node): string {
     if ($node instanceof Text) {
+      // Compteur de résultats des listes de l'ancien site (« Résultat(s) 1 à
+      // 20 sur 20 résultats ») : propre à l'affichage, pas au contenu.
+      if (preg_match('/^\s*Résultat\(s\) \d+ à \d+ sur \d+ résultats?\s*$/u', $node->data)) {
+        return '';
+      }
       return htmlspecialchars($node->data, ENT_NOQUOTES | ENT_HTML5, 'UTF-8');
     }
     if (!$node instanceof Element) {
@@ -483,6 +493,15 @@ final class ScrapedPageParser {
       || str_contains($classes, ' back-to-list ')
       || $node->hasAttribute('data-end-slider') || $node->hasAttribute('data-skip-slider')) {
       return '';
+    }
+
+    // Libellé d'un champ de fiche démarche (« Catégories », « Profils »,
+    // « Emplacement ») : intitulé en gras au-dessus de sa valeur.
+    if ($tag === 'span' && $node->parentElement !== NULL
+      && $node->parentElement->firstElementChild === $node
+      && preg_match('/(^| )demarche__box--/', (string) $node->parentElement->getAttribute('class'))) {
+      $label = rtrim($this->plainText($node), " :\u{00A0}");
+      return '<p><strong>' . htmlspecialchars($label, ENT_NOQUOTES | ENT_HTML5, 'UTF-8') . '</strong></p>';
     }
 
     $children = '';
