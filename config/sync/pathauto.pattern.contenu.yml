@@ -1,0 +1,14 @@
+uuid: 57bd4872-59ab-4f15-b62d-f90b2fd13bc8
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+id: contenu
+label: 'Contenus (par défaut)'
+type: 'canonical_entities:node'
+pattern: '/[node:title]'
+selection_criteria: {  }
+selection_logic: and
+weight: 100
+relationships: {  }

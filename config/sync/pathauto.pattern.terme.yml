@@ -1,0 +1,14 @@
+uuid: 5729e42b-f39d-4f6a-af56-64e3170e5483
+langcode: fr
+status: true
+dependencies:
+  module:
+    - taxonomy
+id: terme
+label: 'Termes de taxonomie (par défaut)'
+type: 'canonical_entities:taxonomy_term'
+pattern: '/[term:vocabulary]/[term:name]'
+selection_criteria: {  }
+selection_logic: and
+weight: 100
+relationships: {  }
