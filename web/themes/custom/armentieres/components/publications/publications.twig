@@ -1,0 +1,33 @@
+{#
+/**
+ * @file
+ * Accueil : publications.
+ */
+#}
+<section class="section bg-blanc" aria-labelledby="t-pubs">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="t-pubs">{{ title }}</h2>
+    </div>
+    <div class="pubs">
+      {% for pub in items %}
+        <div class="pub">
+          {% if pub.image_url %}
+            <img class="couv couv-img" src="{{ pub.image_url }}" alt="{{ pub.alt }}" loading="lazy">
+          {% else %}
+            <div class="couv couv-vide" aria-hidden="true"></div>
+          {% endif %}
+          <div>
+            <h3>{{ pub.title }}</h3>
+            <p>{{ pub.text }}</p>
+            <div class="liens">
+              {% for lien in pub.links %}
+                {% if lien.url %}<a href="{{ lien.url }}" class="lien-fleche">{{ lien.label }}</a>{% endif %}
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

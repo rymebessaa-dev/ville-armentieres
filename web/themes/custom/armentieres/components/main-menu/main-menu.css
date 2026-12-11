@@ -1,0 +1,312 @@
+/* Menu principal (maquette : nav.principal, .onglet, .sous-menu) */
+nav.principal {
+  margin-left: auto;
+  height: 100%;
+}
+nav.principal > ul {
+  list-style: none;
+  display: flex;
+  gap: 4px;
+  height: 100%;
+  margin-right: -4px;
+}
+nav.principal > ul > li {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.onglet {
+  font: 600 .95rem var(--sans);
+  color: var(--grafite);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 12px 16px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.onglet svg {
+  transition: transform .2s;
+  flex: none;
+}
+.onglet:hover,
+.onglet[aria-expanded="true"] {
+  background: var(--areia);
+}
+.onglet[aria-expanded="true"] svg:last-child {
+  transform: rotate(180deg);
+}
+.onglet.actif {
+  color: var(--terracota-fonce);
+}
+.sous-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% - 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--blanc);
+  border: 1px solid var(--areia-2);
+  border-radius: 4px;
+  box-shadow: 0 18px 40px rgba(28, 30, 26, .14);
+  padding: 20px;
+  min-width: 340px;
+  z-index: 30;
+}
+.sous-menu.large {
+  min-width: 640px;
+}
+nav.principal > ul > li:nth-child(2) .sous-menu {
+  left: 0;
+  transform: none;
+}
+#sm-5 {
+  min-width: 400px;
+}
+nav.principal > ul > li:last-child .sous-menu {
+  left: auto;
+  right: 0;
+  transform: none;
+}
+.onglet[aria-expanded="true"] + .sous-menu {
+  display: block;
+}
+.sous-menu .intro {
+  font-size: .85rem;
+  color: var(--texte-doux);
+  margin-bottom: 12px;
+  padding: 0 10px;
+}
+.sous-menu ul {
+  list-style: none;
+  display: grid;
+  gap: 2px;
+}
+.sous-menu.large ul {
+  grid-template-columns: 1fr 1fr;
+}
+.sous-menu a,
+.sous-menu .sans-lien {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 11px 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+}
+.sous-menu .sans-lien {
+  color: var(--texte-doux);
+}
+.sous-menu a:hover {
+  background: var(--areia);
+}
+.sous-menu a[aria-current="page"] {
+  color: var(--terracota-fonce);
+}
+.sous-menu .pied {
+  margin-top: 12px;
+  padding: 12px 10px 0;
+  border-top: 1px solid var(--areia-2);
+}
+.sous-menu .pied a.lien-fleche {
+  display: inline-flex;
+  padding: 0;
+  font-size: .95rem;
+}
+.sous-menu .pied a.lien-fleche:hover {
+  background: none;
+}
+.sous-menu .pied a.btn {
+  display: inline-flex;
+  padding: 10px 16px;
+  font-weight: 600;
+}
+.sous-menu .pied a.btn-terra:hover {
+  background: var(--terracota-fonce);
+}
+.sous-menu a small,
+.sous-menu .sans-lien small {
+  display: block;
+  font-weight: 400;
+  font-size: .82rem;
+  color: var(--texte-doux);
+}
+
+/* Premier onglet : liens + colonne « Accès rapides » (maquette : .ville-grille) */
+.sous-menu.ville {
+  min-width: 900px;
+}
+.ville-grille {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 20px;
+}
+.ville-grille .rapide-col {
+  order: -1;
+  background: var(--areia);
+  border-radius: 4px;
+  padding: 16px 8px 8px;
+}
+.sous-menu.ville .ville-grille > div ul {
+  grid-template-columns: 1fr 1fr;
+}
+.sous-menu.ville .rapide-col ul {
+  grid-template-columns: 1fr;
+}
+.sous-menu .rapide-col a:hover {
+  background: var(--blanc);
+}
+.sous-menu .rapide-col a svg {
+  flex: none;
+  margin-top: 2px;
+  width: 22px;
+  height: 22px;
+  stroke: var(--terracota);
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.urgences {
+  background: var(--blanc);
+  border-radius: 4px;
+  padding: 12px;
+  margin: 0 2px 8px;
+}
+.urgences strong {
+  display: block;
+  font-size: .9rem;
+  margin-bottom: 8px;
+  color: var(--terracota-fonce);
+}
+.num-grille {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+.sous-menu .num-grille a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding: 6px 2px;
+  border-radius: 8px;
+  background: var(--peche);
+  font-size: .68rem;
+  text-align: center;
+  line-height: 1.2;
+  font-weight: 500;
+}
+.sous-menu .num-grille a:hover {
+  background: var(--terracota);
+  color: #fff;
+}
+.num-grille b {
+  font-family: var(--titre);
+  font-size: 1.3rem;
+  color: inherit;
+}
+
+/* Bouton Accueil */
+.onglet-accueil[aria-current="page"] {
+  color: var(--terracota-fonce);
+}
+.onglet-accueil svg {
+  flex: none;
+}
+html.grand .onglet {
+  padding: 10px 7px;
+  gap: 4px;
+}
+html.grand .onglet-accueil span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+@media (max-width: 1440px) {
+  .onglet {
+    padding: 10px 11px;
+  }
+}
+@media (min-width: 981px) and (max-width: 1240px) {
+  .onglet-accueil span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+}
+@media (max-width: 1180px) {
+  .onglet {
+    padding: 10px 8px;
+    font-size: .9rem;
+    gap: 5px;
+  }
+}
+
+/* Menu mobile */
+@media (max-width: 980px) {
+  nav.principal {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: auto;
+    background: var(--blanc);
+    border-bottom: 1px solid var(--areia-2);
+    padding: 8px 18px 18px;
+    max-height: calc(100vh - 80px);
+    overflow: auto;
+    box-shadow: 0 18px 30px rgba(28, 30, 26, .12);
+  }
+  nav.principal.ouvert {
+    display: block;
+  }
+  nav.principal > ul {
+    flex-direction: column;
+    height: auto;
+  }
+  nav.principal > ul > li {
+    display: block;
+    border-bottom: 1px solid var(--areia-2);
+  }
+  .onglet {
+    width: 100%;
+    justify-content: flex-start;
+    padding: 16px 6px;
+    font-size: 1.1rem;
+  }
+  .onglet > svg:last-child {
+    margin-left: auto;
+  }
+  .sous-menu,
+  .sous-menu.large {
+    position: static;
+    transform: none;
+    box-shadow: none;
+    border: 0;
+    min-width: 0;
+    padding: 0 0 12px;
+  }
+  .sous-menu.large ul {
+    grid-template-columns: 1fr;
+  }
+  .sous-menu.ville {
+    min-width: 0;
+  }
+  .ville-grille,
+  .sous-menu.ville .ville-grille > div ul {
+    grid-template-columns: 1fr;
+  }
+}

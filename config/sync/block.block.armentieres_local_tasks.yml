@@ -1,0 +1,20 @@
+uuid: a7d3cae2-97ed-4fab-9c7d-cc7618df617c
+langcode: fr
+status: true
+dependencies:
+  theme:
+    - armentieres
+id: armentieres_local_tasks
+theme: armentieres
+region: content
+weight: -10
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Onglets
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: false
+visibility: {  }

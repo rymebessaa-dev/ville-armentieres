@@ -1,0 +1,9 @@
+{#
+/**
+ * @file
+ * Titre des pages hors contenu (connexion, recherche, erreurs…).
+ */
+#}
+{% if title %}
+  <h1{{ title_attributes.addClass('page-titre') }}>{{ title }}</h1>
+{% endif %}

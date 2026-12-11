@@ -1,0 +1,73 @@
+{#
+/**
+ * @file
+ * Accueil : bandeau photo, recherche, infos du jour et temps forts.
+ *
+ * La recherche sera branchée avec l'épic Trouvabilité (E08).
+ */
+#}
+{% set icones = {
+  meteo: '<path d="M7 18h10a4 4 0 0 0 .5-8 5.5 5.5 0 0 0-10.6 1.5A3.3 3.3 0 0 0 7 18z"/><path d="M4 21l2-2M9 21l2-2M14 21l2-2"/>',
+  eau: '<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/><path d="M4 4l16 16"/>',
+  circulation: '<rect x="3" y="8" width="18" height="6" rx="1"/><path d="M7 8l-2 6M12 8l-2 6M17 8l-2 6M6 14v6M18 14v6"/>',
+} %}
+<section class="hero hero-photo" aria-labelledby="accueil-titre">
+  <div class="hero-fond"{% if hero.image_url %} style="background-image: url('{{ hero.image_url }}')"{% endif %}>
+    <div class="wrap hero-in">
+      <div>
+        <h1 id="accueil-titre">{{ hero.title_start }} <em>{{ hero.title_highlight }}</em></h1>
+        {% if hero.lead %}<p class="chapo">{{ hero.lead }}</p>{% endif %}
+        <form class="recherche" role="search" action="/recherche" method="get">
+          <label for="q" class="sr-only">Rechercher sur le site</label>
+          <input id="q" name="keys" type="search" placeholder="Que cherchez-vous ?">
+          <button class="btn btn-terra" type="submit">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span class="lbl">Rechercher</span>
+          </button>
+        </form>
+      </div>
+    </div>
+    {% if hero.image_url and hero.credit %}<span class="credit-photo">{{ hero.credit }}</span>{% endif %}
+  </div>
+  <div class="moment-zone">
+    <div class="wrap">
+      <h2 class="moment-titre">{{ moment_title }}</h2>
+      {% if infos is not empty %}
+        <ul class="infos-jour" aria-label="Infos pratiques du jour">
+          {% for info in infos %}
+            {% set classes = 'info' ~ (info.type in ['eau', 'circulation'] ? ' alerte') ~ (info.type == 'tout' ? ' tout') %}
+            {% set tag = info.url ? 'a' : 'div' %}
+            <li>
+              <{{ tag }}{% if info.url %} href="{{ info.url }}"{% endif %} class="{{ classes }}">
+                {% if icones[info.type] is defined %}
+                  <span class="info-ico"><svg viewBox="0 0 24 24" aria-hidden="true">{{ icones[info.type]|raw }}</svg></span>
+                {% endif %}
+                <span class="info-txt">
+                  {% if info.temperature %}<b class="temp">{{ info.temperature }}</b>{% endif %}
+                  <span><strong>{{ info.title }}</strong>{{ info.text }}</span>
+                </span>
+                {% if info.type == 'tout' %}
+                  <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                {% endif %}
+              </{{ tag }}>
+            </li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+      {% if highlights is not empty %}
+        <div class="moment">
+          {% for temps in highlights %}
+            <article class="temps-fort">
+              <div class="tf-haut"><span class="tf-quand">{{ temps.when }}</span></div>
+              <h3>{{ temps.title }}</h3>
+              <p>{{ temps.text }}</p>
+              {% if temps.url %}
+                <a href="{{ temps.url }}" class="btn {{ temps.style == 'terra' ? 'btn-terra' : 'btn-ligne' }}">{{ temps.cta }}</a>
+              {% endif %}
+            </article>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>

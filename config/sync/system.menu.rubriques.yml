@@ -1,0 +1,8 @@
+uuid: 588c44ae-87b7-4ee0-a4c6-cd6f79d7ca74
+langcode: fr
+status: true
+dependencies: {  }
+id: rubriques
+label: 'Rubriques du site actuel'
+description: 'Arborescence des pages reprise du site actuel (fils d’Ariane). Sert au fil d’Ariane et au plan du site ; la navigation principale est le menu « Navigation principale ».'
+locked: false

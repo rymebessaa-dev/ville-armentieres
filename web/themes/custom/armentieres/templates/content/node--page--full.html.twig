@@ -1,0 +1,15 @@
+{#
+/**
+ * @file
+ * Page complète : en-tête (titre + chapô) puis composants.
+ */
+#}
+<article{{ attributes.addClass('page-article') }}>
+  {{ include('armentieres:page-header', {
+    title: node.label,
+    lead: node.field_lead.value|default(''),
+  }, with_context = false) }}
+  <div class="colonne page-corps">
+    {{ content.field_components }}
+  </div>
+</article>

@@ -1,0 +1,14 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Accueil : lettre d'information"
+status: experimental
+description: "Inscription à la lettre d'information (maquette : .lettre). Outil d'envoi à choisir avec la Ville : le formulaire n'envoie rien pour l'instant."
+props:
+  type: object
+  properties:
+    title:
+      type: string
+    text:
+      type: string
+    action_url:
+      type: ['string', 'null']
+      title: "Adresse d'envoi du formulaire (outil d'envoi à brancher)"

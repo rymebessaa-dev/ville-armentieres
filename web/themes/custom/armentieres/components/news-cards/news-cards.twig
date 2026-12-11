@@ -1,0 +1,29 @@
+{#
+/**
+ * @file
+ * Accueil : l'actualité.
+ */
+#}
+<section class="section bg-blanc" aria-labelledby="t-actu">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="t-actu">{{ title }}</h2>
+      {% if more_url %}<a href="{{ more_url }}" class="lien-fleche">{{ more_label }}</a>{% endif %}
+    </div>
+    <div class="actus">
+      {% for actu in items %}
+        {% set tag = actu.url ? 'a' : 'div' %}
+        <{{ tag }}{% if actu.url %} href="{{ actu.url }}"{% endif %} class="carte{{ loop.first ? ' grande' }}">
+          <div class="visuel {{ actu.color|default('v1') }}">
+            {% if actu.image_url %}
+              <img class="photo" src="{{ actu.image_url }}" alt="{{ actu.alt }}" loading="lazy"{% if actu.position %} style="object-position: {{ actu.position }}"{% endif %}>
+            {% endif %}
+          </div>
+          <span class="tag">{{ actu.tag }}</span>
+          <h3>{{ actu.title }}</h3>
+          {% if loop.first and actu.summary %}<p>{{ actu.summary }}</p>{% endif %}
+        </{{ tag }}>
+      {% endfor %}
+    </div>
+  </div>
+</section>

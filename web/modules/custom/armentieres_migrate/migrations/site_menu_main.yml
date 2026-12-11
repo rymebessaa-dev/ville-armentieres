@@ -1,0 +1,79 @@
+id: site_menu_main
+label: 'Site : menu principal (organisation de la maquette)'
+migration_tags:
+  - armentieres
+  - site
+source:
+  plugin: embedded_data
+  # Organisation proposée par la maquette d'Ophélie Maramotti. Chaque lien
+  # pointe vers la première page existante parmi « candidates » ; sinon,
+  # l'entrée reste sans lien (voir armentieres_first_existing_path).
+  # « description » : sous-titre sous le lien ; pour un onglet, phrase
+  # d'introduction du sous-menu. « footer_label » : bouton en pied de
+  # sous-menu, vers le lien de l'onglet.
+  data_rows:
+    - { id: ville, parent: '', weight: 0, title: 'Ma ville', description: 'Découvrir et vivre Armentières', candidates: [] }
+    - { id: ville-plan, parent: ville, weight: 0, title: 'Plan interactif de la ville', description: 'Services, écoles, parkings, équipements', candidates: [] }
+    - { id: ville-jda, parent: ville, weight: 1, title: 'Le journal municipal', description: 'Le JDA, en ligne et en PDF', candidates: ['/le-journal-darmentieres-jda', '/kiosque'] }
+    - { id: ville-mediatheque, parent: ville, weight: 2, title: "Médiathèque l'Albatros", description: 'Catalogue, horaires, animations', candidates: ['/bienvenue-la-mediatheque-lalbatros', '/la-mediatheque-lalbatros', '/mediatheque-lalbatros'] }
+    - { id: ville-commercants, parent: ville, weight: 3, title: 'Annuaire des commerçants', description: 'Boutiques, artisans, marchés', candidates: ['/annuaire-des-commercants', '/commerce-artisanat'] }
+    - { id: ville-environnement, parent: ville, weight: 4, title: 'Environnement', description: 'Nature en ville, propreté, déchets', candidates: ['/la-nature-en-ville', '/armentieres-ville-verte', '/transition-ecologique'] }
+    - { id: ville-projets, parent: ville, weight: 5, title: 'Grands projets', description: "Motte-Cordonnier, pont de l'Attargette…", candidates: ['/les-grands-projets', '/developpement-economique-et-grands-projets'] }
+    - { id: ville-voirie, parent: ville, weight: 6, title: 'Voirie et aménagements', description: 'Travaux, stationnement, mobilités', candidates: ['/se-deplacer', '/stationnements-et-securite'] }
+    - { id: ville-faucons, parent: ville, weight: 7, title: 'Les faucons pèlerins en direct', description: 'Le direct vidéo sur YouTube', candidates: ['https://www.youtube.com/@lesfauconsdarmentieres8608/streams'] }
+    - { id: demarches, parent: '', weight: 1, title: 'Démarches', description: 'Vos démarches auprès de la mairie', footer_label: 'Toutes mes démarches en ligne', candidates: ['https://mesdemarches.ville-armentieres.fr/'] }
+    - { id: demarches-etat-civil, parent: demarches, weight: 0, title: 'État civil', description: 'Actes de naissance, mariage, décès, cimetière', candidates: ['/etat-civil', '/les-demarches-etat-civil'] }
+    - { id: demarches-identite, parent: demarches, weight: 1, title: "Passeport et carte d'identité", description: 'Prendre rendez-vous', candidates: ['/carte-didentite', '/passeport', '/cni-prenez-rendez-vous-en-ligne'] }
+    - { id: demarches-administratif, parent: demarches, weight: 2, title: 'Administratif', description: 'Élections, recensement, urbanisme, logement', candidates: ['/elections', '/urbanisme-et-logement', '/votre-mairie'] }
+    - { id: demarches-signalements, parent: demarches, weight: 3, title: 'Signalements', description: 'Un problème sur le domaine public', candidates: ['/demande-dintervention-aupres-des-services-municipaux-0', '/demande-dintervention-aupres-des-services-municipaux'] }
+    - { id: evenements, parent: '', weight: 2, title: 'Événements', description: 'Sortir à Armentières', candidates: [] }
+    - { id: evenements-festivites, parent: evenements, weight: 0, title: 'Festivités', description: 'Nieulles, marché de Noël, fêtes foraines', candidates: ['/la-fete-des-nieulles', '/fete-des-nieulles', '/les-fetes-foraines-plaisir-des-petits-et-grands-enfants'] }
+    - { id: evenements-spectacles, parent: evenements, weight: 1, title: 'Spectacles', description: 'Le Vivat, Le ReX, cinéma Les Lumières', candidates: ['/loffre-culturelle', '/culture', '/le-vivat'] }
+    - { id: evenements-agenda, parent: evenements, weight: 2, title: 'Agenda des événements', description: 'Tout ce qui se passe cette semaine', candidates: ['/agenda'] }
+    - { id: famille, parent: '', weight: 3, title: 'Famille', description: 'École, cantine et enfance', candidates: [] }
+    - { id: famille-portail, parent: famille, weight: 0, title: 'Portail famille', description: 'Inscriptions et paiements en ligne', candidates: ['https://www.espace-citoyens.net/armentieres/espace-citoyens/Home/AccueilPublic'] }
+    - { id: famille-guichet, parent: famille, weight: 1, title: 'Guichet unique', description: 'Un seul accueil pour les familles', candidates: ['/le-guichet-unique-0', '/le-guichet-unique'] }
+    - { id: famille-petite-enfance, parent: famille, weight: 2, title: 'Petite enfance', description: 'Crèches, assistantes maternelles', candidates: ['/service-petite-enfance', '/la-petite-enfance'] }
+    - { id: famille-ecole, parent: famille, weight: 3, title: "Éducation et vie à l'école", description: 'Inscriptions scolaires', candidates: ['/la-vie-lecole', '/linscription-scolaire'] }
+    - { id: famille-restauration, parent: famille, weight: 4, title: 'Restauration scolaire', description: 'Menus des cantines', candidates: ['/la-restauration-scolaire-et-periscolaire', '/la-restauration-municipale-0'] }
+    - { id: famille-periscolaire, parent: famille, weight: 5, title: 'Périscolaire et loisirs (3-10 ans)', description: 'Accueils du matin, du soir, vacances', candidates: ['/pour-les-enfants', '/les-temps-daccueil-periscolaire', '/lenfance'] }
+    - { id: famille-jeunesse, parent: famille, weight: 6, title: 'Jeunesse (11 ans et +)', description: 'Accueils de jeunes, Information Jeunesse', candidates: ['/le-service-jeunesse', '/pour-les-jeunes', '/etre-jeune-armentieres'] }
+    - { id: famille-sport, parent: famille, weight: 7, title: 'École du sport', description: 'Activités extra-scolaires', candidates: ['/lecole-du-sport', '/activites-extra-scolaires'] }
+    - { id: deplacer, parent: '', weight: 4, title: 'Se déplacer', description: 'Bouger dans Armentières', candidates: [] }
+    - { id: deplacer-bus, parent: deplacer, weight: 0, title: 'Réseau de bus', description: 'Lignes, arrêts et horaires', candidates: ['/le-reseau-de-bus', '/je-cherche-un-moyen-de-me-deplacer'] }
+    - { id: deplacer-velos, parent: deplacer, weight: 1, title: 'Vélos et trottinettes en libre-service', description: 'Où les trouver, comment les utiliser', candidates: ['/trottinettes-et-velos-electriques-en-libre-service-1', '/trottinettes-et-velos-electriques-en-libre-service', '/freefloating'] }
+    - { id: deplacer-stationnement, parent: deplacer, weight: 2, title: 'Stationnements', description: 'Parkings, zones bleues, sécurité', candidates: ['/stationnements-et-securite', '/stationnement-et-infractions'] }
+    - { id: deplacer-mobilites, parent: deplacer, weight: 3, title: 'Mobilités douces', description: 'Marche, vélo, promenades urbaines', candidates: ['/mobilites-douces-actives-bas-carbone-pourquoi-pas-vous', '/promenades-urbaines-0', '/mobilites-durables'] }
+  ids:
+    id:
+      type: string
+process:
+  menu_name:
+    plugin: default_value
+    default_value: main
+  title: title
+  description: description
+  weight: weight
+  enabled:
+    plugin: default_value
+    default_value: 1
+  expanded:
+    plugin: default_value
+    default_value: 1
+  link/uri:
+    plugin: armentieres_first_existing_path
+    source: candidates
+  link/options/attributes/data-footer-label:
+    plugin: skip_on_empty
+    method: process
+    source: footer_label
+  parent:
+    plugin: menu_link_parent
+    source:
+      - parent
+destination:
+  plugin: 'entity:menu_link_content'
+  no_stub: true
+migration_dependencies:
+  optional:
+    - scraped_node_page

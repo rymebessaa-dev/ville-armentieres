@@ -1,0 +1,315 @@
+<?php
+
+/**
+ * @file
+ * Fonctions de prétraitement du thème Armentières.
+ */
+
+declare(strict_types=1);
+
+use Drupal\Core\Url;
+use Symfony\Component\Yaml\Yaml;
+
+/**
+ * Informations pratiques affichées dans l'en-tête et le pied de page.
+ *
+ * Reprises du site actuel et de la maquette. À rendre administrables
+ * (épic Contribution) : en attendant, elles se modifient ici.
+ *
+ * @return array<string, mixed>
+ *   Téléphone, page de contact, lieux d'accueil, réseaux sociaux et liens
+ *   d'accompagnement de l'onglet Accessibilité.
+ */
+function _armentieres_site_info(): array {
+  return [
+    'phone' => '03 61 76 21 21',
+    'phone_href' => 'tel:+33361762121',
+    'opening_hours' => "Mairie ouverte aujourd'hui : 8h30–12h et 13h30–18h",
+    // Le formulaire de contact sera repris avec les démarches (E04).
+    'contact_url' => NULL,
+    'emergency_numbers' => [
+      ['number' => '15', 'label' => 'SAMU'],
+      ['number' => '17', 'label' => 'Police'],
+      ['number' => '18', 'label' => 'Pompiers'],
+      ['number' => '112', 'label' => 'Urgence européenne'],
+    ],
+    'quick_links' => [
+      [
+        'title' => 'Professionnels de santé',
+        'description' => 'Médecins, pharmacies, infirmiers',
+        'url' => '/la-sante-et-le-handicap',
+        'icon' => 'sante',
+      ],
+      [
+        'title' => "Offres d'emploi",
+        'description' => 'La Ville recrute, emplois locaux',
+        'url' => '/les-offres-demploi',
+        'icon' => 'emploi',
+      ],
+      [
+        'title' => 'Gestion des déchets',
+        'description' => 'Collecte, déchetteries, encombrants',
+        'url' => '/la-collecte-des-dechets-menagers',
+        'icon' => 'dechets',
+      ],
+    ],
+    'places' => [
+      [
+        'name' => 'Hôtel de ville',
+        'address' => ['4, place du Général de Gaulle', '59280 Armentières'],
+        'hours' => [],
+        'phone' => '03 61 76 21 21',
+        'phone_href' => 'tel:+33361762121',
+      ],
+      [
+        'name' => 'Cité sociale',
+        'address' => ['57, rue Paul Bert', '59280 Armentières'],
+        'hours' => [],
+        'phone' => '03 61 76 12 60',
+        'phone_href' => 'tel:+33361761260',
+      ],
+      [
+        'name' => 'Maison Debosque',
+        'address' => ['29, rue Jean Jaurès', '59280 Armentières'],
+        'hours' => [],
+        'phone' => '03 61 76 08 40',
+        'phone_href' => 'tel:+33361760840',
+      ],
+    ],
+    'social' => [
+      ['label' => 'Facebook de la Ville', 'short' => 'f', 'url' => 'https://www.facebook.com/armentieresofficiel/'],
+      ['label' => 'Instagram de la Ville', 'short' => 'ig', 'url' => 'https://www.instagram.com/armentieres_ville/'],
+      [
+        'label' => 'YouTube de la Ville',
+        'short' => 'yt',
+        'url' => 'https://www.youtube.com/channel/UCGJgdLKSs62rCZP9VLoGl2A',
+      ],
+      ['label' => 'X (Twitter) de la Ville', 'short' => 'X', 'url' => 'https://twitter.com/Armentieresvill/'],
+      [
+        'label' => 'LinkedIn de la Ville',
+        'short' => 'in',
+        'url' => 'https://www.linkedin.com/company/ville-d-armenti%C3%A8res',
+      ],
+    ],
+    'accessibility_links' => [
+      [
+        'title' => 'Personnes sourdes ou malentendantes',
+        'description' => 'Appeler la mairie via Acceo',
+        'url' => '/contacter-la-ville-avec-acceo',
+      ],
+      [
+        'title' => 'Santé et handicap',
+        'description' => 'Aides, CCAS, accompagnement',
+        'url' => '/le-service-sante-et-handicap',
+      ],
+      [
+        'title' => "Déclaration d'accessibilité",
+        'description' => 'Notre engagement RGAA',
+        'url' => '/laccessibilite',
+      ],
+    ],
+  ];
+}
+
+/**
+ * Implements hook_preprocess_page().
+ */
+function armentieres_preprocess_page(array &$variables): void {
+  $theme_path = \Drupal::service('extension.list.theme')->getPath('armentieres');
+  $variables['front_url'] = Url::fromRoute('<front>')->toString();
+  $variables['logo_url'] = '/' . $theme_path . '/logo.svg';
+  $variables['logo_light_url'] = '/' . $theme_path . '/logo-blanc.svg';
+  $variables['site_info'] = _armentieres_site_info();
+
+  if (!empty($variables['is_front'])) {
+    $data = Yaml::parseFile(DRUPAL_ROOT . '/' . $theme_path . '/data/accueil.yml');
+    $variables['home'] = _armentieres_resolve_home($data);
+    // Les liens dépendent des pages existantes.
+    $variables['#cache']['tags'][] = 'node_list';
+  }
+}
+
+/**
+ * Résout les liens et images des données de la page d'accueil.
+ *
+ * - « links », « more_links », « cta_links » (liste d'adresses candidates)
+ *   deviennent « url », « more_url », « cta_url » : première page existante,
+ *   URL externe telle quelle, ou NULL.
+ * - « image » devient « image_url » si le fichier existe dans
+ *   public://maquette/ (photos de la maquette, non versionnées).
+ *
+ * @param array $data
+ *   Les données (ou une partie).
+ *
+ * @return array
+ *   Les données résolues.
+ */
+function _armentieres_resolve_home(array $data): array {
+  $link_keys = ['links' => 'url', 'more_links' => 'more_url', 'cta_links' => 'cta_url'];
+  foreach ($data as $key => $value) {
+    if (is_string($key) && isset($link_keys[$key]) && is_array($value) && array_filter($value, 'is_array') === []) {
+      $data[$link_keys[$key]] = _armentieres_first_url($value);
+      unset($data[$key]);
+    }
+    elseif ($key === 'image' && is_string($value)) {
+      $data['image_url'] = _armentieres_maquette_image($value);
+    }
+    elseif (is_array($value)) {
+      $data[$key] = _armentieres_resolve_home($value);
+    }
+  }
+  return $data;
+}
+
+/**
+ * Première adresse utilisable parmi des candidates.
+ *
+ * @param array $candidates
+ *   URL externes ou chemins internes (« /carte-didentite »).
+ *
+ * @return string|null
+ *   L'URL externe, le chemin d'une page existante, ou NULL.
+ */
+function _armentieres_first_url(array $candidates): ?string {
+  $alias_manager = \Drupal::service('path_alias.manager');
+  foreach ($candidates as $candidate) {
+    $candidate = (string) $candidate;
+    if (preg_match('#^https?://#', $candidate)) {
+      return $candidate;
+    }
+    if (str_starts_with($candidate, '/') && $alias_manager->getPathByAlias($candidate) !== $candidate) {
+      return $candidate;
+    }
+  }
+  return NULL;
+}
+
+/**
+ * URL d'une photo de la maquette, si elle est présente sur ce poste.
+ */
+function _armentieres_maquette_image(string $file): ?string {
+  $uri = 'public://maquette/' . basename($file);
+  if (!file_exists($uri)) {
+    return NULL;
+  }
+  return \Drupal::service('file_url_generator')->generateString($uri);
+}
+
+/**
+ * Implements hook_preprocess_paragraph__links().
+ *
+ * Prépare les liens du composant Liste de liens.
+ */
+function armentieres_preprocess_paragraph__links(array &$variables): void {
+  $links = [];
+  foreach ($variables['paragraph']->get('field_links') as $item) {
+    $url = $item->getUrl();
+    $links[] = [
+      'title' => (string) ($item->title ?: $url->toString()),
+      'url' => $url->toString(),
+      'external' => $url->isExternal(),
+    ];
+  }
+  $variables['links'] = $links;
+  $variables['list_title'] = (string) $variables['paragraph']->get('field_title')->value;
+}
+
+/**
+ * Implements hook_preprocess_menu__main().
+ *
+ * Simplifie l'arbre du menu principal pour le composant main-menu :
+ * deux niveaux, avec l'URL (ou NULL pour une rubrique sans page) et l'état
+ * actif de chaque entrée.
+ */
+function armentieres_preprocess_menu__main(array &$variables): void {
+  $info = _armentieres_site_info();
+  $variables['simple_items'] = _armentieres_simplify_menu($variables['items'] ?? [], 2);
+  $variables['front_url'] = Url::fromRoute('<front>')->toString();
+  $variables['accessibility'] = [
+    'phone' => $info['phone'],
+    'phone_href' => $info['phone_href'],
+    'links' => _armentieres_existing_links($info['accessibility_links']),
+  ];
+  $variables['quick_access'] = [
+    'emergency' => $info['emergency_numbers'],
+    'links' => _armentieres_existing_links($info['quick_links']),
+  ];
+}
+
+/**
+ * Ne garde que les liens dont la page existe (ou les liens externes).
+ *
+ * @param array $links
+ *   Liens avec une clé « url » (chemin interne ou URL externe).
+ *
+ * @return array
+ *   Les liens utilisables.
+ */
+function _armentieres_existing_links(array $links): array {
+  $alias_manager = \Drupal::service('path_alias.manager');
+  return array_values(array_filter($links, static function (array $link) use ($alias_manager): bool {
+    $url = (string) ($link['url'] ?? '');
+    if (preg_match('#^(https?|tel):#', $url)) {
+      return TRUE;
+    }
+    return $url !== '' && $alias_manager->getPathByAlias($url) !== $url;
+  }));
+}
+
+/**
+ * Convertit des éléments de menu Drupal en tableau simple pour un composant.
+ *
+ * @param array $items
+ *   Les éléments de menu (variable « items » des gabarits menu).
+ * @param int $depth
+ *   Le nombre de niveaux à conserver.
+ *
+ * @return list<array{title: string, url: string|null, active: bool, children: array}>
+ *   Les éléments simplifiés.
+ */
+function _armentieres_simplify_menu(array $items, int $depth): array {
+  $simple = [];
+  foreach ($items as $item) {
+    $url = $item['url'] ?? NULL;
+    // Le composant affiche déjà son propre bouton Accueil.
+    if ($url instanceof Url && $url->isRouted() && $url->getRouteName() === '<front>') {
+      continue;
+    }
+    $href = NULL;
+    if ($url instanceof Url && !($url->isRouted() && $url->getRouteName() === '<nolink>')) {
+      $href = $url->toString();
+    }
+    $link = $item['original_link'] ?? NULL;
+    $options = $link ? $link->getOptions() : [];
+    $simple[] = [
+      'title' => (string) $item['title'],
+      'url' => $href,
+      'external' => $url instanceof Url && $url->isExternal(),
+      'description' => $link ? (string) $link->getDescription() : '',
+      'footer_label' => (string) ($options['attributes']['data-footer-label'] ?? ''),
+      'active' => !empty($item['in_active_trail']),
+      'children' => $depth > 1 ? _armentieres_simplify_menu($item['below'] ?? [], $depth - 1) : [],
+    ];
+  }
+  return $simple;
+}
+
+/**
+ * Implements hook_preprocess_block().
+ *
+ * Sur la page d'un contenu, le titre est affiché par le contenu lui-même
+ * (composant page-header, avec le chapô) : le bloc titre est masqué.
+ */
+function armentieres_preprocess_block(array &$variables): void {
+  if (($variables['plugin_id'] ?? '') === 'page_title_block'
+    && \Drupal::routeMatch()->getRouteName() === 'entity.node.canonical') {
+    $variables['hidden'] = TRUE;
+  }
+}
+
+/**
+ * Implements hook_preprocess_html().
+ */
+function armentieres_preprocess_html(array &$variables): void {
+  $variables['html_attributes']->setAttribute('lang', 'fr');
+}

@@ -1,0 +1,22 @@
+/* Encart contact (fond blanc, filet terracotta, comme les encarts de l'accueil) */
+.contact-card {
+  background: var(--blanc);
+  border: 1px solid var(--areia-2);
+  border-top: 3px solid var(--terracota);
+  border-radius: var(--radius);
+  padding: 24px 26px;
+  margin: 32px 0;
+}
+.contact-card__titre {
+  font-size: 1.3rem;
+  margin: 6px 0 12px;
+}
+.contact-card__texte {
+  font-size: 1rem;
+}
+.contact-card__texte > * + * {
+  margin-top: .7em;
+}
+.contact-card__texte strong {
+  font-weight: 600;
+}

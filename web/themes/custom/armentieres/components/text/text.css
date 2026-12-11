@@ -1,0 +1,63 @@
+/* Composant Texte : typographie du texte riche (contenus importés). */
+.texte {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+.texte > * + * {
+  margin-top: 1em;
+}
+.texte h2 {
+  font-size: clamp(1.5rem, 2.6vw, 1.9rem);
+  margin-top: 1.8em;
+}
+.texte h3 {
+  font-size: 1.3rem;
+  margin-top: 1.5em;
+}
+.texte h4,
+.texte h5,
+.texte h6 {
+  font-family: var(--sans);
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  margin-top: 1.4em;
+}
+.texte > :first-child {
+  margin-top: 0;
+}
+.texte a {
+  color: var(--terracota-fonce);
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+.texte a:hover {
+  color: var(--grafite);
+  text-decoration-thickness: 2.5px;
+}
+.texte ul,
+.texte ol {
+  padding-left: 1.4em;
+}
+.texte li + li {
+  margin-top: .35em;
+}
+.texte li::marker {
+  color: var(--terracota);
+}
+.texte blockquote {
+  font-family: var(--titre);
+  font-size: 1.2rem;
+  line-height: 1.45;
+  border-left: 3px solid var(--terracota);
+  padding-left: 20px;
+}
+.texte em {
+  color: var(--texte-doux);
+}
+.texte sup,
+.texte sub {
+  line-height: 0;
+}

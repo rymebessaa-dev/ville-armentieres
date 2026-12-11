@@ -1,0 +1,44 @@
+id: site_menu_footer
+label: 'Site : menu « Pied de page » (liens légaux)'
+migration_tags:
+  - armentieres
+  - site
+source:
+  plugin: embedded_data
+  # Pages existantes du site actuel. « Plan du site », « Espace presse » et
+  # « Nous contacter » s'ajouteront quand leurs pages seront reprises.
+  data_rows:
+    - id: mentions
+      title: 'Mentions légales'
+      path: '/mentions-legales'
+      weight: 0
+    - id: cookies
+      title: 'Cookies'
+      path: '/modalites-relatives-aux-cookies'
+      weight: 1
+    - id: accessibilite
+      title: 'Accessibilité'
+      path: '/laccessibilite'
+      weight: 2
+  ids:
+    id:
+      type: string
+  constants:
+    internal: 'internal:'
+process:
+  menu_name:
+    plugin: default_value
+    default_value: footer
+  title: title
+  weight: weight
+  enabled:
+    plugin: default_value
+    default_value: 1
+  link/uri:
+    plugin: concat
+    source:
+      - constants/internal
+      - path
+destination:
+  plugin: 'entity:menu_link_content'
+migration_dependencies: {}

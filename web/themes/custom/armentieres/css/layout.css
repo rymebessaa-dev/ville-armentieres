@@ -1,0 +1,138 @@
+/**
+ * Mise en page générale : zone de contenu, onglets d'administration, messages.
+ * Les pages intérieures n'ont pas encore de maquette : cette mise en page
+ * reprend les principes de l'accueil (fonds sable/blanc, colonne de lecture).
+ */
+.page-contenu {
+  padding: 48px 0 72px;
+}
+.page-contenu > .wrap > * + * {
+  margin-top: 24px;
+}
+
+/* Sections de l'accueil (maquette : .section, .section-head, .tag) */
+.section {
+  padding: 72px 0;
+}
+.bg-blanc {
+  background: var(--blanc);
+}
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  border-top: 2px solid var(--grafite);
+  padding-top: 14px;
+}
+.section-head h2 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+}
+.tag {
+  font-size: .88rem;
+  font-weight: 600;
+  color: var(--terracota-fonce);
+}
+@media (max-width: 600px) {
+  .section {
+    padding: 52px 0;
+  }
+}
+
+/* Colonne de lecture pour le contenu éditorial */
+.colonne {
+  max-width: var(--texte-max);
+}
+
+/* Titre des pages hors contenu (connexion, 404…) */
+.page-contenu h1.page-titre {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 600;
+}
+
+/* Onglets Voir / Modifier (contributeurs connectés) */
+.onglets-admin ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.onglets-admin a {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--bordure-champ);
+  background: var(--blanc);
+  text-decoration: none;
+  font-size: .9rem;
+  font-weight: 600;
+}
+.onglets-admin li.is-active a {
+  background: var(--verde);
+  border-color: var(--verde);
+  color: var(--areia);
+}
+
+/* Messages Drupal (statut, avertissement, erreur) */
+.messages {
+  padding: 14px 18px;
+  border-radius: var(--radius);
+  border-left: 4px solid var(--succes);
+  background: var(--blanc);
+}
+.messages--warning {
+  border-left-color: var(--vigilance-orange);
+  background: var(--alerte-fond);
+}
+.messages--error {
+  border-left-color: var(--vigilance-rouge);
+  background: var(--alerte-fond);
+}
+
+/* Formulaires simples (connexion…) */
+.page-contenu input[type="text"],
+.page-contenu input[type="password"],
+.page-contenu input[type="email"],
+.page-contenu input[type="search"] {
+  display: block;
+  width: 100%;
+  max-width: 28rem;
+  height: 48px;
+  padding: 0 16px;
+  border: 1.5px solid var(--bordure-champ);
+  border-radius: var(--radius);
+  background: var(--blanc);
+  font: 1rem var(--sans);
+}
+.page-contenu label {
+  display: block;
+  font-weight: 600;
+  margin: 16px 0 6px;
+}
+.page-contenu .description {
+  font-size: .88rem;
+  color: var(--texte-doux);
+  margin-top: 4px;
+}
+.page-contenu input[type="submit"] {
+  margin-top: 20px;
+  font: 600 .95rem var(--sans);
+  padding: 12px 22px;
+  border-radius: 999px;
+  border: 0;
+  cursor: pointer;
+  background: var(--terracota);
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  .wrap {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  .page-contenu {
+    padding: 32px 0 52px;
+  }
+}

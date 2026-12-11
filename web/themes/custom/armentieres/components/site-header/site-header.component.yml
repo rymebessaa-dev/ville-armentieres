@@ -1,0 +1,19 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: En-tête du site
+status: stable
+description: "Logo, navigation principale et bouton du menu mobile (maquette : header.site)."
+props:
+  type: object
+  properties:
+    front_url:
+      type: string
+      title: "URL de l'accueil"
+    logo_url:
+      type: string
+      title: URL du logo
+  required:
+    - front_url
+    - logo_url
+slots:
+  navigation:
+    title: Navigation principale

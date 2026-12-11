@@ -1,0 +1,26 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Accueil : grand projet en chiffres"
+status: experimental
+description: "Présentation d'un grand projet et ses chiffres clés (maquette : .projet, .chiffres)."
+props:
+  type: object
+  properties:
+    eyebrow:
+      type: string
+    title:
+      type: string
+    text:
+      type: string
+    more_label:
+      type: string
+    more_url:
+      type: ['string', 'null']
+    figures:
+      type: array
+      items:
+        type: object
+        properties:
+          value:
+            type: string
+          label:
+            type: string

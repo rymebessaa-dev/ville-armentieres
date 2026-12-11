@@ -1,0 +1,76 @@
+{#
+/**
+ * @file
+ * Accueil : l'agenda.
+ *
+ * Les filtres sont pour l'instant visuels (comme dans la maquette) : ils
+ * filtreront les événements avec le type Événement (E03).
+ */
+#}
+<section class="section" aria-labelledby="t-agenda">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="t-agenda">{{ title }}</h2>
+      {% if more_url %}<a href="{{ more_url }}" class="lien-fleche">{{ more_label }}</a>{% endif %}
+    </div>
+    {% if filters is not empty %}
+      <div class="filtres" role="group" aria-label="Filtrer par thème">
+        {% for filtre in filters %}
+          <button type="button" aria-pressed="{{ loop.first ? 'true' : 'false' }}">{{ filtre }}</button>
+        {% endfor %}
+      </div>
+    {% endif %}
+    <div class="agenda-v2">
+      {% if featured %}
+        {% set tag = featured.url ? 'a' : 'div' %}
+        <{{ tag }}{% if featured.url %} href="{{ featured.url }}"{% endif %} class="evt-une">
+          <div class="evt-visuel">
+            {% if featured.image_url %}
+              <img class="photo" src="{{ featured.image_url }}" alt="{{ featured.alt }}" loading="lazy">
+            {% endif %}
+            <div class="badge-date">
+              {% if featured.date_to %}
+                <span>du</span><b>{{ featured.date_from }}</b><span>au</span><b>{{ featured.date_to }}</b>
+              {% else %}
+                <b>{{ featured.date_from }}</b>
+              {% endif %}
+              <span>{{ featured.month }}</span>
+            </div>
+          </div>
+          <div class="evt-une-txt">
+            <h3>{{ featured.title }}</h3>
+            <p>{{ featured.text }}</p>
+            {% if featured.place %}<div class="lieu">{{ featured.place }}</div>{% endif %}
+          </div>
+        </{{ tag }}>
+      {% endif %}
+      <div class="agenda-cote">
+        {% if calendar %}
+          <div class="mini-cal" role="group" aria-label="{{ calendar.label }}">
+            <div class="cal-tete"><strong>{{ calendar.label }}</strong>{% if calendar.note %}<span>{{ calendar.note }}</span>{% endif %}</div>
+            <div class="cal-grille" aria-hidden="true">
+              {% for jour in ['L', 'M', 'M', 'J', 'V', 'S', 'D'] %}<span class="j">{{ jour }}</span>{% endfor %}
+              {% if calendar.first_weekday > 0 %}{% for i in 1..calendar.first_weekday %}<span></span>{% endfor %}{% endif %}
+              {% for d in 1..calendar.days %}
+                {% set classes = [d in calendar.event_days ? 'evt-jour', d == calendar.today ? 'auj']|filter(c => c) %}
+                <span{% if classes is not empty %} class="{{ classes|join(' ') }}"{% endif %}>{{ d }}</span>
+              {% endfor %}
+            </div>
+            <p class="cal-leg"><span class="pastille"></span>Un événement ce jour-là</p>
+          </div>
+        {% endif %}
+        {% for evt in items %}
+          {% set tag = evt.url ? 'a' : 'div' %}
+          <{{ tag }}{% if evt.url %} href="{{ evt.url }}"{% endif %} class="evt-ligne">
+            <div class="date-tuile{{ evt.tone == 'vert' ? ' vert' }}"><span>{{ evt.day_name }}</span><b>{{ evt.day }}</b><span>{{ evt.month }}</span></div>
+            <div>
+              <h3>{{ evt.title }}</h3>
+              <p>{{ evt.text }}</p>
+              {% if evt.place %}<div class="lieu">{{ evt.place }}</div>{% endif %}
+            </div>
+          </{{ tag }}>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,15 @@
+{#
+/**
+ * @file
+ * Menu principal : rendu par le composant main-menu.
+ *
+ * Variables ajoutées par armentieres_preprocess_menu__main() :
+ * simple_items, front_url, accessibility.
+ */
+#}
+{{ include('armentieres:main-menu', {
+  items: simple_items,
+  front_url: front_url,
+  accessibility: accessibility,
+  quick_access: quick_access,
+}, with_context = false) }}

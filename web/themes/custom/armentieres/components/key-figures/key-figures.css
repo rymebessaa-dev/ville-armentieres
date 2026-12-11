@@ -1,0 +1,74 @@
+/* Accueil : grand projet en chiffres (maquette : .projet — version du 09/12) */
+.section-projet {
+  padding-top: 0;
+}
+.projet {
+  background: var(--blanc);
+  color: var(--grafite);
+  border: 1px solid var(--areia-2);
+  border-radius: var(--radius);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+.projet-txt {
+  padding: 48px;
+}
+.projet-txt h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin: 8px 0 14px;
+}
+.projet-txt p {
+  color: var(--texte-doux);
+  max-width: 30em;
+}
+.projet-txt .projet-lien {
+  margin-top: 22px;
+}
+.chiffres {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--verde);
+}
+.chiffre {
+  padding: 36px 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, .18);
+  border-left: 1px solid rgba(255, 255, 255, .18);
+}
+.chiffre:nth-child(odd) {
+  border-left: 0;
+}
+.chiffre:nth-child(n+3) {
+  border-bottom: 0;
+}
+.chiffre b {
+  font-family: var(--titre);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 600;
+  display: block;
+  line-height: 1;
+  color: #fff;
+}
+.chiffre span {
+  font-size: .9rem;
+  display: block;
+  margin-top: 8px;
+  color: rgba(255, 255, 255, .88);
+}
+html.contraste .chiffre span {
+  color: #fff;
+}
+
+@media (max-width: 980px) {
+  .projet {
+    grid-template-columns: 1fr;
+  }
+  .projet-txt {
+    padding: 32px;
+  }
+}
+@media (max-width: 600px) {
+  .chiffre {
+    padding: 24px 20px;
+  }
+}

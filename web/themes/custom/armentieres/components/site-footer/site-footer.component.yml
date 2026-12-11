@@ -1,0 +1,51 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Pied de page
+status: stable
+description: "Logo, réseaux sociaux, adresses des principaux lieux d'accueil et liens légaux (maquette : footer)."
+props:
+  type: object
+  properties:
+    front_url:
+      type: string
+      title: "URL de l'accueil"
+    logo_url:
+      type: string
+      title: URL du logo (version claire)
+    places:
+      type: array
+      title: "Lieux d'accueil"
+      items:
+        type: object
+        properties:
+          name:
+            type: string
+          address:
+            type: array
+            items:
+              type: string
+          hours:
+            type: array
+            items:
+              type: string
+          phone:
+            type: string
+          phone_href:
+            type: string
+    social:
+      type: array
+      title: Réseaux sociaux
+      items:
+        type: object
+        properties:
+          label:
+            type: string
+          short:
+            type: string
+          url:
+            type: string
+  required:
+    - front_url
+    - logo_url
+slots:
+  legal_menu:
+    title: Liens légaux (menu Pied de page)

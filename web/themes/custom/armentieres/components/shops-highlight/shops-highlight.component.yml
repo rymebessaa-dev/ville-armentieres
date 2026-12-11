@@ -1,0 +1,17 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Accueil : commerçants à l'honneur"
+status: experimental
+description: "Portraits de commerçants et appel à figurer dans l'annuaire (maquette : .commerces). Sera alimenté par l'annuaire (E05)."
+props:
+  type: object
+  properties:
+    title:
+      type: string
+    more_label:
+      type: string
+    more_url:
+      type: ['string', 'null']
+    items:
+      type: array
+    call:
+      type: object

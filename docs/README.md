@@ -9,6 +9,7 @@
 | [`socle-modules.md`](socle-modules.md) | Modules contrib du socle et leur configuration |
 | [`modele-contenu.md`](modele-contenu.md) | Types de contenu, champs et composants |
 | [`migration/contenu-scrape.md`](migration/contenu-scrape.md) | Import du contenu scrapé : commandes, correspondance, limites |
+| [`theme.md`](theme.md) | Thème Armentières : où modifier le design, composants, accessibilité |
 
 ## Roadmap
 

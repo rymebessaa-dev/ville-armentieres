@@ -1,0 +1,15 @@
+{#
+/**
+ * @file
+ * Composant Liste de liens.
+ *
+ * Variables ajoutées par armentieres_preprocess_paragraph__links() :
+ * links, list_title.
+ */
+#}
+{% if links is not empty %}
+  {{ include('armentieres:link-list', {
+    title: list_title,
+    links: links,
+  }, with_context = false) }}
+{% endif %}

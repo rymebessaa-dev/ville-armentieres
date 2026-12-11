@@ -1,0 +1,20 @@
+uuid: 4b196feb-b8a4-438b-a50f-d863db6ad2f1
+langcode: fr
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - armentieres
+id: armentieres_messages
+theme: armentieres
+region: highlighted
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: Messages
+  label_display: '0'
+  provider: system
+visibility: {  }

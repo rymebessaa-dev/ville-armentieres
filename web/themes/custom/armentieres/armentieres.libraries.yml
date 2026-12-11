@@ -1,0 +1,17 @@
+# Préférences d'affichage (taille du texte, contraste…) appliquées dans le
+# <head>, avant le premier rendu, pour éviter un changement visible au chargement.
+preferences:
+  header: true
+  js:
+    js/preferences-init.js: { attributes: { 'data-armentieres': 'preferences' } }
+
+# Styles communs : polices, variables de couleur, bases typographiques, mise en page.
+# Les styles de chaque composant sont dans components/<composant>/<composant>.css.
+global:
+  css:
+    base:
+      css/fonts.css: {}
+      css/tokens.css: {}
+      css/base.css: {}
+    layout:
+      css/layout.css: {}

@@ -1,0 +1,28 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Accueil : l'agenda"
+status: experimental
+description: "Filtres, événement mis en avant, mini-calendrier, prochains rendez-vous (maquette : .agenda-v2). Sera alimenté par le type Événement (E03)."
+libraryOverrides:
+  dependencies:
+    - core/drupal
+    - core/once
+props:
+  type: object
+  properties:
+    title:
+      type: string
+    more_label:
+      type: string
+    more_url:
+      type: ['string', 'null']
+    filters:
+      type: array
+      items:
+        type: string
+    featured:
+      type: object
+    calendar:
+      type: object
+      title: "Calendrier (label, note, first_weekday 0 = lundi, days, event_days, today)"
+    items:
+      type: array

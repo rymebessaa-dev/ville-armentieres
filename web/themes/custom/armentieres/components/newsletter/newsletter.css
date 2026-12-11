@@ -1,0 +1,40 @@
+/* Accueil : lettre d'information (maquette : .lettre) */
+.lettre {
+  background: var(--verde);
+  color: var(--areia);
+  padding: 40px 0;
+}
+.lettre-in {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.lettre h2 {
+  font-size: 1.6rem;
+}
+.lettre p {
+  color: #D8DDD2;
+  margin-top: 4px;
+}
+.lettre form {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  max-width: 480px;
+  min-width: 260px;
+}
+.lettre input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  border-radius: 999px;
+  padding: 0 20px;
+  height: 48px;
+  font: 1rem var(--sans);
+}
+.lettre [disabled] {
+  cursor: not-allowed;
+  opacity: .75;
+}

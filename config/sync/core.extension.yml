@@ -65,7 +65,7 @@ module:
   paragraphs: 11
   standard: 1000
 theme:
-  olivero: 0
   claro: 0
   gin: 0
+  armentieres: 0
 profile: standard

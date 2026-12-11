@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-## Description: Installe le projet de zéro : dépendances + site depuis config/sync
+## Description: Installe le projet de zéro : dépendances, site, contenus importés et photos de la maquette
 ## Usage: setup
 ## Example: "ddev setup"
 
@@ -10,7 +10,18 @@ ddev start
 ddev composer install --no-interaction
 mkdir -p private
 ddev drush site:install --existing-config --account-name=admin --account-pass=admin -y
+
+# Contenus du site actuel (pages scrapées) et menus.
+if [ -d content/scraped ]; then
+  ddev drush migrate:import --tag=armentieres
+fi
+
+# Photos de la page d'accueil (maquette d'Ophélie, branche Webdesign).
+if [ -f .ddev/commands/host/maquette-photos ] && git ls-remote --exit-code --heads origin Webdesign >/dev/null 2>&1; then
+  ddev maquette-photos || echo "Photos de la maquette non récupérées : la page d'accueil affichera des aplats de couleur."
+fi
+
 ddev drush cache:rebuild
 echo
-echo "Site prêt : https://${DDEV_HOSTNAME:-ville-armentieres.ddev.site}"
+echo "Site prêt : http://${DDEV_HOSTNAME:-ville-armentieres.ddev.site}"
 ddev drush user:login

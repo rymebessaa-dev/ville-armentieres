@@ -1,0 +1,24 @@
+{#
+/**
+ * @file
+ * Liste de liens (« À lire également », cartes vers d'autres pages).
+ */
+#}
+<nav class="link-list" aria-label="{{ title ?: 'Pages liées' }}">
+  {% if title %}
+    <h2 class="link-list__titre">{{ title }}</h2>
+  {% endif %}
+  <ul>
+    {% for link in links %}
+      <li>
+        <a href="{{ link.url }}">
+          <span>{{ link.title }}</span>
+          {% if link.external %}<span class="sr-only"> (site externe)</span>{% endif %}
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            {% if link.external %}<path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/>{% else %}<path d="M5 12h14M13 6l6 6-6 6"/>{% endif %}
+          </svg>
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</nav>

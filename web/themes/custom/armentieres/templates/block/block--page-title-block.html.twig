@@ -1,0 +1,10 @@
+{#
+/**
+ * @file
+ * Titre de page. Masqué sur la page d'un contenu, qui affiche son propre
+ * titre avec le chapô (voir armentieres_preprocess_block()).
+ */
+#}
+{% if not hidden %}
+  {{ content }}
+{% endif %}
