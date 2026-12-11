@@ -199,6 +199,58 @@ final class ScrapedPageParserTest extends UnitTestCase {
   }
 
   /**
+   * Rubrique : les vignettes deviennent une liste de liens titrés.
+   */
+  public function testRubriqueTeasersBecomeLinks(): void {
+    $result = $this->parser->parse(
+      '<div class="field__item lead hat"><p>Vous êtes dans la bonne rubrique !</p></div>'
+      . '<div class="rubrique row">'
+      . '<div class="rubrique__result col-lg-3"><div class="teaser"><img src="a.jpg" alt=""/>'
+      . '<h2><span>Le Cimetière</span></h2><p>Résumé.</p>'
+      . '<div class="teaser__more"><a class="teaser__link stretched-link" href="/le-cimetiere">Lire la suite</a></div></div></div>'
+      . '<div class="rubrique__result col-lg-3"><div class="teaser">'
+      . '<h2><span>Recensement</span></h2>'
+      . '<div class="teaser__more"><a class="teaser__link stretched-link" href="/recensement-de-la-population">Lire la suite</a></div></div></div>'
+      . '</div>'
+    );
+    $this->assertSame('Vous êtes dans la bonne rubrique !', $result['lead']);
+    $expected = [
+      'type' => 'links',
+      'title' => '',
+      'links' => [
+        ['uri' => 'internal:/le-cimetiere', 'title' => 'Le Cimetière'],
+        ['uri' => 'internal:/recensement-de-la-population', 'title' => 'Recensement'],
+      ],
+    ];
+    $this->assertSame([$expected], $result['components']);
+  }
+
+  /**
+   * Fiche démarche : libellés en gras ; liste de démarches en liens.
+   */
+  public function testDemarche(): void {
+    $fiche = $this->parser->parse(
+      '<div class="demarche__box"><div class="demarche__box--category"><span>Catégories</span><ul><li>État-civil</li></ul></div>'
+      . '<div class="demarche__box--process-location"><span class="demarche__box--process-location">Emplacement</span>'
+      . '<p>Dans n’importe quelle mairie.</p></div></div>'
+    );
+    $this->assertSame(
+      "<p><strong>Catégories</strong></p>\n<ul>\n<li>État-civil</li>\n</ul>\n<p><strong>Emplacement</strong></p>\n<p>Dans n’importe quelle mairie.</p>",
+      $fiche['components'][0]['text'],
+    );
+
+    $liste = $this->parser->parse(
+      '<div>Résultat(s) 1 à 20 sur 20 résultats</div><ul class="demarches"><h2>A</h2>'
+      . '<li class="demarches__item"><div><a class="stretched-link" href="/acte-de-deces"><span>Acte de décès</span></a>'
+      . '<div class="demarches__item__body"><span>Catégories :</span><ul><li>État-civil</li></ul></div></div></li>'
+      . '</ul>'
+    );
+    $this->assertSame(['text', 'links'], array_column($liste['components'], 'type'));
+    $this->assertSame('<h2>A</h2>', $liste['components'][0]['text']);
+    $this->assertSame([['uri' => 'internal:/acte-de-deces', 'title' => 'Acte de décès']], $liste['components'][1]['links']);
+  }
+
+  /**
    * Un fichier audio intégré devient un lien d'écoute.
    */
   public function testEmbeddedAudioBecomesLink(): void {
